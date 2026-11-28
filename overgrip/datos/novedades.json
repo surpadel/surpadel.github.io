@@ -2379,5 +2379,50 @@
    "015001-C7-54",
    "015001-C7-55"
   ]
+ },
+ {
+  "torneo": "TEO-CLI015-001",
+  "hora": "2026-11-28 15:38",
+  "partidos": [
+   {
+    "codigo": "015001-D5-58",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "13:30",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Foltan Mendiberry, Luciana / Jodzik, Tatiana",
+    "p2": "Asens, Sofía Agustina / Stofalo, Mariela",
+    "res": "5/7 6/3 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "015001-D5-60",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "13:30",
+    "sede": "Boulevard 81",
+    "estado": "Finalizado",
+    "p1": "Montone, Milagros / Reboredo, Martina",
+    "p2": "Borgoglio, Eleonora / Cuartas, Pilar",
+    "res": "6/2 7/6",
+    "gan": 2
+   },
+   {
+    "codigo": "015001-D7-60",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "13:30",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Ruiz, Melanie / Salvo, Vanina",
+    "p2": "Basilico, Jimena / Vera, Cristina",
+    "res": "6/4 2/6 6/1",
+    "gan": 1
+   }
+  ]
  }
 ]

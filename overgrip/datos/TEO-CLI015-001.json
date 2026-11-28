@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 15:08",
+"actualizado": "2026-11-28 15:38",
 "cruces": {
 "015001-C2-58": {
 "cat": "Caballeros 2da",
@@ -700,13 +700,13 @@
 "015001-D5-58": {
 "cat": "Damas 5ta",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "13:30",
 "inst": "Cuartos de Final",
 "p1": "Foltan Mendiberry, Luciana / Jodzik, Tatiana",
 "p2": "Asens, Sofía Agustina / Stofalo, Mariela",
-"res": "",
+"res": "5/7 6/3 6/3",
 "sede": "Estación Norte"
 },
 "015001-D5-59": {
@@ -724,13 +724,13 @@
 "015001-D5-60": {
 "cat": "Damas 5ta",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "13:30",
 "inst": "Cuartos de Final",
 "p1": "Montone, Milagros / Reboredo, Martina",
 "p2": "Borgoglio, Eleonora / Cuartas, Pilar",
-"res": "",
+"res": "6/2 7/6",
 "sede": "Boulevard 81"
 },
 "015001-D5-61": {
@@ -741,7 +741,7 @@
 "hora": "14:30",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Foltan Mendiberry, Luciana / Jodzik, Tatiana",
 "res": "",
 "sede": "Boulevard 81"
 },
@@ -753,7 +753,7 @@
 "hora": "14:30",
 "inst": "Semifinal",
 "p1": "Abramowicz, Delfina / Gómez Sabbatini, Camila",
-"p2": "",
+"p2": "Borgoglio, Eleonora / Cuartas, Pilar",
 "res": "",
 "sede": "Boulevard 81"
 },
@@ -976,13 +976,13 @@
 "015001-D7-60": {
 "cat": "Damas 7ma",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "13:30",
 "inst": "Cuartos de Final",
 "p1": "Ruiz, Melanie / Salvo, Vanina",
 "p2": "Basilico, Jimena / Vera, Cristina",
-"res": "",
+"res": "6/4 2/6 6/1",
 "sede": "Estación Norte"
 },
 "015001-D7-61": {
@@ -1005,7 +1005,7 @@
 "hora": "14:30",
 "inst": "Semifinal",
 "p1": "Cataldi, María Jimena / Ferreyra, Claudia",
-"p2": "",
+"p2": "Ruiz, Melanie / Salvo, Vanina",
 "res": "",
 "sede": "Boulevard 81"
 },
