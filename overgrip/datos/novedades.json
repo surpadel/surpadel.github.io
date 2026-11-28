@@ -2146,13 +2146,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "006002-C5-3",
-   "006002-C5-4",
-   "006002-C6+35-3",
-   "006002-C6+35-4",
-   "006002-D4-2"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2336,9 +2330,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "006002-D4-3"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2482,5 +2474,25 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 20:08",
+  "partidos": [
+   {
+    "codigo": "006002-C6+45-6",
+    "cat": "Caballeros 6ta +45",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Roberto Daniel Sosa, Roberto Daniel Sosa / Urrejola, Ricardo",
+    "p2": "Cabral, Ariel / Chavez, Gerardo",
+    "res": "6/0 5/7 7/6",
+    "gan": 1
+   }
+  ],
+  "dibujada": true
  }
 ]

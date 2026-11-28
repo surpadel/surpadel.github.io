@@ -2714,5 +2714,21 @@
   "alt": "Cuartos: Damas 6ta, ganaron Duperré M. / Robles G. 6/4 6/4; Damas 6ta, ganaron Boveri Ansaldo L. / Palena S. 6/2 6/4; Damas 7ma, ganaron Bosnach G. / Flores M. 6/1 6/2; Damas 7ma, ganaron Roman M. / Yewszel M. 6/1 6/0; Damas 7ma, ganaron Barrios S. / Flamingo J. 6/1 3/6 6/0",
   "publicada": true,
   "modo": "omitida"
+ },
+ {
+  "creada": "2026-11-28 20:08",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Semifinal",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C6+45-6": "6/0 5/7 7/6",
+   "006002-C7-5": "6/1 6/2",
+   "006002-C7-6": "4/6 6/4 6/3"
+  },
+  "archivo": "TEO-CLI006-002/semifinal-azul-1128-2008-1.png",
+  "grupo": "TEO-CLI006-002|Semifinal|azul|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-azul-1128-2008-1.png",
+  "alt": "Semifinales: Caballeros 6ta +45, ganaron Roberto Daniel Sosa R. / Urrejola R. 6/0 5/7 7/6; Caballeros 7ma, ganaron Borras C. / Roberts K. 6/1 6/2; Caballeros 7ma, ganaron Bonaffini E. / Jose I. 4/6 6/4 6/3",
+  "publicada": false
  }
 ]

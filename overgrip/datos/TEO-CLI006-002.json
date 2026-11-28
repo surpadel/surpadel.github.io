@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 19:38",
+"actualizado": "2026-11-28 20:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -568,13 +568,13 @@
 "006002-C6+45-6": {
 "cat": "Caballeros 6ta +45",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Semifinal",
 "p1": "Roberto Daniel Sosa, Roberto Daniel Sosa / Urrejola, Ricardo",
 "p2": "Cabral, Ariel / Chavez, Gerardo",
-"res": "",
+"res": "6/0 5/7 7/6",
 "sede": "La Meca Quilmes"
 },
 "006002-C6+45-7": {
@@ -585,7 +585,7 @@
 "hora": "15:30",
 "inst": "Final",
 "p1": "",
-"p2": "",
+"p2": "Roberto Daniel Sosa, Roberto Daniel Sosa / Urrejola, Ricardo",
 "res": "",
 "sede": "La Meca Quilmes"
 },
