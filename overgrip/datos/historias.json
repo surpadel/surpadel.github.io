@@ -2561,7 +2561,8 @@
   ],
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1128-1809-1.png",
   "alt": "Cuartos: Caballeros 4ta, ganaron H. Martínez G. / Ocampo R. 3/6 6/2 7/6",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:09",
@@ -2578,7 +2579,8 @@
   "grupo": "TEO-CLI015-001|Cuartos de Final|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-rosa-1128-1809-1.png",
   "alt": "Cuartos: Damas 5ta, ganaron Abramowicz D. / Gómez Sabbatini C. 6/1 6/2; Damas 5ta, ganaron Foltan Mendiberry L. / Jodzik T. 5/7 6/3 6/3; Damas 5ta, ganaron Borgoglio E. / Cuartas P. 6/2 7/6; Damas 5ta, ganaron Genta V. / Mostafa M. 4/6 6/3 6/2",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:09",
@@ -2595,6 +2597,7 @@
   "grupo": "TEO-CLI015-001|Cuartos de Final|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-rosa-1128-1809-2.png",
   "alt": "Cuartos: Damas 7ma, ganaron Cataldi M. / Ferreyra C. 6/3 2/6 6/4; Damas 7ma, ganaron Ruiz M. / Salvo V. 6/4 2/6 6/1; Damas 7ma, ganaron Cuartas M. / Vera L. 3/6 6/2 7/6; Damas 7ma, ganaron González Taverna V. / Iribertegui J. 3/6 6/3 6/3",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  }
 ]
