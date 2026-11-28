@@ -2540,5 +2540,50 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 16:38",
+  "partidos": [
+   {
+    "codigo": "006002-C3-1",
+    "cat": "Caballeros 3ra",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Medina, Pablo Augusto / Moran, Leandro",
+    "p2": "Herlein, Juan / Yalul, Juan Manuel",
+    "res": "6/3 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D4-4",
+    "cat": "Damas 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Marchetta, Gabriela / Urrutia, Gabriela",
+    "p2": "Delle Chiaie, Leonella / Fridman, Sabrina",
+    "res": "2/6 6/3 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D7-3",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Barrios, Sabrina / Flamingo, Juliana",
+    "p2": "López, Elizabeth / Monzon, Verónica Alexandra",
+    "res": "6/1 3/6 6/0",
+    "gan": 1
+   }
+  ]
  }
 ]
