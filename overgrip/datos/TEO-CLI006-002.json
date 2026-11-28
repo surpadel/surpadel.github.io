@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 16:38",
+"actualizado": "2026-11-28 17:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -28,13 +28,13 @@
 "006002-C2-3": {
 "cat": "Caballeros 2da",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 1,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Binetti, Ignacio / Galleguillo, Juan Pablo",
 "p2": "Guattini, Lautaro / Ruiz, Fernando",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "La Meca Quilmes"
 },
 "006002-C2-4": {
@@ -68,7 +68,7 @@
 "gan": null,
 "hora": "15:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Binetti, Ignacio / Galleguillo, Juan Pablo",
 "p2": "",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -256,13 +256,13 @@
 "006002-C5+40-1": {
 "cat": "Caballeros 5ta +40",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 1,
 "hora": "17:30",
 "inst": "Cuartos de Final",
 "p1": "Bagnati, Diego / Nicotera, José",
 "p2": "Piersantolini, Mauro / Quaranta, Edgardo",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "La Meca Quilmes"
 },
 "006002-C5+40-2": {
@@ -308,7 +308,7 @@
 "gan": null,
 "hora": "22:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Bagnati, Diego / Nicotera, José",
 "p2": "",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -508,13 +508,13 @@
 "006002-C6+45-1": {
 "cat": "Caballeros 6ta +45",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 1,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Boscato, Pablo Javier / Epifani, Pablo Andrés",
 "p2": "Alfonzo, Gustavo / Galeano, Leandro",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "La Meca Quilmes"
 },
 "006002-C6+45-2": {
@@ -560,7 +560,7 @@
 "gan": null,
 "hora": "20:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Boscato, Pablo Javier / Epifani, Pablo Andrés",
 "p2": "",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -568,7 +568,7 @@
 "006002-C6+45-6": {
 "cat": "Caballeros 6ta +45",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "16:00",
 "inst": "Semifinal",
@@ -1024,25 +1024,25 @@
 "006002-D5-3": {
 "cat": "Damas 5ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:30",
 "inst": "Cuartos de Final",
 "p1": "Pastorella, María Laura / Román, Lara Daniela",
 "p2": "Martin, Karina Lorena / Roldán, Sonia",
-"res": "",
+"res": "6/4 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-D5-4": {
 "cat": "Damas 5ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:30",
 "inst": "Cuartos de Final",
 "p1": "Binetti, Milena Anabela / Paez, Sabrina",
 "p2": "Movia, María Belen / Velázquez, Carolina Belen",
-"res": "",
+"res": "6/4 2/6 6/1",
 "sede": "La Meca Quilmes"
 },
 "006002-D5-5": {
@@ -1064,8 +1064,8 @@
 "gan": null,
 "hora": "17:45",
 "inst": "Semifinal",
-"p1": "",
-"p2": "",
+"p1": "Pastorella, María Laura / Román, Lara Daniela",
+"p2": "Movia, María Belen / Velázquez, Carolina Belen",
 "res": "",
 "sede": "La Meca Quilmes"
 },

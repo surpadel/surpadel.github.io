@@ -2585,5 +2585,76 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 17:08",
+  "partidos": [
+   {
+    "codigo": "006002-D5-3",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Pastorella, María Laura / Román, Lara Daniela",
+    "p2": "Martin, Karina Lorena / Roldán, Sonia",
+    "res": "6/4 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D5-4",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Binetti, Milena Anabela / Paez, Sabrina",
+    "p2": "Movia, María Belen / Velázquez, Carolina Belen",
+    "res": "6/4 2/6 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C2-3",
+    "cat": "Caballeros 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "WO",
+    "p1": "Binetti, Ignacio / Galleguillo, Juan Pablo",
+    "p2": "Guattini, Lautaro / Ruiz, Fernando",
+    "res": "WO 6/0 6/0",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C6+45-1",
+    "cat": "Caballeros 6ta +45",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "WO",
+    "p1": "Boscato, Pablo Javier / Epifani, Pablo Andrés",
+    "p2": "Alfonzo, Gustavo / Galeano, Leandro",
+    "res": "WO 6/0 6/0",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C5+40-1",
+    "cat": "Caballeros 5ta +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "17:30",
+    "sede": "La Meca Quilmes",
+    "estado": "WO",
+    "p1": "Bagnati, Diego / Nicotera, José",
+    "p2": "Piersantolini, Mauro / Quaranta, Edgardo",
+    "res": "WO 6/0 6/0",
+    "gan": 1
+   }
+  ]
  }
 ]
