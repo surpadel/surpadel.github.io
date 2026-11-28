@@ -2503,5 +2503,44 @@
   "alt": "Octavos: Caballeros 7ma, ganaron Lozano E. / Zavala J. 6/7 6/1 6/4; Caballeros 7ma, ganaron Bernazza F. / Santana F. 6/4 6/0; Caballeros 7ma, ganaron Barrios L. / Pérez V. 4/6 6/2 6/3",
   "publicada": true,
   "modo": "omitida"
+ },
+ {
+  "creada": "2026-11-28 17:38",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Cuartos de Final",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-C4-60": "6/4 6/2",
+   "015001-C4-57": "6/4 6/2",
+   "015001-C5-58": "3/6 6/1 6/3",
+   "015001-C5-59": "6/1 2/6 6/4",
+   "015001-C5-60": "6/2 6/3"
+  },
+  "archivo": "TEO-CLI015-001/cuartos-azul-1128-1738-1.png",
+  "grupo": "TEO-CLI015-001|Cuartos de Final|azul|2026-11-28",
+  "demorados": [
+   "015001-C4-58",
+   "015001-C4-59"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1128-1738-1.png",
+  "alt": "Cuartos: Caballeros 4ta, ganaron Kaethler J. / Romero G. 6/4 6/2; Caballeros 4ta, ganaron González D. / Vaccari F. 6/4 6/2; Caballeros 5ta, ganaron Uceda L. / Villalón D. 3/6 6/1 6/3; Caballeros 5ta, ganaron Di Iasi L. / Mercado M. 6/1 2/6 6/4; Caballeros 5ta, ganaron Bortolazzo A. / Menna E. 6/2 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-28 17:38",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Cuartos de Final",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-C6-58": "7/5 6/3",
+   "015001-C6+45-60": "6/2 6/3",
+   "015001-C6+45-58": "6/1 6/2",
+   "015001-C7-57": "7/6 6/3"
+  },
+  "archivo": "TEO-CLI015-001/cuartos-azul-1128-1738-2.png",
+  "grupo": "TEO-CLI015-001|Cuartos de Final|azul|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1128-1738-2.png",
+  "alt": "Cuartos: Caballeros 6ta, ganaron Fonseca J. / San Martin J. 7/5 6/3; Caballeros 6ta +45, ganaron Garibaldi L. / Scorcelli G. 6/2 6/3; Caballeros 6ta +45, ganaron Monzon M. / Sosa F. 6/1 6/2; Caballeros 7ma, ganaron Nicasio Odo M. / Sosa J. 7/6 6/3",
+  "publicada": false
  }
 ]

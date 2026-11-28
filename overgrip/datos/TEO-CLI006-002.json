@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 17:08",
+"actualizado": "2026-11-28 17:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -964,7 +964,7 @@
 "006002-D4-5": {
 "cat": "Damas 4ta",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:30",
 "inst": "Semifinal",
