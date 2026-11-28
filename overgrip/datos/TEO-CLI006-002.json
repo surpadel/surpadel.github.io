@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 18:08",
+"actualizado": "2026-11-28 18:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -352,7 +352,7 @@
 "006002-C5-2": {
 "cat": "Caballeros 5ta",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:00",
 "inst": "Cuartos de Final",
@@ -628,13 +628,13 @@
 "006002-C6-4": {
 "cat": "Caballeros 6ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "López del Molino, Juan / San Pedro, Emanuel Oscar",
 "p2": "Calello, Adrián / Gutiérrez, Martín",
-"res": "",
+"res": "6/4 7/6",
 "sede": "La Meca Quilmes"
 },
 "006002-C6-5": {
@@ -657,7 +657,7 @@
 "hora": "12:30",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Calello, Adrián / Gutiérrez, Martín",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -1060,7 +1060,7 @@
 "006002-D5-6": {
 "cat": "Damas 5ta",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:45",
 "inst": "Semifinal",

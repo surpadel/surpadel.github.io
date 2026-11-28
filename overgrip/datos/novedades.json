@@ -1,223 +1,6 @@
 [
  {
   "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-21 20:08",
-  "partidos": [
-   {
-    "codigo": "005002-D6-3",
-    "cat": "Damas 6ta",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-21",
-    "hora": "17:30",
-    "sede": "GM",
-    "estado": "Finalizado",
-    "p1": "Scattularo, Agustina / Tunich, Florencia Belen",
-    "p2": "Elisseche, Alejandra / Varela, Fiorella",
-    "res": "4/6 7/5 6/4",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-21 20:38",
-  "partidos": [
-   {
-    "codigo": "005002-D7-2",
-    "cat": "Damas 7ma",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-21",
-    "hora": "17:30",
-    "sede": "GM",
-    "estado": "Finalizado",
-    "p1": "Banegas, Guadalupe / Waczynski, Brenda",
-    "p2": "Bogado, Florencia / Rodríguez, Julieta",
-    "res": "6/4 7/5",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-21 21:38",
-  "partidos": [
-   {
-    "codigo": "005002-C5+40-6",
-    "cat": "Caballeros 5ta +40",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "18:45",
-    "sede": "GM",
-    "estado": "Finalizado",
-    "p1": "Macaudier, Esteban / Rocha, Juan",
-    "p2": "Duette, Ezequiel Alejandro / Quintana, Jorge",
-    "res": "6/3 7/5",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-C6+40-5",
-    "cat": "Caballeros 6ta +40",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "18:45",
-    "sede": "GM",
-    "estado": "Finalizado",
-    "p1": "Dell Orto, Raúl Enrique / Ledesma, Cristian Horacio",
-    "p2": "Epifani, Pablo Andrés / Nelson, Carlos Daniel",
-    "res": "7/5 6/2",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-D6-5",
-    "cat": "Damas 6ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "18:45",
-    "sede": "GM",
-    "estado": "Finalizado",
-    "p1": "Guerra, Luciana / Ruiz Díaz, Lucía",
-    "p2": "García Pereira, Daniela / Natasha, Krassevich",
-    "res": "7/5 6/4",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-21 22:08",
-  "partidos": [
-   {
-    "codigo": "005002-C4-6",
-    "cat": "Caballeros 4ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "17:30",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Bravo, Iván Alexis / Pérez, Cristian Fernando",
-    "p2": "Lorefice, Fernando Adrián / Reynoso, Julio Leandro",
-    "res": "6/7 6/3 6/2",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-C5-1",
-    "cat": "Caballeros 5ta",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-21",
-    "hora": "17:30",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Esquivel, Nahuel / Yirula, David Ezequiel",
-    "p2": "Delfini, Gastón / Lamelo, Lautaro",
-    "res": "6/2 6/3",
-    "gan": 1
-   },
-   {
-    "codigo": "005002-C5-6",
-    "cat": "Caballeros 5ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "17:30",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Cavazzoni, Joaquín / Montes de Oca, Matías",
-    "p2": "Moya, Bruno / Segovia, Agustín",
-    "res": "6/4 6/4",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-C5+40-5",
-    "cat": "Caballeros 5ta +40",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "18:45",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Acosta, Alejandro / Silva, Diego Fernando",
-    "p2": "Buono, Juan José / Nicotera, José",
-    "res": "6/4 6/4",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-C6-6",
-    "cat": "Caballeros 6ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "18:45",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Bravo, David / Guerrero, Julián Alejandro",
-    "p2": "Carpio, Federico / Courtis, Matías",
-    "res": "6/1 6/4",
-    "gan": 1
-   },
-   {
-    "codigo": "005002-D5-6",
-    "cat": "Damas 5ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "18:45",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Pastorella, María Laura / Yeza, Silvana Valeria",
-    "p2": "Chapuis, Jacqueline / Velázquez, Carolina Belen",
-    "res": "6/2 6/1",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-21 23:08",
-  "partidos": [
-   {
-    "codigo": "005002-C4-5",
-    "cat": "Caballeros 4ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "20:00",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Sandoval, Matías Leandro / Silva, Bruno Jorge",
-    "p2": "Martínez, Agustín / Pacheco, Ignacio",
-    "res": "6/4 6/4",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-C7-5",
-    "cat": "Caballeros 7ma",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "20:00",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Escobar, Mauricio / Fuenzalida, Javier",
-    "p2": "Capitina, Gabriel / Rojas, Cristian",
-    "res": "6/2 6/3",
-    "gan": 1
-   },
-   {
-    "codigo": "005002-D7-6",
-    "cat": "Damas 7ma",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "20:00",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Ceballos, Emma / Mutti Salort, Trinidad",
-    "p2": "Lloveras, Karen / Piccinini, Macarena",
-    "res": "1/6 6/4 6/1",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI005-002",
   "hora": "2026-11-21 23:37",
   "partidos": [
    {
@@ -2010,7 +1793,8 @@
     "res": "6/2 6/2",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI015-001",
@@ -2179,7 +1963,8 @@
     "res": "6/1 6/0",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI015-001",
@@ -2538,6 +2323,13 @@
     "res": "6/1 6/2",
     "gan": 1
    }
+  ],
+  "hechos": [
+   "006002-C5-3",
+   "006002-C5-4",
+   "006002-C6+35-3",
+   "006002-C6+35-4",
+   "006002-D4-2"
   ]
  },
  {
@@ -2583,7 +2375,8 @@
     "res": "6/1 3/6 6/0",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2654,7 +2447,8 @@
     "res": "WO 6/0 6/0",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI015-001",
@@ -2719,6 +2513,29 @@
     "res": "6/4 5/7 6/4",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "006002-D4-3"
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 18:38",
+  "partidos": [
+   {
+    "codigo": "006002-C6-4",
+    "cat": "Caballeros 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "López del Molino, Juan / San Pedro, Emanuel Oscar",
+    "p2": "Calello, Adrián / Gutiérrez, Martín",
+    "res": "6/4 7/6",
+    "gan": 2
+   }
+  ],
+  "dibujada": true
  }
 ]
