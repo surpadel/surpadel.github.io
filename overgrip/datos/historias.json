@@ -2617,7 +2617,8 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|azul|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1128-1838-1.png",
   "alt": "Cuartos: Caballeros 3ra, ganaron Medina P. / Moran L. 6/3 6/4; Caballeros 5ta, ganaron Funes C. / Ventrice E. 1/6 7/6 6/3; Caballeros 5ta, ganaron Gatti S. / Lamelo L. 7/5 6/4; Caballeros 5ta +40, ganaron Castillo J. / Marcote S. 6/7 6/4 6/3; Caballeros 5ta +40, ganaron Ferreiro C. / Ruiz D. 6/2 5/7 6/4; Caballeros 6ta, ganaron Cufone L. / Domínguez M. 6/1 6/2",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:38",
@@ -2636,7 +2637,8 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|azul|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1128-1838-2.png",
   "alt": "Cuartos: Caballeros 6ta, ganaron Conde Meira M. / Salvatierra M. 7/5 6/2; Caballeros 6ta, ganaron Calello A. / Gutiérrez M. 6/4 7/6; Caballeros 6ta +35, ganaron Peter D. / Torres M. 7/6 6/4; Caballeros 6ta +35, ganaron Tejeda A. / Vallejos P. 6/2 6/2; Caballeros 6ta +45, ganaron Roberto Daniel Sosa R. / Urrejola R. 6/0 6/7 6/1; Caballeros 6ta +45, ganaron Cabral A. / Chavez G. 6/3 6/3",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:38",
@@ -2653,7 +2655,8 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|azul|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1128-1838-3.png",
   "alt": "Cuartos: Caballeros 7ma, ganaron Jara J. / Medina L. 7/5 7/5; Caballeros 7ma, ganaron Bonaffini E. / Jose I. 7/6 6/4; Caballeros 7ma, ganaron Alonso K. / Sanabria N. 6/2 6/4; Caballeros 7ma, ganaron Borras C. / Roberts K. 6/2 6/2",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:38",
@@ -2671,7 +2674,8 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-rosa-1128-1838-1.png",
   "alt": "Cuartos: Damas 4ta, ganaron Álvarez P. / Profitos J. 6/2 6/3; Damas 4ta, ganaron Bisquerra S. / Centurion A. 6/3 6/3; Damas 4ta, ganaron Marchetta G. / Urrutia G. 2/6 6/3 6/2; Damas 4ta, ganaron Fotia M. / Núñez N. 6/4 5/7 6/4; Damas 5ta, ganaron González L. / Stanganelli A. 7/6 6/0",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:38",
@@ -2689,7 +2693,8 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-rosa-1128-1838-2.png",
   "alt": "Cuartos: Damas 5ta, ganaron Burgos N. / Torres T. 6/3 6/2; Damas 5ta, ganaron Pastorella M. / Román L. 6/4 6/4; Damas 5ta, ganaron Movia M. / Velázquez C. 6/4 2/6 6/1; Damas 6ta, ganaron Debasto A. / Demaria Lamas M. 6/3 6/4; Damas 6ta, ganaron Scattularo A. / Tunich F. 6/1 6/2",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 18:38",
@@ -2707,6 +2712,7 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-rosa-1128-1838-3.png",
   "alt": "Cuartos: Damas 6ta, ganaron Duperré M. / Robles G. 6/4 6/4; Damas 6ta, ganaron Boveri Ansaldo L. / Palena S. 6/2 6/4; Damas 7ma, ganaron Bosnach G. / Flores M. 6/1 6/2; Damas 7ma, ganaron Roman M. / Yewszel M. 6/1 6/0; Damas 7ma, ganaron Barrios S. / Flamingo J. 6/1 3/6 6/0",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  }
 ]
