@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 16:08",
+"actualizado": "2026-11-28 18:08",
 "cruces": {
 "015001-C2-58": {
 "cat": "Caballeros 2da",
@@ -232,13 +232,13 @@
 "015001-C4-59": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "13:30",
 "inst": "Cuartos de Final",
 "p1": "Chijlis, Germán / Piñero, Sebastián",
 "p2": "H. Martínez, Gastón / Ocampo, Rodrigo",
-"res": "",
+"res": "3/6 6/2 7/6",
 "sede": "Boulevard 81"
 },
 "015001-C4-60": {
@@ -272,7 +272,7 @@
 "gan": null,
 "hora": "13:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "H. Martínez, Gastón / Ocampo, Rodrigo",
 "p2": "Kaethler, Juan Pablo / Romero, Guillermo",
 "res": "",
 "sede": "Boulevard 81"
@@ -952,13 +952,13 @@
 "015001-D7-58": {
 "cat": "Damas 7ma",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:30",
 "inst": "Cuartos de Final",
 "p1": "González Taverna, Verónica / Iribertegui, Julieta",
 "p2": "Grioni, Rocío / Picardo, María Mercedes",
-"res": "",
+"res": "3/6 6/3 6/3",
 "sede": "Boulevard 81"
 },
 "015001-D7-59": {
@@ -993,7 +993,7 @@
 "hora": "14:30",
 "inst": "Semifinal",
 "p1": "Cuartas, Melisa / Vera, Laura",
-"p2": "",
+"p2": "González Taverna, Verónica / Iribertegui, Julieta",
 "res": "",
 "sede": "Boulevard 81"
 },

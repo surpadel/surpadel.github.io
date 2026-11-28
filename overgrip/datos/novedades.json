@@ -2198,7 +2198,8 @@
     "res": "6/1 6/2",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI015-001",
@@ -2374,20 +2375,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "015001-C4-57",
-   "015001-C4-60",
-   "015001-C5-58",
-   "015001-C5-59",
-   "015001-C5-60",
-   "015001-C6+45-58",
-   "015001-C6+45-60",
-   "015001-C6-58",
-   "015001-C7-51",
-   "015001-C7-54",
-   "015001-C7-55",
-   "015001-C7-57"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI015-001",
@@ -2432,7 +2420,8 @@
     "res": "6/4 2/6 6/1",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI015-001",
@@ -2464,7 +2453,8 @@
     "res": "3/6 6/2 7/6",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2663,6 +2653,71 @@
     "p2": "Piersantolini, Mauro / Quaranta, Edgardo",
     "res": "WO 6/0 6/0",
     "gan": 1
+   }
+  ]
+ },
+ {
+  "torneo": "TEO-CLI015-001",
+  "hora": "2026-11-28 18:08",
+  "partidos": [
+   {
+    "codigo": "015001-C4-59",
+    "cat": "Caballeros 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "13:30",
+    "sede": "Boulevard 81",
+    "estado": "Finalizado",
+    "p1": "Chijlis, Germán / Piñero, Sebastián",
+    "p2": "H. Martínez, Gastón / Ocampo, Rodrigo",
+    "res": "3/6 6/2 7/6",
+    "gan": 2
+   },
+   {
+    "codigo": "015001-D7-58",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "Boulevard 81",
+    "estado": "Finalizado",
+    "p1": "González Taverna, Verónica / Iribertegui, Julieta",
+    "p2": "Grioni, Rocío / Picardo, María Mercedes",
+    "res": "3/6 6/3 6/3",
+    "gan": 1
+   }
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 18:08",
+  "partidos": [
+   {
+    "codigo": "006002-C7-6",
+    "cat": "Caballeros 7ma",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Bonaffini, Esteban / Jose, Isaias",
+    "p2": "Alonso, Kevin Alberto / Sanabria, Néstor José",
+    "res": "4/6 6/4 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D4-3",
+    "cat": "Damas 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "14:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Arrechea, Rosario / Refort, María Mercedes",
+    "p2": "Fotia, Martina / Núñez, Nicole",
+    "res": "6/4 5/7 6/4",
+    "gan": 2
    }
   ]
  }

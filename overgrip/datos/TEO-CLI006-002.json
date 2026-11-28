@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 17:38",
+"actualizado": "2026-11-28 18:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -268,7 +268,7 @@
 "006002-C5+40-2": {
 "cat": "Caballeros 5ta +40",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:30",
 "inst": "Cuartos de Final",
@@ -676,7 +676,7 @@
 "006002-C7+40-1": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:30",
 "inst": "Cuartos de Final",
@@ -820,13 +820,13 @@
 "006002-C7-6": {
 "cat": "Caballeros 7ma",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:30",
 "inst": "Semifinal",
 "p1": "Bonaffini, Esteban / Jose, Isaias",
 "p2": "Alonso, Kevin Alberto / Sanabria, Néstor José",
-"res": "",
+"res": "4/6 6/4 6/3",
 "sede": "La Meca Quilmes"
 },
 "006002-C7-7": {
@@ -837,14 +837,14 @@
 "hora": "15:30",
 "inst": "Final",
 "p1": "Borras, Cristian Walter / Roberts, Kevin",
-"p2": "",
+"p2": "Bonaffini, Esteban / Jose, Isaias",
 "res": "",
 "sede": "La Meca Quilmes"
 },
 "006002-D2-1": {
 "cat": "Damas 2da",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:30",
 "inst": "Cuartos de Final",
@@ -940,13 +940,13 @@
 "006002-D4-3": {
 "cat": "Damas 4ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:30",
 "inst": "Cuartos de Final",
 "p1": "Arrechea, Rosario / Refort, María Mercedes",
 "p2": "Fotia, Martina / Núñez, Nicole",
-"res": "",
+"res": "6/4 5/7 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-D4-4": {
@@ -980,7 +980,7 @@
 "gan": null,
 "hora": "18:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Fotia, Martina / Núñez, Nicole",
 "p2": "Marchetta, Gabriela / Urrutia, Gabriela",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -1168,7 +1168,7 @@
 "006002-D7-1": {
 "cat": "Damas 7ma",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:30",
 "inst": "Cuartos de Final",
