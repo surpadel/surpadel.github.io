@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 20:08",
+"actualizado": "2026-11-28 20:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -340,13 +340,13 @@
 "006002-C5-1": {
 "cat": "Caballeros 5ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:00",
 "inst": "Cuartos de Final",
 "p1": "Aristimuño, Gastón / Cavazzoni, Joaquín",
 "p2": "Mora, Nahuel / Torbay, Nicolás",
-"res": "",
+"res": "6/0 6/0",
 "sede": "La Meca Quilmes"
 },
 "006002-C5-2": {
@@ -392,7 +392,7 @@
 "gan": null,
 "hora": "22:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Aristimuño, Gastón / Cavazzoni, Joaquín",
 "p2": "Garcia Perales, Lucio / Soler, Gustavo Julián",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -1168,13 +1168,13 @@
 "006002-D7-1": {
 "cat": "Damas 7ma",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:30",
 "inst": "Cuartos de Final",
 "p1": "Orellana, Melany Milagros / Yaniri, Mariana Noemi",
 "p2": "Ali, Yessica / Toledo, Cintia",
-"res": "",
+"res": "6/2 5/7 6/1",
 "sede": "La Meca Quilmes"
 },
 "006002-D7-2": {
@@ -1220,7 +1220,7 @@
 "gan": null,
 "hora": "12:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Orellana, Melany Milagros / Yaniri, Mariana Noemi",
 "p2": "Bosnach, Gisela / Flores, María Elisa",
 "res": "",
 "sede": "La Meca Quilmes"
