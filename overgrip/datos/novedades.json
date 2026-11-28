@@ -1,183 +1,5 @@
 [
  {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-21 23:37",
-  "partidos": [
-   {
-    "codigo": "005002-D6-6",
-    "cat": "Damas 6ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "21:15",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Scattularo, Agustina / Tunich, Florencia Belen",
-    "p2": "Alcaraz, Azul Anabella / Giorcelli, Mailen",
-    "res": "6/4 6/4",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-22 08:37",
-  "partidos": [
-   {
-    "codigo": "005002-C5-5",
-    "cat": "Caballeros 5ta",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "21:15",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Esquivel, Nahuel / Yirula, David Ezequiel",
-    "p2": "Chamorro, Sebastián / González, Tomás",
-    "res": "4/6 6/0 6/2 (abandono)",
-    "gan": 1
-   },
-   {
-    "codigo": "005002-D7-5",
-    "cat": "Damas 7ma",
-    "inst": "Semifinal",
-    "dia": "2026-11-21",
-    "hora": "21:15",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Bosnach, Gisela / Drab, Rocío",
-    "p2": "Banegas, Guadalupe / Waczynski, Brenda",
-    "res": "5/7 7/5 6/4",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-22 10:37",
-  "partidos": [
-   {
-    "codigo": "011001-C7-34",
-    "cat": "Caballeros 7ma",
-    "inst": "16avos",
-    "dia": "2026-11-22",
-    "hora": "09:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Marazzato, Franco Ariel / Méndez, Dylan",
-    "p2": "Lecce, Carlos / Vilanova, Sergio Rolando",
-    "res": "6/4 6/4",
-    "gan": 2
-   },
-   {
-    "codigo": "011001-C7-39",
-    "cat": "Caballeros 7ma",
-    "inst": "16avos",
-    "dia": "2026-11-22",
-    "hora": "09:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Casciana, Matías / Sosa, Mauro Ezequiel",
-    "p2": "Condo, Luciano / Fernández, Lucas",
-    "res": "6/1 7/5",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C7-42",
-    "cat": "Caballeros 7ma",
-    "inst": "16avos",
-    "dia": "2026-11-22",
-    "hora": "09:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Ordonez, Matías / Si Filippo, Sebastián",
-    "p2": "Riffel, Nahuel Ángel / Santoro, Diego José Emilio",
-    "res": "6/2 6/4",
-    "gan": 2
-   },
-   {
-    "codigo": "011001-C7-47",
-    "cat": "Caballeros 7ma",
-    "inst": "16avos",
-    "dia": "2026-11-22",
-    "hora": "09:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Di Maio, Agustín / Sokol, Pablo",
-    "p2": "Ahumada, Thiago / Sandoval, Mateo",
-    "res": "6/1 6/3",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C5-50",
-    "cat": "Caballeros 5ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "10:00",
-    "sede": "El Portal",
-    "estado": "WO",
-    "p1": "Mori, Franco / Rodríguez, Federico",
-    "p2": "Alegre, Sergio Dario / Robledo, Ángel",
-    "res": "WO 6/0 6/0",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-22 11:37",
-  "partidos": [
-   {
-    "codigo": "011001-C5-52",
-    "cat": "Caballeros 5ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "10:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Kaufmann, Gustavo / Marchissio, Ezequiel",
-    "p2": "Jara, Alejandro Anibal / Montes, Tobias Alexander",
-    "res": "6/1 6/3",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-22 12:08",
-  "partidos": [
-   {
-    "codigo": "011001-C5-49",
-    "cat": "Caballeros 5ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "10:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Dauria, Valentino / Hernández, Martín",
-    "p2": "Aguilar, Gabriel Gastón / Rojos, Cristian",
-    "res": "4/6 6/3 7/6",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C5-51",
-    "cat": "Caballeros 5ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "10:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Daquila, César / Robledo, Benicio",
-    "p2": "Picotto, Mauro / Thomas, Rivarola",
-    "res": "6/1 7/5",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
   "torneo": "TEO-CLI011-001",
   "hora": "2026-11-22 12:37",
   "partidos": [
@@ -2537,5 +2359,128 @@
    }
   ],
   "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 19:38",
+  "partidos": [
+   {
+    "codigo": "006002-C2-1",
+    "cat": "Caballeros 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Liguori, Patricio / Páez, José",
+    "p2": "Duarte, Benjamín / Gómez, Alan",
+    "res": "6/2 5/7 6/1",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C6+45-2",
+    "cat": "Caballeros 6ta +45",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Garau, Sebastián / Sánchez, Sergio Ariel",
+    "p2": "Kirchhoff, Damián / Nieto, Fernando",
+    "res": "6/2 5/7 6/1",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D2-3",
+    "cat": "Damas 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "De Giusti, Verónica / Viegas, Carolina",
+    "p2": "Amarillo, Stefania / Mansilla, Jazmín",
+    "res": "6/2 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D5-5",
+    "cat": "Damas 5ta",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "16:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "González, Lisi / Stanganelli, Anabella",
+    "p2": "Burgos, Noelia Annabella / Torres, Tatiana",
+    "res": "6/4 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C5+40-2",
+    "cat": "Caballeros 5ta +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "17:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Duette, Hugo David / Herrera, Juan Cruz",
+    "p2": "Buono, Juan José / Nicotera, Ángel",
+    "res": "7/6 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C7+40-1",
+    "cat": "Caballeros 7ma +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "17:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Auada, Jymmy / Dziewulski, Javier",
+    "p2": "Aramburu, Alejandro / Sarineti, Matías",
+    "res": "6/0 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-D2-1",
+    "cat": "Damas 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "17:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Penillas, Florencia / Sánchez, Adriana",
+    "p2": "Löffler, Mía / Prado, Maira",
+    "res": "6/4 7/5",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D4-5",
+    "cat": "Damas 4ta",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "17:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Álvarez, Paula Daniela / Profitos, Juliana",
+    "p2": "Bisquerra, Sandra / Centurion, Adriana",
+    "res": "6/4 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C5-2",
+    "cat": "Caballeros 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "18:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Garcia Perales, Lucio / Soler, Gustavo Julián",
+    "p2": "Blasco, Francisco / Montes de Oca, Matías",
+    "res": "6/1 6/4",
+    "gan": 1
+   }
+  ]
  }
 ]
