@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 18:08",
+"actualizado": "2026-11-29 08:38",
 "cruces": {
 "015001-C2-58": {
 "cat": "Caballeros 2da",
@@ -292,13 +292,13 @@
 "015001-C5-57": {
 "cat": "Caballeros 5ta",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "21:00",
 "inst": "Cuartos de Final",
 "p1": "Pérez, Cristian Hernán / Pozzi, Franco",
 "p2": "Castelli, Germán / Marasa, Matías Ezequiel",
-"res": "",
+"res": "4/6 6/2 6/1",
 "sede": "Boulevard 81"
 },
 "015001-C5-58": {
@@ -344,7 +344,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Pérez, Cristian Hernán / Pozzi, Franco",
 "p2": "Juaristi, Nahuel / Rodríguez, Gonzalo",
 "res": "",
 "sede": "Boulevard 81"

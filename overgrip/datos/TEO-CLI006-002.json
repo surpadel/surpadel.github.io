@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 08:08",
+"actualizado": "2026-11-29 08:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -196,25 +196,25 @@
 "006002-C4-3": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Mandile, Guillermo / Mazzei, Guido Ricardo",
 "p2": "Álvarez, Juan Manuel / Bravo, Iván",
-"res": "",
+"res": "6/3 6/1",
 "sede": "La Meca Quilmes"
 },
 "006002-C4-4": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Ferreyra, Valentino / Iturriza, Emanuel Joaquín",
 "p2": "Maya, Diego Javier / Prado, Gabriel",
-"res": "",
+"res": "7/6 6/3",
 "sede": "La Meca Quilmes"
 },
 "006002-C4-5": {
@@ -236,8 +236,8 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Semifinal",
-"p1": "",
-"p2": "",
+"p1": "Mandile, Guillermo / Mazzei, Guido Ricardo",
+"p2": "Ferreyra, Valentino / Iturriza, Emanuel Joaquín",
 "res": "",
 "sede": "La Meca Quilmes"
 },
