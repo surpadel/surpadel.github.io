@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 21:38",
+"actualizado": "2026-11-28 23:09",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -388,7 +388,7 @@
 "006002-C5-5": {
 "cat": "Caballeros 5ta",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:30",
 "inst": "Semifinal",
@@ -700,7 +700,7 @@
 "006002-C7+40-3": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:15",
 "inst": "Cuartos de Final",
