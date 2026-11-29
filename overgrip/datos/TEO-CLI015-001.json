@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 16:38",
+"actualizado": "2026-11-29 18:08",
 "cruces": {
 "015001-C2-58": {
 "cat": "Caballeros 2da",
@@ -257,7 +257,7 @@
 "cat": "Caballeros 4ta",
 "dia": "2026-11-29",
 "estado": "Finalizado",
-"gan": 1,
+"gan": 2,
 "hora": "13:00",
 "inst": "Semifinal",
 "p1": "González, Damián / Vaccari, Franco Nahuel",
@@ -284,7 +284,7 @@
 "gan": null,
 "hora": "17:30",
 "inst": "Final",
-"p1": "González, Damián / Vaccari, Franco Nahuel",
+"p1": "Russo, Agustín / Ventureira, Nicolás Manuel",
 "p2": "H. Martínez, Gastón / Ocampo, Rodrigo",
 "res": "",
 "sede": "Boulevard 81"

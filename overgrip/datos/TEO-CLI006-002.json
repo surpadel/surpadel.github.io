@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 17:38",
+"actualizado": "2026-11-29 18:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -1156,7 +1156,7 @@
 "006002-D6-7": {
 "cat": "Damas 6ta",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Final",
@@ -1240,7 +1240,7 @@
 "006002-D7-7": {
 "cat": "Damas 7ma",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Final",
