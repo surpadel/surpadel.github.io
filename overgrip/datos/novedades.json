@@ -1,97 +1,5 @@
 [
  {
-  "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-22 19:07",
-  "partidos": [
-   {
-    "codigo": "011001-C6-39",
-    "cat": "Caballeros 6ta",
-    "inst": "16avos",
-    "dia": "2026-11-22",
-    "hora": "14:30",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Muriel, Jorge / Peralta, Brian",
-    "p2": "Cepeda, Carlos / Duarte, Genaro",
-    "res": "3/6 7/6 6/2",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C6-53",
-    "cat": "Caballeros 6ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "17:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Conde Meira, Matías / Salvatierra, Marcelo",
-    "p2": "Daureli, Maximiliano / Vera, Carlos Andrés",
-    "res": "5/7 6/4 6/4",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C7-54",
-    "cat": "Caballeros 7ma",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "17:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Livoi, Brian Nahuel / Melia, Luciano",
-    "p2": "Di Marco, Gian Franco / Garcia, Federico",
-    "res": "7/5 6/2",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-22 20:07",
-  "partidos": [
-   {
-    "codigo": "011001-C6-51",
-    "cat": "Caballeros 6ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "17:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Buenaventura, Alejandro / Robledo, Guillermo",
-    "p2": "Fons, Pablo Alberto / Roura, Ignacio Daniel",
-    "res": "4/6 6/4 6/4",
-    "gan": 2
-   },
-   {
-    "codigo": "011001-C7-55",
-    "cat": "Caballeros 7ma",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "17:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Achar, Rodrigo / Casarero, Jonathan",
-    "p2": "Jaime, Facundo / Jamardo, Agustín",
-    "res": "6/1 7/6",
-    "gan": 2
-   },
-   {
-    "codigo": "011001-C6-56",
-    "cat": "Caballeros 6ta",
-    "inst": "Octavos de Final",
-    "dia": "2026-11-22",
-    "hora": "18:15",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Garay, Diego / Gómez, Agustín",
-    "p2": "Maldonado, Matías Damián / Parra, Nicolás",
-    "res": "6/1 6/3",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
   "torneo": "TEO-CLI005-002",
   "hora": "2026-11-22 20:07",
   "partidos": [
@@ -2870,22 +2778,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "015001-C4-58",
-   "015001-C4-61",
-   "015001-C4-62",
-   "015001-C5-62",
-   "015001-C6+45-61",
-   "015001-C6+45-62",
-   "015001-C6-61",
-   "015001-C6-62",
-   "015001-C7-58",
-   "015001-C7-59",
-   "015001-C7-60",
-   "015001-D6-57",
-   "015001-D6-58",
-   "015001-D6-59"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -3079,6 +2972,51 @@
   ],
   "hechos": [
    "006002-C2-6"
+  ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-29 20:08",
+  "partidos": [
+   {
+    "codigo": "006002-C6-7",
+    "cat": "Caballeros 6ta",
+    "inst": "Final",
+    "dia": "2026-11-29",
+    "hora": "17:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Conde Meira, Matías / Salvatierra, Marcelo",
+    "p2": "Calello, Adrián / Gutiérrez, Martín",
+    "res": "6/4 6/7 6/1",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D6-7",
+    "cat": "Damas 6ta",
+    "inst": "Final",
+    "dia": "2026-11-29",
+    "hora": "17:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Boveri Ansaldo, Lola / Palena, Sofía",
+    "p2": "Scattularo, Agustina / Tunich, Florencia Belen",
+    "res": "7/5 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C7+40-7",
+    "cat": "Caballeros 7ma +40",
+    "inst": "Final",
+    "dia": "2026-11-29",
+    "hora": "18:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Aramburu, Alejandro / Sarineti, Matías",
+    "p2": "Oberto, Cristian / Palavecino, Ezequiel",
+    "res": "4/6 6/2 6/2",
+    "gan": 1
+   }
   ]
  }
 ]
