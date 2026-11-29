@@ -2525,5 +2525,141 @@
    "006002-D4-6",
    "006002-D5-6"
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 23:38",
+  "partidos": [
+   {
+    "codigo": "006002-C5-6",
+    "cat": "Caballeros 5ta",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "19:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Funes, Carlos / Ventrice, Ezequiel",
+    "p2": "Gatti, Sergio / Lamelo, Lautaro",
+    "res": "7/5 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C2-2",
+    "cat": "Caballeros 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "20:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Britez, Elian / Carvallo, Pablo",
+    "p2": "Dujmovic, Julián / Nugnes, Nicolás",
+    "res": "6/3 3/6 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C2-4",
+    "cat": "Caballeros 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "20:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Giovini, Matías Leonel / Piaggio, Germán",
+    "p2": "Covucci, Leandro / Vélez, Matías",
+    "res": "6/4 7/5",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C3-2",
+    "cat": "Caballeros 3ra",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "20:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Scorsa, Carlos / Zamorano, Esteban",
+    "p2": "Escobar, Benjamín / Günther, Mauro Daniel",
+    "res": "6/3 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C4-1",
+    "cat": "Caballeros 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "20:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Benítez, Lucas / Libertini, Matías",
+    "p2": "Saurel, Javier / Simonetti, Rodrigo",
+    "res": "6/3 7/5",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C4-2",
+    "cat": "Caballeros 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "20:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Lorefice, Fernando Adrián / Romero, Federico",
+    "p2": "González, Maximiliano / Regueira, Juan",
+    "res": "7/5 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C6+45-5",
+    "cat": "Caballeros 6ta +45",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "20:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Boscato, Pablo Javier / Epifani, Pablo Andrés",
+    "p2": "Kirchhoff, Damián / Nieto, Fernando",
+    "res": "6/2 5/7 7/6",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C3-3",
+    "cat": "Caballeros 3ra",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "20:45",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Daquila, Leandro / Galeano, Matías Gustavo",
+    "p2": "Benz, Daniel / Coronel, Salvador",
+    "res": "6/2 4/6 7/6",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C6+35-2",
+    "cat": "Caballeros 6ta +35",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "21:50",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Remorino, Nahuel / Zabala, Lucas",
+    "p2": "Fernández, Maximiliano / Gutiérrez, Antonio",
+    "res": "6/2 6/1",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C5+40-5",
+    "cat": "Caballeros 5ta +40",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "22:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Bagnati, Diego / Nicotera, José",
+    "p2": "Buono, Juan José / Nicotera, Ángel",
+    "res": "6/3 6/1",
+    "gan": 1
+   }
+  ]
  }
 ]
