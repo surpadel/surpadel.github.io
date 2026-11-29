@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 00:08",
+"actualizado": "2026-11-29 08:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -388,13 +388,13 @@
 "006002-C5-5": {
 "cat": "Caballeros 5ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:30",
 "inst": "Semifinal",
 "p1": "Aristimuño, Gastón / Cavazzoni, Joaquín",
 "p2": "Garcia Perales, Lucio / Soler, Gustavo Julián",
-"res": "",
+"res": "7/5 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C5-6": {
@@ -416,7 +416,7 @@
 "gan": null,
 "hora": "15:30",
 "inst": "Final",
-"p1": "",
+"p1": "Garcia Perales, Lucio / Soler, Gustavo Julián",
 "p2": "Gatti, Sergio / Lamelo, Lautaro",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -424,13 +424,13 @@
 "006002-C6+35-1": {
 "cat": "Caballeros 6ta +35",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "21:50",
 "inst": "Cuartos de Final",
 "p1": "Angio, Leonardo / Casasola, Emanuel",
 "p2": "Maldonado, Marcelo / Vera, Carlos Andrés",
-"res": "",
+"res": "7/5 7/6",
 "sede": "La Meca Quilmes"
 },
 "006002-C6+35-2": {
@@ -476,7 +476,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Maldonado, Marcelo / Vera, Carlos Andrés",
 "p2": "Remorino, Nahuel / Zabala, Lucas",
 "res": "",
 "sede": "La Meca Quilmes"

@@ -2771,5 +2771,84 @@
   "en_buffer": "6b0b744d5d4376bde3eef9d4",
   "modo": "auto",
   "publicada_en": "2026-11-28 21:39"
+ },
+ {
+  "creada": "2026-11-29 08:08",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Cuartos de Final",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C2-1": "6/2 5/7 6/1",
+   "006002-C2-2": "6/3 3/6 6/4",
+   "006002-C2-4": "6/4 7/5",
+   "006002-C3-4": "6/4 6/4",
+   "006002-C3-2": "6/3 6/3",
+   "006002-C3-3": "6/2 4/6 7/6"
+  },
+  "archivo": "TEO-CLI006-002/cuartos-azul-1129-0808-1.png",
+  "grupo": "TEO-CLI006-002|Cuartos de Final|azul|2026-11-28",
+  "demorados": [
+   "006002-C4-3",
+   "006002-C4-4"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1129-0808-1.png",
+  "alt": "Cuartos: Caballeros 2da, ganaron Liguori P. / Páez J. 6/2 5/7 6/1; Caballeros 2da, ganaron Britez E. / Carvallo P. 6/3 3/6 6/4; Caballeros 2da, ganaron Covucci L. / Vélez M. 6/4 7/5; Caballeros 3ra, ganaron Cattaneo M. / Huenchuquir N. 6/4 6/4; Caballeros 3ra, ganaron Escobar B. / Günther M. 6/3 6/3; Caballeros 3ra, ganaron Daquila L. / Galeano M. 6/2 4/6 7/6",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 08:08",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Cuartos de Final",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C4-1": "6/3 7/5",
+   "006002-C4-2": "7/5 6/2",
+   "006002-C5-2": "6/1 6/4",
+   "006002-C5-1": "6/0 6/0",
+   "006002-C5+40-2": "7/6 6/2",
+   "006002-C6-3": "6/3 3/6 6/3"
+  },
+  "archivo": "TEO-CLI006-002/cuartos-azul-1129-0808-2.png",
+  "grupo": "TEO-CLI006-002|Cuartos de Final|azul|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1129-0808-2.png",
+  "alt": "Cuartos: Caballeros 4ta, ganaron Saurel J. / Simonetti R. 6/3 7/5; Caballeros 4ta, ganaron Lorefice F. / Romero F. 7/5 6/2; Caballeros 5ta, ganaron Garcia Perales L. / Soler G. 6/1 6/4; Caballeros 5ta, ganaron Aristimuño G. / Cavazzoni J. 6/0 6/0; Caballeros 5ta +40, ganaron Buono J. / Nicotera Á. 7/6 6/2; Caballeros 6ta, ganaron Castro M. / Maldonado M. 6/3 3/6 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 08:08",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Cuartos de Final",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C6+35-2": "6/2 6/1",
+   "006002-C6+35-1": "7/5 7/6",
+   "006002-C6+45-2": "6/2 5/7 6/1",
+   "006002-C7+40-1": "6/0 6/2",
+   "006002-C7+40-2": "6/4 1/6 6/2",
+   "006002-C7+40-3": "4/6 6/0 6/3"
+  },
+  "archivo": "TEO-CLI006-002/cuartos-azul-1129-0808-3.png",
+  "grupo": "TEO-CLI006-002|Cuartos de Final|azul|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1129-0808-3.png",
+  "alt": "Cuartos: Caballeros 6ta +35, ganaron Remorino N. / Zabala L. 6/2 6/1; Caballeros 6ta +35, ganaron Maldonado M. / Vera C. 7/5 7/6; Caballeros 6ta +45, ganaron Garau S. / Sánchez S. 6/2 5/7 6/1; Caballeros 7ma +40, ganaron Aramburu A. / Sarineti M. 6/0 6/2; Caballeros 7ma +40, ganaron Casal W. / López W. 6/4 1/6 6/2; Caballeros 7ma +40, ganaron Oberto C. / Palavecino E. 4/6 6/0 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 08:08",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Semifinal",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C5-6": "7/5 6/2",
+   "006002-C5-5": "7/5 6/4",
+   "006002-C5+40-6": "6/4 6/4",
+   "006002-C5+40-5": "6/3 6/1",
+   "006002-C6+45-5": "6/2 5/7 7/6"
+  },
+  "archivo": "TEO-CLI006-002/semifinal-azul-1129-0808-1.png",
+  "grupo": "TEO-CLI006-002|Semifinal|azul|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-azul-1129-0808-1.png",
+  "alt": "Semifinales: Caballeros 5ta, ganaron Gatti S. / Lamelo L. 7/5 6/2; Caballeros 5ta, ganaron Garcia Perales L. / Soler G. 7/5 6/4; Caballeros 5ta +40, ganaron Ferreiro C. / Ruiz D. 6/4 6/4; Caballeros 5ta +40, ganaron Bagnati D. / Nicotera J. 6/3 6/1; Caballeros 6ta +45, ganaron Boscato P. / Epifani P. 6/2 5/7 7/6",
+  "publicada": false
  }
 ]

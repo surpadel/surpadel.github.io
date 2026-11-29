@@ -2375,12 +2375,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "006002-D2-1",
-   "006002-D2-3",
-   "006002-D4-5",
-   "006002-D5-5"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2433,9 +2428,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "006002-D7-1"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2520,11 +2513,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "006002-D2-2",
-   "006002-D4-6",
-   "006002-D5-6"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2660,7 +2649,8 @@
     "res": "6/3 6/1",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI006-002",
@@ -2692,6 +2682,40 @@
     "res": "4/6 6/0 6/3",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-29 08:08",
+  "partidos": [
+   {
+    "codigo": "006002-C6+35-1",
+    "cat": "Caballeros 6ta +35",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "21:50",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Angio, Leonardo / Casasola, Emanuel",
+    "p2": "Maldonado, Marcelo / Vera, Carlos Andrés",
+    "res": "7/5 7/6",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C5-5",
+    "cat": "Caballeros 5ta",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "22:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Aristimuño, Gastón / Cavazzoni, Joaquín",
+    "p2": "Garcia Perales, Lucio / Soler, Gustavo Julián",
+    "res": "7/5 6/4",
+    "gan": 2
+   }
+  ],
+  "dibujada": true
  }
 ]
