@@ -2749,7 +2749,8 @@
   "grupo": "TEO-CLI006-002|Cuartos de Final|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-rosa-1128-2139-1.png",
   "alt": "Cuartos: Damas 2da, ganaron De Giusti V. / Viegas C. 6/2 6/4; Damas 2da, ganaron Penillas F. / Sánchez A. 6/4 7/5; Damas 2da, ganaron Manco S. / Mazzolini O. 6/2 6/2; Damas 7ma, ganaron Orellana M. / Yaniri M. 6/2 5/7 6/1",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-28 21:39",
@@ -2766,6 +2767,9 @@
   "grupo": "TEO-CLI006-002|Semifinal|rosa|2026-11-28",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-rosa-1128-2139-1.png",
   "alt": "Semifinales: Damas 4ta, ganaron Álvarez P. / Profitos J. 6/4 6/4; Damas 4ta, ganaron Fotia M. / Núñez N. 6/4 5/7 6/4; Damas 5ta, ganaron Burgos N. / Torres T. 6/4 6/3; Damas 5ta, ganaron Pastorella M. / Román L. 7/5 6/7 7/6",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b0b744d5d4376bde3eef9d4",
+  "modo": "auto",
+  "publicada_en": "2026-11-28 21:39"
  }
 ]
