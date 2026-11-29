@@ -2953,7 +2953,8 @@
   "suelta": true,
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1129-1639-1.png",
   "alt": "Cuartos: Caballeros 4ta, ganaron Russo A. / Ventureira N. 6/3 6/3",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-29 16:39",
@@ -2969,7 +2970,8 @@
   "grupo": "TEO-CLI015-001|Cuartos de Final|azul|2026-11-29",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1129-1639-1.png",
   "alt": "Cuartos: Caballeros 7ma, ganaron Lozano E. / Zavala J. 6/3 1/6 6/3; Caballeros 7ma, ganaron Barrios L. / Pérez V. 4/6 6/2 6/3; Caballeros 7ma, ganaron Rueda M. / Soto L. 1/6 6/3 6/3",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-29 16:39",
@@ -2985,7 +2987,8 @@
   "grupo": "TEO-CLI015-001|Cuartos de Final|rosa|2026-11-29",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-rosa-1129-1639-1.png",
   "alt": "Cuartos: Damas 6ta, ganaron Ruggieri A. / Sardón C. 6/1 6/4; Damas 6ta, ganaron Borba T. / Lomeña M. 6/1 6/2; Damas 6ta, ganaron Raffino C. / Ravainera E. 7/5 6/2",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-29 16:39",
@@ -3005,7 +3008,10 @@
   ],
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/semifinal-azul-1129-1639-1.png",
   "alt": "Semifinales: Caballeros 4ta, ganaron González D. / Vaccari F. 6/3 6/4; Caballeros 4ta, ganaron H. Martínez G. / Ocampo R. 1/6 6/1 6/1; Caballeros 5ta, ganaron Bortolazzo A. / Menna E. 6/4 6/4; Caballeros 6ta, ganaron Fonseca J. / San Martin J. 6/3 6/4",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b0c7f807409e3e862a74ac5",
+  "modo": "auto",
+  "publicada_en": "2026-11-29 16:39"
  },
  {
   "creada": "2026-11-29 16:39",
@@ -3021,6 +3027,9 @@
   "grupo": "TEO-CLI015-001|Semifinal|azul|2026-11-29",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/semifinal-azul-1129-1639-2.png",
   "alt": "Semifinales: Caballeros 6ta, ganaron Montuellie M. / Santilli J. 6/2 7/5; Caballeros 6ta +45, ganaron Monzon M. / Sosa F. 6/2 7/5; Caballeros 6ta +45, ganaron Garibaldi L. / Scorcelli G. 4/6 6/3 6/3",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b0c7f8bf3fb6202565f6c3e",
+  "modo": "auto",
+  "publicada_en": "2026-11-29 16:39"
  }
 ]
