@@ -1,0 +1,14 @@
+{"franja": "Mexico Major", "bajada": "Viernes · cuartos",
+ "titulo": "Quedan <span class=gold>tres</span>",
+ "bloques": [
+  {"rama": "Caballeros", "tema": "azul", "resumen": "2 a semis", "nota": "dos afuera",
+   "partidos": [{"g": "Alfonso / Libaak", "p": "Leal / Guerrero", "s": "7/6 7/5", "et": "Cuartos"},
+                {"g": "Tapia / Coello", "p": "Valenzuela / Gil", "s": "6/4 6/2", "et": "Cuartos"},
+                {"g": "Augsburger / Lebrón", "p": "Jofre / Esbrí", "s": "2/6 7/6 6/7", "et": "Cuartos"},
+                {"g": "Di Nenno / Navarro", "p": "Bautista / Bergamini", "s": "7/5 4/6 3/6", "et": "Cuartos"}]},
+  {"rama": "Damas", "tema": "rosa", "resumen": "Brea a semis", "nota": "cayó Jensen",
+   "partidos": [{"g": "Brea / Triay", "p": "Caldera / Goenaga", "s": "6/2 4/6 7/5", "et": "Cuartos"},
+                {"g": "Jensen / Icardo", "p": "Josemaría / González", "s": "1/6 0/6", "et": "Cuartos"}]}
+ ],
+ "dato": "Por la lluvia, las semis pasan al <b>domingo</b> y las finales al <b>lunes&nbsp;21&nbsp;h</b>. Alfonso ya tiene <b>boleto a las Finals</b> de Barcelona.",
+ "cred": "Domingo 19 h, semis · Seguí el Major con <b>@surpadelstore</b>"}
