@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 17:08",
+"actualizado": "2026-11-29 17:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -52,7 +52,7 @@
 "006002-C2-5": {
 "cat": "Caballeros 2da",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:30",
 "inst": "Semifinal",
@@ -64,7 +64,7 @@
 "006002-C2-6": {
 "cat": "Caballeros 2da",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:30",
 "inst": "Semifinal",
@@ -412,13 +412,13 @@
 "006002-C5-7": {
 "cat": "Caballeros 5ta",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Garcia Perales, Lucio / Soler, Gustavo Julián",
 "p2": "Gatti, Sergio / Lamelo, Lautaro",
-"res": "",
+"res": "6/2 6/1",
 "sede": "La Meca Quilmes"
 },
 "006002-C6+35-1": {
@@ -484,13 +484,13 @@
 "006002-C6+35-6": {
 "cat": "Caballeros 6ta +35",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Peter, Daniel / Torres, Maxi",
 "p2": "Tejeda, Adrián / Vallejos, Pedro Osvaldo",
-"res": "",
+"res": "4/6 7/5 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C6+35-7": {
@@ -501,7 +501,7 @@
 "hora": "18:00",
 "inst": "Final",
 "p1": "Maldonado, Marcelo / Vera, Carlos Andrés",
-"p2": "",
+"p2": "Peter, Daniel / Torres, Maxi",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -904,7 +904,7 @@
 "006002-D2-6": {
 "cat": "Damas 2da",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Final",
@@ -988,13 +988,13 @@
 "006002-D4-7": {
 "cat": "Damas 4ta",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Álvarez, Paula Daniela / Profitos, Juliana",
 "p2": "Fotia, Martina / Núñez, Nicole",
-"res": "",
+"res": "7/6 6/0",
 "sede": "La Meca Quilmes"
 },
 "006002-D5-1": {

@@ -2951,5 +2951,50 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-29 17:38",
+  "partidos": [
+   {
+    "codigo": "006002-C6+35-6",
+    "cat": "Caballeros 6ta +35",
+    "inst": "Semifinal",
+    "dia": "2026-11-29",
+    "hora": "14:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Peter, Daniel / Torres, Maxi",
+    "p2": "Tejeda, Adrián / Vallejos, Pedro Osvaldo",
+    "res": "4/6 7/5 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C5-7",
+    "cat": "Caballeros 5ta",
+    "inst": "Final",
+    "dia": "2026-11-29",
+    "hora": "15:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Garcia Perales, Lucio / Soler, Gustavo Julián",
+    "p2": "Gatti, Sergio / Lamelo, Lautaro",
+    "res": "6/2 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-D4-7",
+    "cat": "Damas 4ta",
+    "inst": "Final",
+    "dia": "2026-11-29",
+    "hora": "15:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Álvarez, Paula Daniela / Profitos, Juliana",
+    "p2": "Fotia, Martina / Núñez, Nicole",
+    "res": "7/6 6/0",
+    "gan": 2
+   }
+  ]
  }
 ]
