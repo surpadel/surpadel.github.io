@@ -2878,7 +2878,8 @@
   ],
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1129-0838-1.png",
   "alt": "Cuartos: Caballeros 5ta, ganaron Pérez C. / Pozzi F. 4/6 6/2 6/1",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-29 08:38",
@@ -2894,7 +2895,8 @@
   "suelta": true,
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-azul-1129-0838-1.png",
   "alt": "Cuartos: Caballeros 4ta, ganaron Mandile G. / Mazzei G. 6/3 6/1; Caballeros 4ta, ganaron Ferreyra V. / Iturriza E. 7/6 6/3",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-11-29 09:08",
@@ -2911,6 +2913,9 @@
   "archivo": "especiales/hoy-2026-11-29.png",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/especiales/hoy-2026-11-29.png",
   "alt": "Hoy se juega: Animal 81; Master JPQ. Seguí @surpadelstore para tener todos los resultados al día.",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b0c15e4c0909a510615c532",
+  "modo": "auto",
+  "publicada_en": "2026-11-29 09:09"
  }
 ]
