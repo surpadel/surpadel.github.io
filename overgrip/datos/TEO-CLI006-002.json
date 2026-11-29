@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 18:08",
+"actualizado": "2026-11-29 18:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -748,7 +748,7 @@
 "006002-C7+40-7": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:00",
 "inst": "Final",
