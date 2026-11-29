@@ -2733,5 +2733,39 @@
   "en_buffer": "6b0b5f17c2c05b6cf4acd737",
   "modo": "auto",
   "publicada_en": "2026-11-28 20:09"
+ },
+ {
+  "creada": "2026-11-28 21:39",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Cuartos de Final",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-D2-3": "6/2 6/4",
+   "006002-D2-1": "6/4 7/5",
+   "006002-D2-2": "6/2 6/2",
+   "006002-D7-1": "6/2 5/7 6/1"
+  },
+  "archivo": "TEO-CLI006-002/cuartos-rosa-1128-2139-1.png",
+  "grupo": "TEO-CLI006-002|Cuartos de Final|rosa|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/cuartos-rosa-1128-2139-1.png",
+  "alt": "Cuartos: Damas 2da, ganaron De Giusti V. / Viegas C. 6/2 6/4; Damas 2da, ganaron Penillas F. / Sánchez A. 6/4 7/5; Damas 2da, ganaron Manco S. / Mazzolini O. 6/2 6/2; Damas 7ma, ganaron Orellana M. / Yaniri M. 6/2 5/7 6/1",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-28 21:39",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Semifinal",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-D4-5": "6/4 6/4",
+   "006002-D4-6": "6/4 5/7 6/4",
+   "006002-D5-5": "6/4 6/3",
+   "006002-D5-6": "7/5 6/7 7/6"
+  },
+  "archivo": "TEO-CLI006-002/semifinal-rosa-1128-2139-1.png",
+  "grupo": "TEO-CLI006-002|Semifinal|rosa|2026-11-28",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-rosa-1128-2139-1.png",
+  "alt": "Semifinales: Damas 4ta, ganaron Álvarez P. / Profitos J. 6/4 6/4; Damas 4ta, ganaron Fotia M. / Núñez N. 6/4 5/7 6/4; Damas 5ta, ganaron Burgos N. / Torres T. 6/4 6/3; Damas 5ta, ganaron Pastorella M. / Román L. 7/5 6/7 7/6",
+  "publicada": false
  }
 ]

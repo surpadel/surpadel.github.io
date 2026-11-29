@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 21:08",
+"actualizado": "2026-11-28 21:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -112,7 +112,7 @@
 "006002-C3-3": {
 "cat": "Caballeros 3ra",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -124,13 +124,13 @@
 "006002-C3-4": {
 "cat": "Caballeros 3ra",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Cuartos de Final",
 "p1": "Aniceto, Valentín / Sisterna, Martín",
 "p2": "Cattaneo, Matías / Huenchuquir, Nahuel",
-"res": "",
+"res": "6/4 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C3-5": {
@@ -153,7 +153,7 @@
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Cattaneo, Matías / Huenchuquir, Nahuel",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -316,13 +316,13 @@
 "006002-C5+40-6": {
 "cat": "Caballeros 5ta +40",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Semifinal",
 "p1": "Castillo, Jorge / Marcote, Sebastián",
 "p2": "Ferreiro, Christian / Ruiz, Diego",
-"res": "",
+"res": "6/4 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C5+40-7": {
@@ -333,7 +333,7 @@
 "hora": "15:30",
 "inst": "Final",
 "p1": "",
-"p2": "",
+"p2": "Ferreiro, Christian / Ruiz, Diego",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -616,13 +616,13 @@
 "006002-C6-3": {
 "cat": "Caballeros 6ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:00",
 "inst": "Cuartos de Final",
 "p1": "Castro, Matías / Maldonado, Matías Damián",
 "p2": "Aguilar, Gabriel Gastón / Benz, Alejandro",
-"res": "",
+"res": "6/3 3/6 6/3",
 "sede": "La Meca Quilmes"
 },
 "006002-C6-4": {
@@ -656,7 +656,7 @@
 "gan": null,
 "hora": "12:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Castro, Matías / Maldonado, Matías Damián",
 "p2": "Calello, Adrián / Gutiérrez, Martín",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -856,13 +856,13 @@
 "006002-D2-2": {
 "cat": "Damas 2da",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:00",
 "inst": "Cuartos de Final",
 "p1": "Manco, Sabrina / Mazzolini, Oriana",
 "p2": "Granes, Solange / Moras, Ainara",
-"res": "",
+"res": "6/2 6/2",
 "sede": "La Meca Quilmes"
 },
 "006002-D2-3": {
@@ -896,7 +896,7 @@
 "gan": null,
 "hora": "12:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Manco, Sabrina / Mazzolini, Oriana",
 "p2": "De Giusti, Verónica / Viegas, Carolina",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -976,13 +976,13 @@
 "006002-D4-6": {
 "cat": "Damas 4ta",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:30",
 "inst": "Semifinal",
 "p1": "Fotia, Martina / Núñez, Nicole",
 "p2": "Marchetta, Gabriela / Urrutia, Gabriela",
-"res": "",
+"res": "6/4 5/7 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-D4-7": {
@@ -993,7 +993,7 @@
 "hora": "15:30",
 "inst": "Final",
 "p1": "Álvarez, Paula Daniela / Profitos, Juliana",
-"p2": "",
+"p2": "Fotia, Martina / Núñez, Nicole",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -1060,13 +1060,13 @@
 "006002-D5-6": {
 "cat": "Damas 5ta",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:45",
 "inst": "Semifinal",
 "p1": "Pastorella, María Laura / Román, Lara Daniela",
 "p2": "Movia, María Belen / Velázquez, Carolina Belen",
-"res": "",
+"res": "7/5 6/7 7/6",
 "sede": "La Meca Quilmes"
 },
 "006002-D5-7": {
@@ -1077,7 +1077,7 @@
 "hora": "15:30",
 "inst": "Final",
 "p1": "Burgos, Noelia Annabella / Torres, Tatiana",
-"p2": "",
+"p2": "Pastorella, María Laura / Román, Lara Daniela",
 "res": "",
 "sede": "La Meca Quilmes"
 },

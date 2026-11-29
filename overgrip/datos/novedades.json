@@ -2374,6 +2374,12 @@
     "res": "6/1 6/4",
     "gan": 1
    }
+  ],
+  "hechos": [
+   "006002-D2-1",
+   "006002-D2-3",
+   "006002-D4-5",
+   "006002-D5-5"
   ]
  },
  {
@@ -2426,6 +2432,98 @@
     "res": "6/0 6/0",
     "gan": 1
    }
+  ],
+  "hechos": [
+   "006002-D7-1"
+  ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-28 21:38",
+  "partidos": [
+   {
+    "codigo": "006002-D5-6",
+    "cat": "Damas 5ta",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "17:45",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Pastorella, María Laura / Román, Lara Daniela",
+    "p2": "Movia, María Belen / Velázquez, Carolina Belen",
+    "res": "7/5 6/7 7/6",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D4-6",
+    "cat": "Damas 4ta",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "18:30",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Fotia, Martina / Núñez, Nicole",
+    "p2": "Marchetta, Gabriela / Urrutia, Gabriela",
+    "res": "6/4 5/7 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-C3-4",
+    "cat": "Caballeros 3ra",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "19:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Aniceto, Valentín / Sisterna, Martín",
+    "p2": "Cattaneo, Matías / Huenchuquir, Nahuel",
+    "res": "6/4 6/4",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C5+40-6",
+    "cat": "Caballeros 5ta +40",
+    "inst": "Semifinal",
+    "dia": "2026-11-28",
+    "hora": "19:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Castillo, Jorge / Marcote, Sebastián",
+    "p2": "Ferreiro, Christian / Ruiz, Diego",
+    "res": "6/4 6/4",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C6-3",
+    "cat": "Caballeros 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "19:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Castro, Matías / Maldonado, Matías Damián",
+    "p2": "Aguilar, Gabriel Gastón / Benz, Alejandro",
+    "res": "6/3 3/6 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "006002-D2-2",
+    "cat": "Damas 2da",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "19:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Manco, Sabrina / Mazzolini, Oriana",
+    "p2": "Granes, Solange / Moras, Ainara",
+    "res": "6/2 6/2",
+    "gan": 1
+   }
+  ],
+  "hechos": [
+   "006002-D2-2",
+   "006002-D4-6",
+   "006002-D5-6"
   ]
  }
 ]
