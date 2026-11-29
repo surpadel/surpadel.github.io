@@ -1,51 +1,5 @@
 [
  {
-  "torneo": "TEO-CLI005-002",
-  "hora": "2026-11-22 20:07",
-  "partidos": [
-   {
-    "codigo": "005002-C6-7",
-    "cat": "Caballeros 6ta",
-    "inst": "Final",
-    "dia": "2026-11-22",
-    "hora": "17:30",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Rodríguez, Federico / San Pedro, Emanuel Oscar",
-    "p2": "Bravo, David / Guerrero, Julián Alejandro",
-    "res": "6/4 3/6 6/2",
-    "gan": 2
-   },
-   {
-    "codigo": "005002-C7-7",
-    "cat": "Caballeros 7ma",
-    "inst": "Final",
-    "dia": "2026-11-22",
-    "hora": "17:30",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Escobar, Mauricio / Fuenzalida, Javier",
-    "p2": "Benítez Sánchez, Hernán / Morbidoni, Damián",
-    "res": "6/4 6/3",
-    "gan": 1
-   },
-   {
-    "codigo": "005002-D7-7",
-    "cat": "Damas 7ma",
-    "inst": "Final",
-    "dia": "2026-11-22",
-    "hora": "17:30",
-    "sede": "EVA",
-    "estado": "Finalizado",
-    "p1": "Banegas, Guadalupe / Waczynski, Brenda",
-    "p2": "Lloveras, Karen / Piccinini, Macarena",
-    "res": "6/3 4/6 6/0",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
   "torneo": "TEO-CLI011-001",
   "hora": "2026-11-22 20:37",
   "partidos": [
@@ -2884,7 +2838,8 @@
    }
   ],
   "hechos": [
-   "006002-C6+35-6"
+   "006002-C6+35-6",
+   "006002-D4-7"
   ]
  },
  {
@@ -2971,7 +2926,9 @@
    }
   ],
   "hechos": [
-   "006002-C2-6"
+   "006002-C2-6",
+   "006002-D2-6",
+   "006002-D5-7"
   ]
  },
  {
@@ -3017,6 +2974,29 @@
     "res": "4/6 6/2 6/2",
     "gan": 1
    }
+  ],
+  "hechos": [
+   "006002-D6-7"
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-29 20:38",
+  "partidos": [
+   {
+    "codigo": "006002-D7-7",
+    "cat": "Damas 7ma",
+    "inst": "Final",
+    "dia": "2026-11-29",
+    "hora": "17:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Orellana, Melany Milagros / Yaniri, Mariana Noemi",
+    "p2": "Roman, María Florencia / Yewszel, Mara",
+    "res": "7/6 2/6 6/4",
+    "gan": 1
+   }
+  ],
+  "dibujada": true
  }
 ]
