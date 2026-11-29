@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-28 23:38",
+"actualizado": "2026-11-29 00:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -196,7 +196,7 @@
 "006002-C4-3": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
@@ -208,7 +208,7 @@
 "006002-C4-4": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
@@ -424,7 +424,7 @@
 "006002-C6+35-1": {
 "cat": "Caballeros 6ta +35",
 "dia": "2026-11-28",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "21:50",
 "inst": "Cuartos de Final",
@@ -688,25 +688,25 @@
 "006002-C7+40-2": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-28",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Casalini, Nahuel / Fermoselle, Federico Rubén",
 "p2": "Casal, Walter / López, Walter Oscar",
-"res": "",
+"res": "6/4 1/6 6/2",
 "sede": "La Meca Quilmes"
 },
 "006002-C7+40-3": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-28",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:15",
 "inst": "Cuartos de Final",
 "p1": "Baiz, Edgardo Enrique / D'Abundo, Aldo Antonio",
 "p2": "Oberto, Cristian / Palavecino, Ezequiel",
-"res": "",
+"res": "4/6 6/0 6/3",
 "sede": "La Meca Quilmes"
 },
 "006002-C7+40-4": {
@@ -729,7 +729,7 @@
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Aramburu, Alejandro / Sarineti, Matías",
-"p2": "",
+"p2": "Casal, Walter / López, Walter Oscar",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -740,7 +740,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Oberto, Cristian / Palavecino, Ezequiel",
 "p2": "Mutti, Rubén Osvaldo / Rocchio, Gustavo",
 "res": "",
 "sede": "La Meca Quilmes"

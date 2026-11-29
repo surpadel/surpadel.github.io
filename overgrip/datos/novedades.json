@@ -2661,5 +2661,37 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI006-002",
+  "hora": "2026-11-29 00:08",
+  "partidos": [
+   {
+    "codigo": "006002-C7+40-2",
+    "cat": "Caballeros 7ma +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "22:00",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Casalini, Nahuel / Fermoselle, Federico Rubén",
+    "p2": "Casal, Walter / López, Walter Oscar",
+    "res": "6/4 1/6 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "006002-C7+40-3",
+    "cat": "Caballeros 7ma +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-11-28",
+    "hora": "22:15",
+    "sede": "La Meca Quilmes",
+    "estado": "Finalizado",
+    "p1": "Baiz, Edgardo Enrique / D'Abundo, Aldo Antonio",
+    "p2": "Oberto, Cristian / Palavecino, Ezequiel",
+    "res": "4/6 6/0 6/3",
+    "gan": 2
+   }
+  ]
  }
 ]
