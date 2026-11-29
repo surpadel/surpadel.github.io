@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 18:38",
+"actualizado": "2026-11-29 19:08",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -64,13 +64,13 @@
 "006002-C2-6": {
 "cat": "Caballeros 2da",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:30",
 "inst": "Semifinal",
 "p1": "Binetti, Ignacio / Galleguillo, Juan Pablo",
 "p2": "Covucci, Leandro / Vélez, Matías",
-"res": "",
+"res": "6/2 6/2",
 "sede": "La Meca Quilmes"
 },
 "006002-C2-7": {
@@ -81,7 +81,7 @@
 "hora": "18:30",
 "inst": "Final",
 "p1": "",
-"p2": "",
+"p2": "Covucci, Leandro / Vélez, Matías",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -328,13 +328,13 @@
 "006002-C5+40-7": {
 "cat": "Caballeros 5ta +40",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Bagnati, Diego / Nicotera, José",
 "p2": "Ferreiro, Christian / Ruiz, Diego",
-"res": "",
+"res": "2/6 6/4 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C5-1": {
@@ -580,13 +580,13 @@
 "006002-C6+45-7": {
 "cat": "Caballeros 6ta +45",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Boscato, Pablo Javier / Epifani, Pablo Andrés",
 "p2": "Roberto Daniel Sosa, Roberto Daniel Sosa / Urrejola, Ricardo",
-"res": "",
+"res": "2/6 7/5 7/6",
 "sede": "La Meca Quilmes"
 },
 "006002-C6-1": {
@@ -832,13 +832,13 @@
 "006002-C7-7": {
 "cat": "Caballeros 7ma",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Borras, Cristian Walter / Roberts, Kevin",
 "p2": "Bonaffini, Esteban / Jose, Isaias",
-"res": "",
+"res": "7/5 6/3",
 "sede": "La Meca Quilmes"
 },
 "006002-D2-1": {
@@ -904,13 +904,13 @@
 "006002-D2-6": {
 "cat": "Damas 2da",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Final",
 "p1": "Cosentino, Daniela Paula / Seijas, Alma",
 "p2": "De Giusti, Verónica / Viegas, Carolina",
-"res": "",
+"res": "6/3 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-D4-1": {
@@ -1072,13 +1072,13 @@
 "006002-D5-7": {
 "cat": "Damas 5ta",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Burgos, Noelia Annabella / Torres, Tatiana",
 "p2": "Pastorella, María Laura / Román, Lara Daniela",
-"res": "",
+"res": "1/6 7/5 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-D6-1": {
