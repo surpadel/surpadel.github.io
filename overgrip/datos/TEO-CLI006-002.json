@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 16:08",
+"actualizado": "2026-11-29 16:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -148,13 +148,13 @@
 "006002-C3-6": {
 "cat": "Caballeros 3ra",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Daquila, Leandro / Galeano, Matías Gustavo",
 "p2": "Cattaneo, Matías / Huenchuquir, Nahuel",
-"res": "",
+"res": "7/6 6/2",
 "sede": "La Meca Quilmes"
 },
 "006002-C3-7": {
@@ -165,7 +165,7 @@
 "hora": "18:00",
 "inst": "Final",
 "p1": "Escobar, Benjamín / Günther, Mauro Daniel",
-"p2": "",
+"p2": "Cattaneo, Matías / Huenchuquir, Nahuel",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -220,13 +220,13 @@
 "006002-C4-5": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Saurel, Javier / Simonetti, Rodrigo",
 "p2": "Lorefice, Fernando Adrián / Romero, Federico",
-"res": "",
+"res": "6/3 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C4-6": {
@@ -248,7 +248,7 @@
 "gan": null,
 "hora": "18:00",
 "inst": "Final",
-"p1": "",
+"p1": "Lorefice, Fernando Adrián / Romero, Federico",
 "p2": "Mandile, Guillermo / Mazzei, Guido Ricardo",
 "res": "",
 "sede": "La Meca Quilmes"
@@ -724,25 +724,25 @@
 "006002-C7+40-5": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Aramburu, Alejandro / Sarineti, Matías",
 "p2": "Casal, Walter / López, Walter Oscar",
-"res": "",
+"res": "6/4 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C7+40-6": {
 "cat": "Caballeros 7ma +40",
 "dia": "2026-11-29",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Oberto, Cristian / Palavecino, Ezequiel",
 "p2": "Mutti, Rubén Osvaldo / Rocchio, Gustavo",
-"res": "",
+"res": "6/3 6/2",
 "sede": "La Meca Quilmes"
 },
 "006002-C7+40-7": {
@@ -752,8 +752,8 @@
 "gan": null,
 "hora": "18:00",
 "inst": "Final",
-"p1": "",
-"p2": "",
+"p1": "Aramburu, Alejandro / Sarineti, Matías",
+"p2": "Oberto, Cristian / Palavecino, Ezequiel",
 "res": "",
 "sede": "La Meca Quilmes"
 },
@@ -832,7 +832,7 @@
 "006002-C7-7": {
 "cat": "Caballeros 7ma",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:30",
 "inst": "Final",

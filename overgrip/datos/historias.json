@@ -2939,5 +2939,88 @@
   "en_buffer": "6b0c7154ccd88670281d3b8b",
   "modo": "auto",
   "publicada_en": "2026-11-29 15:39"
+ },
+ {
+  "creada": "2026-11-29 16:39",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Cuartos de Final",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-C4-58": "6/3 6/3"
+  },
+  "archivo": "TEO-CLI015-001/cuartos-azul-1129-1639-1.png",
+  "grupo": "TEO-CLI015-001|Cuartos de Final|azul|2026-11-28",
+  "suelta": true,
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1129-1639-1.png",
+  "alt": "Cuartos: Caballeros 4ta, ganaron Russo A. / Ventureira N. 6/3 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 16:39",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Cuartos de Final",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-C7-59": "6/3 1/6 6/3",
+   "015001-C7-60": "4/6 6/2 6/3",
+   "015001-C7-58": "1/6 6/3 6/3"
+  },
+  "archivo": "TEO-CLI015-001/cuartos-azul-1129-1639-1.png",
+  "grupo": "TEO-CLI015-001|Cuartos de Final|azul|2026-11-29",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-azul-1129-1639-1.png",
+  "alt": "Cuartos: Caballeros 7ma, ganaron Lozano E. / Zavala J. 6/3 1/6 6/3; Caballeros 7ma, ganaron Barrios L. / Pérez V. 4/6 6/2 6/3; Caballeros 7ma, ganaron Rueda M. / Soto L. 1/6 6/3 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 16:39",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Cuartos de Final",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-D6-57": "6/1 6/4",
+   "015001-D6-59": "6/1 6/2",
+   "015001-D6-58": "7/5 6/2"
+  },
+  "archivo": "TEO-CLI015-001/cuartos-rosa-1129-1639-1.png",
+  "grupo": "TEO-CLI015-001|Cuartos de Final|rosa|2026-11-29",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/cuartos-rosa-1129-1639-1.png",
+  "alt": "Cuartos: Damas 6ta, ganaron Ruggieri A. / Sardón C. 6/1 6/4; Damas 6ta, ganaron Borba T. / Lomeña M. 6/1 6/2; Damas 6ta, ganaron Raffino C. / Ravainera E. 7/5 6/2",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 16:39",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Semifinal",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-C4-61": "6/3 6/4",
+   "015001-C4-62": "1/6 6/1 6/1",
+   "015001-C5-62": "6/4 6/4",
+   "015001-C6-61": "6/3 6/4"
+  },
+  "archivo": "TEO-CLI015-001/semifinal-azul-1129-1639-1.png",
+  "grupo": "TEO-CLI015-001|Semifinal|azul|2026-11-29",
+  "demorados": [
+   "015001-C5-61"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/semifinal-azul-1129-1639-1.png",
+  "alt": "Semifinales: Caballeros 4ta, ganaron González D. / Vaccari F. 6/3 6/4; Caballeros 4ta, ganaron H. Martínez G. / Ocampo R. 1/6 6/1 6/1; Caballeros 5ta, ganaron Bortolazzo A. / Menna E. 6/4 6/4; Caballeros 6ta, ganaron Fonseca J. / San Martin J. 6/3 6/4",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 16:39",
+  "torneo": "TEO-CLI015-001",
+  "inst": "Semifinal",
+  "organiza": "boulevard_81",
+  "codigos": {
+   "015001-C6-62": "6/2 7/5",
+   "015001-C6+45-61": "6/2 7/5",
+   "015001-C6+45-62": "4/6 6/3 6/3"
+  },
+  "archivo": "TEO-CLI015-001/semifinal-azul-1129-1639-2.png",
+  "grupo": "TEO-CLI015-001|Semifinal|azul|2026-11-29",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI015-001/semifinal-azul-1129-1639-2.png",
+  "alt": "Semifinales: Caballeros 6ta, ganaron Montuellie M. / Santilli J. 6/2 7/5; Caballeros 6ta +45, ganaron Monzon M. / Sosa F. 6/2 7/5; Caballeros 6ta +45, ganaron Garibaldi L. / Scorcelli G. 4/6 6/3 6/3",
+  "publicada": false
  }
 ]
