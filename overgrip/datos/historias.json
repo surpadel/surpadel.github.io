@@ -3031,5 +3031,45 @@
   "en_buffer": "6b0c7f8bf3fb6202565f6c3e",
   "modo": "auto",
   "publicada_en": "2026-11-29 16:39"
+ },
+ {
+  "creada": "2026-11-29 19:38",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Semifinal",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C2-6": "6/2 6/2",
+   "006002-C3-5": "6/4 6/3",
+   "006002-C3-6": "7/6 6/2",
+   "006002-C4-6": "6/1 6/1",
+   "006002-C4-5": "6/3 6/4",
+   "006002-C6-5": "6/3 6/2"
+  },
+  "archivo": "TEO-CLI006-002/semifinal-azul-1129-1938-1.png",
+  "grupo": "TEO-CLI006-002|Semifinal|azul|2026-11-29",
+  "demorados": [
+   "006002-C2-5"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-azul-1129-1938-1.png",
+  "alt": "Semifinales: Caballeros 2da, ganaron Covucci L. / Vélez M. 6/2 6/2; Caballeros 3ra, ganaron Escobar B. / Günther M. 6/4 6/3; Caballeros 3ra, ganaron Cattaneo M. / Huenchuquir N. 7/6 6/2; Caballeros 4ta, ganaron Mandile G. / Mazzei G. 6/1 6/1; Caballeros 4ta, ganaron Lorefice F. / Romero F. 6/3 6/4; Caballeros 6ta, ganaron Conde Meira M. / Salvatierra M. 6/3 6/2",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 19:38",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Semifinal",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C6-6": "6/1 6/0",
+   "006002-C6+35-5": "6/2 6/3",
+   "006002-C6+35-6": "4/6 7/5 6/4",
+   "006002-C7+40-5": "6/4 6/4",
+   "006002-C7+40-6": "6/3 6/2"
+  },
+  "archivo": "TEO-CLI006-002/semifinal-azul-1129-1938-2.png",
+  "grupo": "TEO-CLI006-002|Semifinal|azul|2026-11-29",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-azul-1129-1938-2.png",
+  "alt": "Semifinales: Caballeros 6ta, ganaron Calello A. / Gutiérrez M. 6/1 6/0; Caballeros 6ta +35, ganaron Maldonado M. / Vera C. 6/2 6/3; Caballeros 6ta +35, ganaron Peter D. / Torres M. 4/6 7/5 6/4; Caballeros 7ma +40, ganaron Aramburu A. / Sarineti M. 6/4 6/4; Caballeros 7ma +40, ganaron Oberto C. / Palavecino E. 6/3 6/2",
+  "publicada": false
  }
 ]

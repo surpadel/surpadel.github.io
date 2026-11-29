@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 19:08",
+"actualizado": "2026-11-29 19:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -160,7 +160,7 @@
 "006002-C3-7": {
 "cat": "Caballeros 3ra",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:00",
 "inst": "Final",
@@ -244,7 +244,7 @@
 "006002-C4-7": {
 "cat": "Caballeros 4ta",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:00",
 "inst": "Final",
@@ -496,7 +496,7 @@
 "006002-C6+35-7": {
 "cat": "Caballeros 6ta +35",
 "dia": "2026-11-29",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:00",
 "inst": "Final",
