@@ -3162,5 +3162,43 @@
   "en_buffer": "6b0cc5b1fdca5b48941a4cf5",
   "modo": "auto",
   "publicada_en": "2026-11-29 21:39"
+ },
+ {
+  "creada": "2026-11-29 22:39",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Final",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C3-7": "6/3 6/4",
+   "006002-C4-7": "6/1 6/4",
+   "006002-C5-7": "6/2 6/1",
+   "006002-C5+40-7": "2/6 6/4 6/4",
+   "006002-C6-7": "6/4 6/7 6/1"
+  },
+  "archivo": "TEO-CLI006-002/final-azul-1129-2239-1.png",
+  "grupo": "TEO-CLI006-002|Final|azul|2026-11-29",
+  "demorados": [
+   "006002-C2-7"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/final-azul-1129-2239-1.png",
+  "alt": "Finales: Caballeros 3ra, ganaron Escobar B. / Günther M. 6/3 6/4; Caballeros 4ta, ganaron Mandile G. / Mazzei G. 6/1 6/4; Caballeros 5ta, ganaron Gatti S. / Lamelo L. 6/2 6/1; Caballeros 5ta +40, ganaron Bagnati D. / Nicotera J. 2/6 6/4 6/4; Caballeros 6ta, ganaron Conde Meira M. / Salvatierra M. 6/4 6/7 6/1",
+  "publicada": false
+ },
+ {
+  "creada": "2026-11-29 22:39",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Final",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C6+35-7": "7/6 6/2",
+   "006002-C6+45-7": "2/6 7/5 7/6",
+   "006002-C7-7": "7/5 6/3",
+   "006002-C7+40-7": "4/6 6/2 6/2"
+  },
+  "archivo": "TEO-CLI006-002/final-azul-1129-2239-2.png",
+  "grupo": "TEO-CLI006-002|Final|azul|2026-11-29",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/final-azul-1129-2239-2.png",
+  "alt": "Finales: Caballeros 6ta +35, ganaron Peter D. / Torres M. 7/6 6/2; Caballeros 6ta +45, ganaron Boscato P. / Epifani P. 2/6 7/5 7/6; Caballeros 7ma, ganaron Bonaffini E. / Jose I. 7/5 6/3; Caballeros 7ma +40, ganaron Aramburu A. / Sarineti M. 4/6 6/2 6/2",
+  "publicada": false
  }
 ]
