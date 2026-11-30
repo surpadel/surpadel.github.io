@@ -18,6 +18,22 @@
  "paginas": [
   [
    {
+    "cat": "Caballeros 2da",
+    "rama": "cab",
+    "ganan": "Covucci / Vélez",
+    "pierden": "Liguori / Páez",
+    "sets": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
     "cat": "Caballeros 3ra",
     "rama": "cab",
     "ganan": "Escobar / Günther",
@@ -84,7 +100,9 @@
       4
      ]
     ]
-   },
+   }
+  ],
+  [
    {
     "cat": "Caballeros 6ta",
     "rama": "cab",
@@ -104,9 +122,7 @@
       1
      ]
     ]
-   }
-  ],
-  [
+   },
    {
     "cat": "Caballeros 6ta +35",
     "rama": "cab",
@@ -278,6 +294,22 @@
  ],
  "partidos": [
   {
+   "cat": "Caballeros 2da",
+   "rama": "cab",
+   "ganan": "Covucci / Vélez",
+   "pierden": "Liguori / Páez",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
    "cat": "Caballeros 3ra",
    "rama": "cab",
    "ganan": "Escobar / Günther",
@@ -342,26 +374,6 @@
     [
      6,
      4
-    ]
-   ]
-  },
-  {
-   "cat": "Caballeros 6ta",
-   "rama": "cab",
-   "ganan": "Conde Meira / Salvatierra",
-   "pierden": "Calello / Gutiérrez",
-   "sets": [
-    [
-     6,
-     4
-    ],
-    [
-     6,
-     7
-    ],
-    [
-     6,
-     1
     ]
    ]
   }
