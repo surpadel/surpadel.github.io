@@ -242,7 +242,7 @@
    "Damas 6ta",
    "Damas 7ma"
   ],
-  "estado": "Inscripción Abierta",
+  "estado": "En Programación",
   "auto": true,
   "activo": false,
   "alta": "2026-11-01",
@@ -390,9 +390,9 @@
    "Damas 6ta",
    "Damas 7ma"
   ],
-  "estado": "En Curso",
+  "estado": "Finalizado",
   "auto": true,
-  "activo": true,
+  "activo": false,
   "alta": "2026-11-17",
   "fondos": {
    "azul": "fondo-01-arena-tribuna.jpg",
