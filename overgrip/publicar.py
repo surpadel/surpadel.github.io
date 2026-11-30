@@ -19,7 +19,9 @@ historia con "publicada": false:
 - Especiales (Hoy se juega, Lo mejor de las zonas, Ya están las llaves):
   también salen solas; las de zonas se controlan contra los partidos de zona.
 - Tope de historias automáticas por corrida y horario de silencio
-  (00:30 a 8:00): en silencio no publica nada, queda para la mañana.
+  (22:30 a 9:00; antes 00:30 a 8:00, cambiado el 30/11 con OK de Nico porque
+  lo publicado después de las 23 no llegaba a nadie): en silencio no publica
+  nada, queda para la mañana.
 - Tope por día (pedido de Nico, 3/11: no saturar a los seguidores): 5
   historias, 8 si ese día hay finales. Sale primero lo más importante
   (finales, semis, "Hoy se juega", cuartos...). Lo que no entra en el día se
@@ -70,7 +72,7 @@ def prioridad(h):
     if h.get("suelta") and h.get("inst") not in SIEMPRE:
         return 10
     return PRIORIDAD.get(clase(h), 9)
-SILENCIO = ((0, 30), (8, 0))  # de 00:30 a 08:00 no se publica
+SILENCIO = ((22, 30), (9, 0))  # de 22:30 a 09:00 no se publica (cruza la medianoche)
 ESPERA_MAX = timedelta(hours=3)  # reintentos de una historia con problemas
 CON_STICKER = set()  # vacío: semis y finales también salen solas (pedido de Nico, 1/11)
 MARCADOR = re.compile(r"^\d{1,2}/\d{1,2}( \d{1,2}/\d{1,2}){1,2}$")
@@ -83,7 +85,9 @@ def leer(p, vacio):
 def en_silencio(ahora):
     (h1, m1), (h2, m2) = SILENCIO
     t = (ahora.hour, ahora.minute)
-    return (h1, m1) <= t < (h2, m2)
+    if (h1, m1) <= (h2, m2):
+        return (h1, m1) <= t < (h2, m2)
+    return t >= (h1, m1) or t < (h2, m2)
 
 
 def problemas(h):
@@ -256,7 +260,10 @@ def main():
     hechas_hoy = sum(1 for h in hist if h.get("modo") == "auto" and h.get("publicada_en", "")[:10] == hoy)
     autos, lineas = 0, []
     for h in pend:
-        vieja = (h.get("creada", hoy)[:10] < hoy and h.get("inst") not in SIEMPRE
+        creada = h.get("creada", hoy)
+        de_anoche = (creada[:10] == (ahora - timedelta(days=1)).strftime("%Y-%m-%d")
+                     and creada[11:16] >= "%02d:%02d" % SILENCIO[0])  # quedó por el silencio de la noche
+        vieja = (creada[:10] < hoy and not de_anoche and h.get("inst") not in SIEMPRE
                  and h.get("tipo") != "zona")  # "Lo mejor de las zonas" puede salir a la mañana siguiente
         lleno = hechas_hoy + autos >= tope_dia and h.get("inst") not in SIEMPRE
         if (vieja or lleno) and not prueba:
