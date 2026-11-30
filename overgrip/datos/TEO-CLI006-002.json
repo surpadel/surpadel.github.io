@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 21:08",
+"actualizado": "2026-11-30 11:38",
 "cruces": {
 "006002-C2-1": {
 "cat": "Caballeros 2da",
@@ -76,13 +76,13 @@
 "006002-C2-7": {
 "cat": "Caballeros 2da",
 "dia": "2026-11-29",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:30",
 "inst": "Final",
 "p1": "Liguori, Patricio / Páez, José",
 "p2": "Covucci, Leandro / Vélez, Matías",
-"res": "",
+"res": "6/4 6/4",
 "sede": "La Meca Quilmes"
 },
 "006002-C3-1": {
