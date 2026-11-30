@@ -1,0 +1,11 @@
+{"franja": "Mexico Major", "bajada": "Domingo · semis",
+ "titulo": "Tapia va por el <span class=gold>pleno</span>",
+ "bloques": [
+  {"rama": "Caballeros", "tema": "azul", "resumen": "Tapia a la final", "nota": "Libaak a Barcelona",
+   "partidos": [{"g": "Tapia / Coello", "p": "Bautista / Bergamini", "s": "7/6 6/2", "et": "Semis"},
+                {"g": "Alfonso / Libaak", "p": "Jofre / Esbrí", "s": "6/3 6/7 2/6", "et": "Semis"}]},
+  {"rama": "Damas", "tema": "rosa", "resumen": "Brea, n.º 1", "nota": "cayó en semis",
+   "partidos": [{"g": "Brea / Triay", "p": "Calvo / Fernández", "s": "2/6 2/6", "et": "Semis"}]}
+ ],
+ "dato": "Hoy, la final: <b>Tapia y Coello</b> contra Jofre y Esbrí, por el <b>cuarto Major del año</b>. Brea y Triay ya son <b>número 1</b> por segundo año.",
+ "cred": "Hoy, la final · Seguí el Major con <b>@surpadelstore</b>"}

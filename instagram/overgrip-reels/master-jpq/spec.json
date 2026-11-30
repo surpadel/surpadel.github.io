@@ -1,0 +1,369 @@
+{
+ "rama": "cab",
+ "torneo": "Master JPQ 2026",
+ "sub": "JPQ Pádel · Quilmes",
+ "organiza": "jpqpadelquilmes",
+ "titulo": [
+  "Los",
+  "campeones"
+ ],
+ "cabecera": [
+  "Así se",
+  "coronaron"
+ ],
+ "cierre": [
+  "Pádel de acá,",
+  "al día"
+ ],
+ "paginas": [
+  [
+   {
+    "cat": "Caballeros 3ra",
+    "rama": "cab",
+    "ganan": "Escobar / Günther",
+    "pierden": "Cattaneo / Huenchuquir",
+    "sets": [
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 4ta",
+    "rama": "cab",
+    "ganan": "Mandile / Mazzei",
+    "pierden": "Lorefice / Romero",
+    "sets": [
+     [
+      6,
+      1
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 5ta",
+    "rama": "cab",
+    "ganan": "Gatti / Lamelo",
+    "pierden": "Garcia Perales / Soler",
+    "sets": [
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 5ta +40",
+    "rama": "cab",
+    "ganan": "Bagnati / Nicotera",
+    "pierden": "Ferreiro / Ruiz",
+    "sets": [
+     [
+      2,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 6ta",
+    "rama": "cab",
+    "ganan": "Conde Meira / Salvatierra",
+    "pierden": "Calello / Gutiérrez",
+    "sets": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "cat": "Caballeros 6ta +35",
+    "rama": "cab",
+    "ganan": "Peter / Torres",
+    "pierden": "Maldonado / Vera",
+    "sets": [
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 6ta +45",
+    "rama": "cab",
+    "ganan": "Boscato / Epifani",
+    "pierden": "Sosa / Urrejola",
+    "sets": [
+     [
+      2,
+      6
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 7ma",
+    "rama": "cab",
+    "ganan": "Bonaffini / Jose",
+    "pierden": "Borras / Roberts",
+    "sets": [
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 7ma +40",
+    "rama": "cab",
+    "ganan": "Aramburu / Sarineti",
+    "pierden": "Oberto / Palavecino",
+    "sets": [
+     [
+      4,
+      6
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      2
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "cat": "Damas 2da",
+    "rama": "dam",
+    "ganan": "De Giusti / Viegas",
+    "pierden": "Cosentino / Seijas",
+    "sets": [
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 4ta",
+    "rama": "dam",
+    "ganan": "Fotia / Núñez",
+    "pierden": "Álvarez / Profitos",
+    "sets": [
+     [
+      7,
+      6
+     ],
+     [
+      6,
+      0
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 5ta",
+    "rama": "dam",
+    "ganan": "Pastorella / Román",
+    "pierden": "Burgos / Torres",
+    "sets": [
+     [
+      1,
+      6
+     ],
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 6ta",
+    "rama": "dam",
+    "ganan": "Boveri Ansaldo / Palena",
+    "pierden": "Scattularo / Tunich",
+    "sets": [
+     [
+      7,
+      5
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 7ma",
+    "rama": "dam",
+    "ganan": "Orellana / Yaniri",
+    "pierden": "Roman / Yewszel",
+    "sets": [
+     [
+      7,
+      6
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   }
+  ]
+ ],
+ "fondos": [
+  "instagram/banco-tomas/toma13-entrada-club.mp4",
+  "marca/fondos/fondo-25-club-industrial.png",
+  "marca/fondos/fondo-31-banco-club.png"
+ ],
+ "partidos": [
+  {
+   "cat": "Caballeros 3ra",
+   "rama": "cab",
+   "ganan": "Escobar / Günther",
+   "pierden": "Cattaneo / Huenchuquir",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 4ta",
+   "rama": "cab",
+   "ganan": "Mandile / Mazzei",
+   "pierden": "Lorefice / Romero",
+   "sets": [
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 5ta",
+   "rama": "cab",
+   "ganan": "Gatti / Lamelo",
+   "pierden": "Garcia Perales / Soler",
+   "sets": [
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     1
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 5ta +40",
+   "rama": "cab",
+   "ganan": "Bagnati / Nicotera",
+   "pierden": "Ferreiro / Ruiz",
+   "sets": [
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 6ta",
+   "rama": "cab",
+   "ganan": "Conde Meira / Salvatierra",
+   "pierden": "Calello / Gutiérrez",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     1
+    ]
+   ]
+  }
+ ]
+}
