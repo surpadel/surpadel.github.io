@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-11-29 18:08",
+"actualizado": "2026-11-29 21:08",
 "cruces": {
 "015001-C2-58": {
 "cat": "Caballeros 2da",
@@ -436,13 +436,13 @@
 "015001-C6+45-64": {
 "cat": "Caballeros 6ta +45",
 "dia": "2026-11-29",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:30",
 "inst": "Final",
 "p1": "Monzon, Miguel Eduardo / Sosa, Fernando Fabián",
 "p2": "Garibaldi, Luis / Scorcelli, Guillermo Marcelo",
-"res": "",
+"res": "6/7 6/2 6/4",
 "sede": "Boulevard 81"
 },
 "015001-C6-58": {

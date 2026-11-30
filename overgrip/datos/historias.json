@@ -3122,5 +3122,20 @@
   "en_buffer": "6b0cb7a47409e3e862c17db5",
   "modo": "auto",
   "publicada_en": "2026-11-29 20:39"
+ },
+ {
+  "creada": "2026-11-29 21:08",
+  "torneo": "TEO-CLI006-002",
+  "inst": "Semifinal",
+  "organiza": "jpqpadelquilmes",
+  "codigos": {
+   "006002-C2-5": "6/7 7/5 7/5"
+  },
+  "archivo": "TEO-CLI006-002/semifinal-azul-1129-2108-1.png",
+  "grupo": "TEO-CLI006-002|Semifinal|azul|2026-11-29",
+  "suelta": true,
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI006-002/semifinal-azul-1129-2108-1.png",
+  "alt": "Semifinales: Caballeros 2da, ganaron Liguori P. / Páez J. 6/7 7/5 7/5",
+  "publicada": false
  }
 ]
