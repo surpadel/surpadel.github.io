@@ -400,5 +400,38 @@
    "final_azul": "fondo-40-final-azul-fuegos.jpg",
    "final_rosa": "fondo-44-final-rosa-spot.jpg"
   }
+ },
+ {
+  "id": "TEO-CLI002-004",
+  "corto": "Animal",
+  "organiza": "animalpadelok",
+  "sedes_ig": [
+   "estacionnortepadel"
+  ],
+  "nombre": "Animal Padel 12 y 13 de Diciembre",
+  "cuando": "12 y 13 dic 2026",
+  "fechas": [
+   "2026-12-12",
+   "2026-12-13"
+  ],
+  "sede": "Estación Norte · Ringuelet",
+  "categorias": [
+   "Caballeros 4ta +40",
+   "Caballeros 6ta",
+   "Caballeros 7ma",
+   "Damas 5ta",
+   "Damas 6ta",
+   "Damas 7ma"
+  ],
+  "estado": "Inscripción Abierta",
+  "auto": true,
+  "activo": false,
+  "alta": "2026-12-01",
+  "fondos": {
+   "azul": "fondo-01-arena-tribuna.jpg",
+   "rosa": "fondo-33-rosa-tribuna.jpg",
+   "final_azul": "fondo-40-final-azul-fuegos.jpg",
+   "final_rosa": "fondo-44-final-rosa-spot.jpg"
+  }
  }
 ]
