@@ -176,7 +176,7 @@
   ],
   "estado": "En Curso",
   "auto": true,
-  "activo": true,
+  "activo": false,
   "alta": "2026-11-01",
   "fondos": {
    "azul": "fondo-08-cancha-mojada.jpg",
