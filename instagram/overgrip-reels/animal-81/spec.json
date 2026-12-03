@@ -1,0 +1,297 @@
+{
+ "rama": "cab",
+ "torneo": "Animal 81",
+ "sub": "Boulevard 81 · Estación Norte",
+ "organiza": "boulevard_81",
+ "titulo": [
+  "Los",
+  "campeones"
+ ],
+ "cabecera": [
+  "Así se",
+  "coronaron"
+ ],
+ "cierre": [
+  "Pádel de acá,",
+  "al día"
+ ],
+ "paginas": [
+  [
+   {
+    "cat": "Caballeros 2da",
+    "rama": "cab",
+    "ganan": "Montesi / Ocampo",
+    "pierden": "Rechiutti / Tocho",
+    "sets": [
+     [
+      4,
+      6
+     ],
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 3ra",
+    "rama": "cab",
+    "ganan": "Sala / Yop",
+    "pierden": "Garcia / Mercado",
+    "sets": [
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 4ta",
+    "rama": "cab",
+    "ganan": "Russo / Ventureira",
+    "pierden": "H. Martínez / Ocampo",
+    "sets": [
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      3
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "cat": "Caballeros 5ta",
+    "rama": "cab",
+    "ganan": "Juaristi / Rodríguez",
+    "pierden": "Bortolazzo / Menna",
+    "sets": [
+     [
+      2,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 6ta",
+    "rama": "cab",
+    "ganan": "Montuellie / Santilli",
+    "pierden": "Fonseca / San Martin",
+    "sets": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 6ta +45",
+    "rama": "cab",
+    "ganan": "Monzon / Sosa",
+    "pierden": "Garibaldi / Scorcelli",
+    "sets": [
+     [
+      6,
+      7
+     ],
+     [
+      6,
+      2
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "cat": "Damas 5ta",
+    "rama": "dam",
+    "ganan": "Abramowicz / Gómez Sabbatini",
+    "pierden": "Foltan Mendiberry / Jodzik",
+    "sets": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 7ma",
+    "rama": "dam",
+    "ganan": "Ruiz / Salvo",
+    "pierden": "González Taverna / Iribertegui",
+    "sets": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   }
+  ]
+ ],
+ "fondos": [
+  "instagram/banco-tomas/toma12-banco-mate.mp4",
+  "marca/fondos/fondo-30-club-barrio-noche.png",
+  "marca/fondos/fondo-29-tinglado-barrio.png"
+ ],
+ "partidos": [
+  {
+   "cat": "Caballeros 2da",
+   "rama": "cab",
+   "ganan": "Montesi / Ocampo",
+   "pierden": "Rechiutti / Tocho",
+   "sets": [
+    [
+     4,
+     6
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     3
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 3ra",
+   "rama": "cab",
+   "ganan": "Sala / Yop",
+   "pierden": "Garcia / Mercado",
+   "sets": [
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 4ta",
+   "rama": "cab",
+   "ganan": "Russo / Ventureira",
+   "pierden": "H. Martínez / Ocampo",
+   "sets": [
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     3
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 5ta",
+   "rama": "cab",
+   "ganan": "Juaristi / Rodríguez",
+   "pierden": "Bortolazzo / Menna",
+   "sets": [
+    [
+     2,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 6ta",
+   "rama": "cab",
+   "ganan": "Montuellie / Santilli",
+   "pierden": "Fonseca / San Martin",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 6ta +45",
+   "rama": "cab",
+   "ganan": "Monzon / Sosa",
+   "pierden": "Garibaldi / Scorcelli",
+   "sets": [
+    [
+     6,
+     7
+    ],
+    [
+     6,
+     2
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  }
+ ]
+}
