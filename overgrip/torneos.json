@@ -174,7 +174,7 @@
    "Damas 6ta",
    "Damas 7ma"
   ],
-  "estado": "En Curso",
+  "estado": "Finalizado",
   "auto": true,
   "activo": false,
   "alta": "2026-11-01",
@@ -244,7 +244,7 @@
   ],
   "estado": "En Programación",
   "auto": true,
-  "activo": false,
+  "activo": true,
   "alta": "2026-11-01",
   "fondos": {
    "azul": "fondo-25-club-industrial.png",
@@ -349,7 +349,7 @@
   ],
   "sede": "Distrito Padel Center · La Plata",
   "categorias": [],
-  "estado": "Inscripción abierta",
+  "estado": "Próximo",
   "auto": true,
   "activo": false,
   "alta": "2026-11-15",
