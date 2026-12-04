@@ -210,7 +210,7 @@
   ],
   "estado": "Publicado",
   "auto": true,
-  "activo": false,
+  "activo": true,
   "alta": "2026-11-01",
   "fondos": {
    "azul": "fondo-13-reflejos.jpg",
@@ -351,7 +351,7 @@
   "categorias": [],
   "estado": "Próximo",
   "auto": true,
-  "activo": false,
+  "activo": true,
   "alta": "2026-11-15",
   "fondos": {
    "azul": "fondo-10-tunel.jpg",
