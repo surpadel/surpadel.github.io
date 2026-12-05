@@ -3243,5 +3243,23 @@
   "en_buffer": "6b12ada7a62369c6f2dd1aad",
   "modo": "auto",
   "publicada_en": "2026-12-04 09:10"
+ },
+ {
+  "creada": "2026-12-05 09:09",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Hoy",
+  "tipo": "hoy",
+  "clave": "hoy-2026-12-05",
+  "organiza": "",
+  "etiquetas": [
+   "wopnecochea",
+   "retroclub.padel",
+   "alphapadel_ok"
+  ],
+  "codigos": {},
+  "archivo": "especiales/hoy-2026-12-05.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/especiales/hoy-2026-12-05.png",
+  "alt": "Hoy se juega: Women's Pádel; Retro Padel Club Retro Padel · Los Hornos; Grand Master ALPHA Distrito Padel Center · La Plata. Seguí @surpadelstore para tener todos los resultados al día.",
+  "publicada": false
  }
 ]
