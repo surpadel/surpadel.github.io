@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 10:38",
+"actualizado": "2026-12-05 11:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2492,13 +2492,13 @@
 "013001-D6-E1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Garro, Lucía / Sottovia, Carina",
 "p2": "De Benedictis, Magali / Quiroga, Gisela",
-"res": "",
+"res": "4/6 6/3 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "E"
 },
@@ -2739,13 +2739,13 @@
 "013001-D6-K2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Benbenuto, Natacha / Goonzalez, Claudia",
 "p2": "Rodríguez, Milagros / Rodríguez, Priscila",
-"res": "",
+"res": "4/6 6/3 6/0",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "K"
 },
@@ -3272,7 +3272,7 @@
 "013001-D8-C1": {
 "cat": "Damas 8va",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
