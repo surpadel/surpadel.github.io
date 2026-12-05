@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 14:09",
+"actualizado": "2026-12-05 14:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1530,7 +1530,7 @@
 "013001-D3-D3": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Zona",
@@ -1790,7 +1790,7 @@
 "013001-D4-F1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -2388,13 +2388,13 @@
 "013001-D6-B2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Avila, Karina / Recofsky, Clara",
 "p2": "González, Celeste / Ibarra, Valeria Andrea",
-"res": "",
+"res": "6/1 6/4",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
@@ -2518,13 +2518,13 @@
 "013001-D6-E3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "De Benedictis, Magali / Quiroga, Gisela",
 "p2": "Fanzi, Magali / Pisacco, Jorgelina",
-"res": "",
+"res": "6/1 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "E"
 },
@@ -2635,7 +2635,7 @@
 "013001-D6-H3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -2687,13 +2687,13 @@
 "013001-D6-J1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Di Nenno, Antonela / Ruggiero, Jorgelina",
 "p2": "Aquino, Joana / Santa Maria, Analia",
-"res": "",
+"res": "6/7 6/2 6/4",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "J"
 },
@@ -2973,7 +2973,7 @@
 "013001-D7-F2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
