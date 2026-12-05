@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 12:08",
+"actualizado": "2026-12-05 12:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2102,13 +2102,13 @@
 "013001-D5-F1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Álvarez, Agostina / López, Jessica",
 "p2": "Berrueta, Natalia / Berrueta, Milagros",
-"res": "",
+"res": "6/4 6/1",
 "sede": "Padel & Social",
 "zona": "F"
 },
@@ -3155,13 +3155,13 @@
 "013001-D7-K1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Altube, Rocio Cristal / Veri, Antonina",
 "p2": "Mancino, Florencia / Ozaeta, Pamela Anahi",
-"res": "",
+"res": "6/4 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "K"
 },
