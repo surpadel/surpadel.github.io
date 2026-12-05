@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 15:39",
+"actualizado": "2026-12-05 16:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2726,13 +2726,13 @@
 "013001-D6-K1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Zona",
 "p1": "Benbenuto, Natacha / Goonzalez, Claudia",
 "p2": "Cucurull, Fernanda / Suárez, María Cristina",
-"res": "",
+"res": "6/4 7/5",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "K"
 },
@@ -2817,7 +2817,7 @@
 "013001-D7-B2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Zona",
@@ -3103,7 +3103,7 @@
 "013001-D7-I3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Zona",
