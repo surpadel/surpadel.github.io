@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 19:38",
+"actualizado": "2026-12-05 20:09",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -704,7 +704,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "",
+"p1": "Ayesa, Soledad / Sposito, Agostina",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -729,7 +729,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Funes, Belen / Stefanelli, Antonela",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1322,13 +1322,13 @@
 "013001-D2-C2": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "Finalizado",
-"gan": 1,
+"estado": "Programado",
+"gan": null,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Di Tullio, Emma / Reboredo, Daiana",
 "p2": "Cardozo, Martina / Monaco, Denise",
-"res": "7/6 6/1",
+"res": "",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -1816,7 +1816,7 @@
 "013001-D4-F3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -1881,13 +1881,13 @@
 "013001-D4-H2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Alissiardi, Serena / Buselli, Eugenia",
 "p2": "Caso, Noelia / Colavitta, Jimena",
-"res": "",
+"res": "6/1 5/7 6/1",
 "sede": "Padel & Social",
 "zona": "H"
 },
@@ -1972,7 +1972,7 @@
 "013001-D5-B3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -2310,13 +2310,13 @@
 "013001-D5-K2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "De Andres, Roxana / Pérez, María de los Ángeles",
 "p2": "González, María Ana / Silvani, Soledad",
-"res": "",
+"res": "6/0 4/6 6/4",
 "sede": "Padel & Social",
 "zona": "K"
 },
@@ -2622,13 +2622,13 @@
 "013001-D6-H2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Fantasia, Rocio / Smoulenar, Marisol",
 "p2": "Funes, Belen / Stefanelli, Antonela",
-"res": "",
+"res": "6/0 6/0",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "H"
 },
@@ -2947,7 +2947,7 @@
 "013001-D7-E3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
