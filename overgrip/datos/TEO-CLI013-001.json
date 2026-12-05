@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 16:38",
+"actualizado": "2026-12-05 17:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1595,13 +1595,13 @@
 "013001-D4-A2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Lindon, Belen / Otamendi, Florencia",
 "p2": "Díaz, Patricia / Villoria, Martina",
-"res": "",
+"res": "1/6 6/3 6/4",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -1613,7 +1613,7 @@
 "hora": "18:15",
 "inst": "Zona",
 "p1": "",
-"p2": "",
+"p2": "Díaz, Patricia / Villoria, Martina",
 "res": "",
 "sede": "Padel & Social",
 "zona": "A"
@@ -1626,7 +1626,7 @@
 "hora": "20:45",
 "inst": "Zona",
 "p1": "",
-"p2": "",
+"p2": "Lindon, Belen / Otamendi, Florencia",
 "res": "",
 "sede": "Padel & Social",
 "zona": "A"
@@ -1751,7 +1751,7 @@
 "013001-D4-E1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -2128,13 +2128,13 @@
 "013001-D5-F3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Berrueta, Natalia / Berrueta, Milagros",
 "p2": "Defino, Jacqueline / Trecco, Verónica",
-"res": "",
+"res": "6/3 4/6 6/1",
 "sede": "Padel & Social",
 "zona": "F"
 },
@@ -2453,7 +2453,7 @@
 "013001-D6-D1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
