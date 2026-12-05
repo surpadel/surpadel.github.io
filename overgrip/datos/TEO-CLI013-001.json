@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 12:38",
+"actualizado": "2026-12-05 13:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1738,13 +1738,13 @@
 "013001-D4-D3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Garcia Sampayo, Florencia / Maceiro, Flavia",
 "p2": "Moreno, Alejandra / Rios, Guillermina",
-"res": "",
+"res": "6/0 4/6 6/2",
 "sede": "Padel & Social",
 "zona": "D"
 },
@@ -1985,13 +1985,13 @@
 "013001-D5-C1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Ardiles, Melina / Marcos, Luciana",
 "p2": "Alchepo, Eugenia / Liciotti, Sofía",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Padel & Social",
 "zona": "C"
 },
@@ -2089,13 +2089,13 @@
 "013001-D5-E3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 1,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Di Lullo, Marianela / Quiroga, Yanina",
 "p2": "Bartel, Claudia / Miranda, Carina",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "Padel & Social",
 "zona": "E"
 },
@@ -2362,13 +2362,13 @@
 "013001-D6-A3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Dupuy, Luisina / Marquez, Agustina",
 "p2": "Berrueta, Eugenia / Corral, Ana B",
-"res": "",
+"res": "6/7 6/3 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "A"
 },
@@ -2388,7 +2388,7 @@
 "013001-D6-B2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Zona",
@@ -2610,7 +2610,7 @@
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
 "estado": "Finalizado",
-"gan": 1,
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Fantasia, Rocio / Smoulenar, Marisol",
@@ -2687,7 +2687,7 @@
 "013001-D6-J1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Zona",
@@ -3207,7 +3207,7 @@
 "013001-D8-A2": {
 "cat": "Damas 8va",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Zona",
