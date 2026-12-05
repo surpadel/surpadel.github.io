@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 11:08",
+"actualizado": "2026-12-05 11:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1491,13 +1491,13 @@
 "013001-D3-C3": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Benítez, Cielo / Brandan, Macarena",
 "p2": "Waimann, Coral / Zabala, Carla",
-"res": "",
+"res": "6/3 6/1",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -1543,7 +1543,7 @@
 "013001-D3-E1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -1660,13 +1660,13 @@
 "013001-D4-B3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Bonomo, Vanesa / Bustamante, Carina",
 "p2": "Goicoechea, Laura / Vitangeli, Mónica",
-"res": "",
+"res": "6/0 7/6",
 "sede": "Padel & Social",
 "zona": "B"
 },
@@ -1686,13 +1686,13 @@
 "013001-D4-C2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Díaz, Mónica / Rivero, María Alejandra",
 "p2": "Haritchelhar, Mariana / Pérez, Estefania",
-"res": "",
+"res": "6/2 6/1",
 "sede": "Padel & Social",
 "zona": "C"
 },
@@ -1738,7 +1738,7 @@
 "013001-D4-D3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -2102,7 +2102,7 @@
 "013001-D5-F1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -2362,7 +2362,7 @@
 "013001-D6-A3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -2609,13 +2609,13 @@
 "013001-D6-H1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Fantasia, Rocio / Smoulenar, Marisol",
 "p2": "Ayesa, Soledad / Sposito, Agostina",
-"res": "",
+"res": "3/6 6/1 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "H"
 },
@@ -2921,7 +2921,7 @@
 "013001-D7-E1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -2960,13 +2960,13 @@
 "013001-D7-F1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Meccia, Carolina / Novomisky, Miriam",
 "p2": "Laterza, Daiana / Obregozo, Julieta",
-"res": "",
+"res": "6/0 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "F"
 },
@@ -3272,13 +3272,13 @@
 "013001-D8-C1": {
 "cat": "Damas 8va",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Deschamps, Gabriela / Elverdin, Florencia",
 "p2": "Diez, Florencia / Saleres, Yolanda",
-"res": "",
+"res": "6/1 6/0",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "C"
 },
