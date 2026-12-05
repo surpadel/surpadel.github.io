@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 09:08",
+"actualizado": "2026-12-05 09:39",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1803,7 +1803,7 @@
 "013001-D4-F2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -2206,7 +2206,7 @@
 "013001-D5-H3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -2531,7 +2531,7 @@
 "013001-D6-F1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -2739,7 +2739,7 @@
 "013001-D6-K2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
