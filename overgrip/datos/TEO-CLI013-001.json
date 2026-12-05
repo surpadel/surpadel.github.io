@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 17:38",
+"actualizado": "2026-12-05 18:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1244,13 +1244,13 @@
 "013001-D2-A2": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Baron, Nadia / Portugal, Luciana",
 "p2": "Campos, Mora / Santiago, Julieta",
-"res": "",
+"res": "6/1 4/6 6/4",
 "sede": "Sanset Padel",
 "zona": "A"
 },
@@ -1309,7 +1309,7 @@
 "013001-D2-C1": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -1504,13 +1504,13 @@
 "013001-D3-D1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Maureira, Paula / Merino, Carolina",
 "p2": "Luquez, Guillermina / Mucci, Liliana",
-"res": "",
+"res": "6/2 6/0",
 "sede": "Sanset Padel",
 "zona": "D"
 },
@@ -1556,7 +1556,7 @@
 "013001-D3-E2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -2011,13 +2011,13 @@
 "013001-D5-C3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Alchepo, Eugenia / Liciotti, Sofía",
 "p2": "Miccio, Florencia / Piazza, María Clara",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Padel & Social",
 "zona": "C"
 },
@@ -2232,13 +2232,13 @@
 "013001-D5-I2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Coronel, Maria Maira / Vivanco, Lorena",
 "p2": "Abate, Natasha / Diaz, Daniela",
-"res": "",
+"res": "6/3 6/0",
 "sede": "Padel & Social",
 "zona": "I"
 },
@@ -2453,13 +2453,13 @@
 "013001-D6-D1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Amitrano, Tatiana / Kalle, Ruth",
 "p2": "Garcia Duffy, Soledad / Leiva, Belen",
-"res": "",
+"res": "6/3 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "D"
 },
