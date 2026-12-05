@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 09:39",
+"actualizado": "2026-12-05 10:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1660,7 +1660,7 @@
 "013001-D4-B3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2206,13 +2206,13 @@
 "013001-D5-H3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Murillo, María Victoria / Sánchez, Cintia",
 "p2": "Fernandez Conni, Maricruz / Rodriguez, Milena",
-"res": "",
+"res": "6/1 6/1",
 "sede": "Padel & Social",
 "zona": "H"
 },
@@ -2427,13 +2427,13 @@
 "013001-D6-C2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Ahumada, Marina / Tartara, María",
 "p2": "Irigoin, Nazarena / Klink, Natalia",
-"res": "",
+"res": "6/1 6/3",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -2661,13 +2661,13 @@
 "013001-D6-I2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Correa, Mónica / Wunderlich, Jaqueline",
 "p2": "Gimenez, Cintia / Vitale, Lara",
-"res": "",
+"res": "6/2 6/0",
 "sede": "Sanset Padel",
 "zona": "I"
 },
