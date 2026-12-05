@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 18:08",
+"actualizado": "2026-12-05 18:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1751,13 +1751,13 @@
 "013001-D4-E1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Beloso, Silvina / Hottier, Luciana",
 "p2": "Martínez, Carina / Suárez, Natalia",
-"res": "",
+"res": "6/2 4/6 6/1",
 "sede": "Padel & Social",
 "zona": "E"
 },
@@ -1881,7 +1881,7 @@
 "013001-D4-H2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -2271,7 +2271,7 @@
 "013001-D5-J2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -2310,7 +2310,7 @@
 "013001-D5-K2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -3311,7 +3311,7 @@
 "013001-D8-D1": {
 "cat": "Damas 8va",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",

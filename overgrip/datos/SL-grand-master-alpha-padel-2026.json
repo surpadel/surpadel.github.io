@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 16:38",
+"actualizado": "2026-12-05 18:38",
 "cruces": {},
 "torneo": "SL-grand-master-alpha-padel-2026",
 "zonas": {
@@ -58,13 +58,13 @@
 "SL8-D5-3403": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:30",
 "inst": "Zona",
 "p1": "Lopez, Carolina / López, Victoria",
 "p2": "Hernandez, Julia / Piñero, Camila",
-"res": "",
+"res": "7/6 6/3",
 "sede": "",
 "zona": "A"
 },
@@ -110,13 +110,13 @@
 "SL8-D5-3407": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Brunet, Carolina / Lazzarino, Gabriela",
 "p2": "Dos Santos, Emilia / Gogenola, Florencia",
-"res": "",
+"res": "5/7 6/1 6/2",
 "sede": "",
 "zona": "B"
 },
@@ -201,13 +201,13 @@
 "SL8-V5+45-3432": {
 "cat": "Caballeros 5ta VETERANOS_45",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "16:30",
 "inst": "Zona",
 "p1": "Frias, Victor / Zarate, Mariano",
 "p2": "Pane, Diego / Erceg, Gustavo",
-"res": "",
+"res": "6/1 6/1",
 "sede": "",
 "zona": "B"
 }
