@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-04 16:39",
+"actualizado": "2026-12-05 08:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2492,7 +2492,7 @@
 "013001-D6-E1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
