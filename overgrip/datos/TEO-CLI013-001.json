@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 16:08",
+"actualizado": "2026-12-05 16:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1244,7 +1244,7 @@
 "013001-D2-A2": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Zona",
@@ -1413,13 +1413,13 @@
 "013001-D3-A3": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Zona",
 "p1": "Peñaflor, Jimena / Settimi, Camila",
 "p2": "Sosa, Yesica / Tripiana, Rocío",
-"res": "",
+"res": "6/1 4/6 6/1",
 "sede": "Sanset Padel",
 "zona": "A"
 },
@@ -1946,13 +1946,13 @@
 "013001-D5-B1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Basualdo, Marta / Ianni, Valeria",
 "p2": "Magni, Mariela / Moreyra, Carla",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Padel & Social",
 "zona": "B"
 },
@@ -2856,13 +2856,13 @@
 "013001-D7-C2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Cardenau, Alejandra / Moscardi, Marianela",
 "p2": "Dimasi, Fiorella / Sagues, Josefina",
-"res": "",
+"res": "6/1 7/5",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -3103,13 +3103,13 @@
 "013001-D7-I3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Simonetti, Pia / Vargas, Verina",
 "p2": "Ignacio, Paola / Saez Valenti, Florencia",
-"res": "",
+"res": "6/4 6/0",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "I"
 },
@@ -3181,13 +3181,13 @@
 "013001-D7-K3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Mancino, Florencia / Ozaeta, Pamela Anahi",
 "p2": "Aimar, Sofía / Baril, Delfina",
-"res": "",
+"res": "6/2 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "K"
 },
