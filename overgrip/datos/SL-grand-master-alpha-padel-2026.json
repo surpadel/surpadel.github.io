@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 18:38",
+"actualizado": "2026-12-05 19:08",
 "cruces": {},
 "torneo": "SL-grand-master-alpha-padel-2026",
 "zonas": {
@@ -136,13 +136,13 @@
 "SL8-V5+45-3427": {
 "cat": "Caballeros 5ta VETERANOS_45",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:30",
 "inst": "Zona",
 "p1": "Oliverio, Victor / Quattrochi, Luciano",
 "p2": "Cortina, Alejandro / Di Lorenzo, Javier",
-"res": "",
+"res": "7/6 6/1",
 "sede": "",
 "zona": "A"
 },
