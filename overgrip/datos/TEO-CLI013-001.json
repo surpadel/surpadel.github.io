@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 17:08",
+"actualizado": "2026-12-05 17:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2011,7 +2011,7 @@
 "013001-D5-C3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -2232,7 +2232,7 @@
 "013001-D5-I2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -2336,7 +2336,7 @@
 "013001-D6-A1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -2817,13 +2817,13 @@
 "013001-D7-B2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Otamendi, Yulisa / Otamendi, Cecilia",
 "p2": "Ibáñez, Emilia / Mas, Juana",
-"res": "",
+"res": "6/1 6/7 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
@@ -3285,7 +3285,7 @@
 "013001-D8-C2": {
 "cat": "Damas 8va",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
