@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 13:38",
+"actualizado": "2026-12-05 14:09",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1543,13 +1543,13 @@
 "013001-D3-E1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Fantilli, Rocio / Ferreyra, Nahir",
 "p2": "Braña, Lucía / Jurado, Laura",
-"res": "",
+"res": "4/6 7/6 7/6",
 "sede": "Sanset Padel",
 "zona": "E"
 },
@@ -1868,7 +1868,7 @@
 "013001-D4-H1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -2180,7 +2180,7 @@
 "013001-D5-H1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -2414,13 +2414,13 @@
 "013001-D6-C1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Ahumada, Marina / Tartara, María",
 "p2": "Diaz, Valeria / Robla, Florencia",
-"res": "",
+"res": "6/4 6/2",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -2648,7 +2648,7 @@
 "013001-D6-I1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
