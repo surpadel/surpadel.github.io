@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 19:08",
+"actualizado": "2026-12-05 19:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1712,7 +1712,7 @@
 "013001-D4-D1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -2505,7 +2505,7 @@
 "013001-D6-E2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -2622,7 +2622,7 @@
 "013001-D6-H2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -3311,13 +3311,13 @@
 "013001-D8-D1": {
 "cat": "Damas 8va",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Macedo, Cintia / Torres, Verónica",
 "p2": "Leon López, Brisa / Palmieri, Ornela",
-"res": "",
+"res": "6/3 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "D"
 },
