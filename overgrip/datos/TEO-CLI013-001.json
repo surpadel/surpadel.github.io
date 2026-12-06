@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 23:09",
+"actualizado": "2026-12-05 23:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -3116,13 +3116,13 @@
 "013001-D7-J1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Santemase, Agata / Serrano, Carolina",
 "p2": "Funes, Luciana / González, Sol",
-"res": "",
+"res": "7/6 6/3",
 "sede": "Sanset Padel",
 "zona": "J"
 },
