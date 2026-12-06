@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 14:08",
+"actualizado": "2026-12-06 14:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -128,7 +128,7 @@
 "gan": null,
 "hora": "15:15",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Fantilli, Rocio / Ferreyra, Nahir",
 "p2": "Maureira, Paula / Merino, Carolina",
 "res": "",
 "sede": "Sanset Padel"
@@ -141,7 +141,7 @@
 "hora": "09:00",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Macenco, Vanina / Todino, Lucía",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -404,7 +404,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "",
+"p1": "González Bracciale, Celeste / Ulivi, Sabrina",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -549,7 +549,7 @@
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Magni, Mariela / Moreyra, Carla",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -1452,7 +1452,7 @@
 "013001-D3-B3": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -1569,13 +1569,13 @@
 "013001-D3-E3": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Braña, Lucía / Jurado, Laura",
 "p2": "Macenco, Vanina / Todino, Lucía",
-"res": "",
+"res": "6/4 7/5",
 "sede": "Sanset Padel",
 "zona": "E"
 },
@@ -1920,7 +1920,7 @@
 "013001-D5-A2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -1959,13 +1959,13 @@
 "013001-D5-B2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Basualdo, Marta / Ianni, Valeria",
 "p2": "González Bracciale, Celeste / Ulivi, Sabrina",
-"res": "",
+"res": "6/4 4/6 6/4",
 "sede": "Padel & Social",
 "zona": "B"
 },
@@ -1998,7 +1998,7 @@
 "013001-D5-C2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -2479,13 +2479,13 @@
 "013001-D6-D3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Garcia Duffy, Soledad / Leiva, Belen",
 "p2": "Asti, Noelia / Zubeldia, Marisu",
-"res": "",
+"res": "1/6 6/2 6/4",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "D"
 },
@@ -3194,7 +3194,7 @@
 "013001-D8-A1": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
