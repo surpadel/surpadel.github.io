@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 08:08",
+"actualizado": "2026-12-06 09:09",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1582,7 +1582,7 @@
 "013001-D4-A1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -1894,7 +1894,7 @@
 "013001-D4-H3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -2039,7 +2039,7 @@
 "dia": "2026-12-06",
 "estado": "Programado",
 "gan": null,
-"hora": "22:00",
+"hora": "18:15",
 "inst": "Zona",
 "p1": "La Pioggia, Jimena / Najurieta, Juana",
 "p2": "Alsina, Estefania / Fappiani, Teresa",
@@ -2258,7 +2258,7 @@
 "013001-D5-J1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -2999,7 +2999,7 @@
 "013001-D7-G1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -3233,7 +3233,7 @@
 "013001-D8-B1": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
