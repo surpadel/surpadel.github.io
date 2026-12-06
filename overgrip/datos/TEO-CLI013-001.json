@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 00:08",
+"actualizado": "2026-12-06 08:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -693,7 +693,7 @@
 "hora": "11:30",
 "inst": "16avos",
 "p1": "Cucurull, Fernanda / Suárez, María Cristina",
-"p2": "",
+"p2": "Berrueta, Eugenia / Corral, Ana B",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -716,7 +716,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Dupuy, Luisina / Marquez, Agustina",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -2349,13 +2349,13 @@
 "013001-D6-A2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Carrion, Mimel / Fiscina, Daiana",
 "p2": "Berrueta, Eugenia / Corral, Ana B",
-"res": "",
+"res": "6/1 5/7 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "A"
 },
@@ -3064,13 +3064,13 @@
 "013001-D7-H3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "D'Onofrio, Mónica / Vidal, Norma",
 "p2": "Benavente, Carla / Tottene, Ivone",
-"res": "",
+"res": "6/7 6/2 6/4",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "H"
 },
