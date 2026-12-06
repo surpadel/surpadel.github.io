@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 22:08",
+"actualizado": "2026-12-05 23:09",
 "cruces": {},
 "torneo": "SL-grand-master-alpha-padel-2026",
 "zonas": {
@@ -71,13 +71,13 @@
 "SL8-D5-3404": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "21:30",
 "inst": "Zona",
 "p1": "Lopez, Carolina / López, Victoria",
 "p2": "Ledesma, Lourdes / Gomes, Melisa",
-"res": "",
+"res": "6/2 7/5",
 "sede": "",
 "zona": "A"
 },
@@ -175,13 +175,13 @@
 "SL8-V5+45-3430": {
 "cat": "Caballeros 5ta VETERANOS_45",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "21:30",
 "inst": "Zona",
 "p1": "Edgardo Gural, Esteban / Burgos, Martin",
 "p2": "Frias, Victor / Zarate, Mariano",
-"res": "",
+"res": "6/4 6/3",
 "sede": "",
 "zona": "B"
 },

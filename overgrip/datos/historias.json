@@ -3264,5 +3264,69 @@
   "en_buffer": "6b13ff08f3705dcc30db35f0",
   "modo": "auto",
   "publicada_en": "2026-12-05 09:09"
+ },
+ {
+  "creada": "2026-12-05 23:09",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Zonas",
+  "tipo": "zona",
+  "clave": "zona-TEO-CLI013-001-2026-12-05-rosa",
+  "organiza": "wopnecochea",
+  "etiquetas": [
+   "wopnecochea"
+  ],
+  "codigos": {
+   "013001-D3-E1": "4/6 7/6 7/6",
+   "013001-D4-B1": "6/4 6/7 6/2",
+   "013001-D6-G1": "7/6 1/6 6/4",
+   "013001-D7-B2": "6/1 6/7 6/3"
+  },
+  "archivo": "TEO-CLI013-001/zonas-2026-12-05-rosa.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/zonas-2026-12-05-rosa.png",
+  "alt": "Lo mejor de las zonas del sábado 5/12: Damas 3ra, ganaron Fantilli R. / Ferreyra N. 4/6 7/6 7/6; Damas 4ta, ganaron Andrade F. / Bravo L. 6/4 6/7 6/2; Damas 6ta, ganaron Fittipaldi M. / Solari C. 7/6 1/6 6/4; Damas 7ma, ganaron Ibáñez E. / Mas J. 6/1 6/7 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-05 23:09",
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "inst": "Zonas",
+  "tipo": "zona",
+  "clave": "zona-SL-grand-master-alpha-padel-2026-2026-12-05-azul",
+  "organiza": "alphapadel_ok",
+  "etiquetas": [
+   "alphapadel_ok"
+  ],
+  "codigos": {
+   "SL8-C1/2-3463": "1/6 7/5 6/4",
+   "SL8-V5+45-3428": "6/4 1/6 6/2",
+   "SL8-V5+45-3427": "7/6 6/1",
+   "SL8-V5+45-3430": "6/4 6/3",
+   "SL8-V5+45-3431": "6/4 6/3"
+  },
+  "archivo": "SL-grand-master-alpha-padel-2026/zonas-2026-12-05-azul.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/zonas-2026-12-05-azul.png",
+  "alt": "Lo mejor de las zonas del sábado 5/12: Caballeros 2da, ganaron Romero A. / Perea I. 1/6 7/5 6/4; Caballeros 5ta VETERANOS_45, ganaron Bautista R. / De Rose M. 6/4 1/6 6/2; Caballeros 5ta VETERANOS_45, ganaron Oliverio V. / Quattrochi L. 7/6 6/1; Caballeros 5ta VETERANOS_45, ganaron Edgardo Gural E. / Burgos M. 6/4 6/3; Caballeros 5ta VETERANOS_45, ganaron Pane D. / Erceg G. 6/4 6/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-05 23:09",
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "inst": "Zonas",
+  "tipo": "zona",
+  "clave": "zona-SL-grand-master-alpha-padel-2026-2026-12-05-rosa",
+  "organiza": "alphapadel_ok",
+  "etiquetas": [
+   "alphapadel_ok"
+  ],
+  "codigos": {
+   "SL8-D5-3406": "4/6 6/3 6/2",
+   "SL8-D5-3407": "5/7 6/1 6/2",
+   "SL8-D5-3403": "7/6 6/3",
+   "SL8-D5-3404": "6/2 7/5"
+  },
+  "archivo": "SL-grand-master-alpha-padel-2026/zonas-2026-12-05-rosa.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/zonas-2026-12-05-rosa.png",
+  "alt": "Lo mejor de las zonas del sábado 5/12: Damas 5ta, ganaron Brunet C. / Lazzarino G. 4/6 6/3 6/2; Damas 5ta, ganaron Dos Santos E. / Gogenola F. 5/7 6/1 6/2; Damas 5ta, ganaron Lopez C. / López V. 7/6 6/3; Damas 5ta, ganaron Lopez C. / López V. 6/2 7/5",
+  "publicada": false
  }
 ]
