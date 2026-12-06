@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 11:08",
+"actualizado": "2026-12-06 11:39",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -681,7 +681,7 @@
 "hora": "11:30",
 "inst": "16avos",
 "p1": "",
-"p2": "",
+"p2": "Batiller, Daniela / Opazo, Jesica",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -728,7 +728,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Correa, Mónica / Wunderlich, Jaqueline",
 "p2": "Ayesa, Soledad / Sposito, Agostina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1777,7 +1777,7 @@
 "013001-D4-E3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -2024,13 +2024,13 @@
 "013001-D5-D1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "La Pioggia, Jimena / Najurieta, Juana",
 "p2": "Chilano, Sofía / Larralde, María Soledad",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Padel & Social",
 "zona": "D"
 },
@@ -2583,7 +2583,7 @@
 "013001-D6-G2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -2674,13 +2674,13 @@
 "013001-D6-I3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Batiller, Daniela / Opazo, Jesica",
 "p2": "Gimenez, Cintia / Vitale, Lara",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Sanset Padel",
 "zona": "I"
 },
@@ -2908,13 +2908,13 @@
 "013001-D7-D3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Ardanaz, Ana Ines / Fernández Candia, María Gimena",
 "p2": "Basili, Alejandra / Senesi, María Fernanda",
-"res": "",
+"res": "7/6 6/0 (abandono)",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "D"
 },
@@ -2999,13 +2999,13 @@
 "013001-D7-G1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Debil, Florencia / Pérez, Amancay",
 "p2": "Lazarte, María Ángela / Rodríguez, Guillermina",
-"res": "",
+"res": "6/4 4/6 7/6",
 "sede": "Sanset Padel",
 "zona": "G"
 },
@@ -3038,7 +3038,7 @@
 "013001-D7-H1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -3220,13 +3220,13 @@
 "013001-D8-A3": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Huesa, Verónica / Suero, Florencia",
 "p2": "Nogues, Ivana / Ortiz, Licina",
-"res": "",
+"res": "6/4 6/2",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -3337,7 +3337,7 @@
 "013001-D8-D3": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
