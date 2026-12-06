@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 13:08",
+"actualizado": "2026-12-06 13:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2154,13 +2154,13 @@
 "013001-D5-G2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Garcia, María de las Mercedes / Guerra, Verónica",
 "p2": "Campora Ibarroule, Desire / Giordano, Lucia",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Padel & Social",
 "zona": "G"
 },
