@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 10:38",
+"actualizado": "2026-12-06 11:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -656,7 +656,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "",
+"p1": "Avila, Karina / Recofsky, Clara",
 "p2": "Benbenuto, Natacha / Goonzalez, Claudia",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -801,7 +801,7 @@
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "Fanzi, Magali / Pisacco, Jorgelina",
-"p2": "",
+"p2": "Espil, Pierina / Heredia, Yesica",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -2375,13 +2375,13 @@
 "013001-D6-B1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Avila, Karina / Recofsky, Clara",
 "p2": "Espil, Pierina / Heredia, Yesica",
-"res": "",
+"res": "6/0 6/4",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
