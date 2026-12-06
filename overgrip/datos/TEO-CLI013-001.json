@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 20:08",
+"actualizado": "2026-12-06 20:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -428,8 +428,8 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "",
-"p2": "",
+"p1": "Alsina, Estefania / Fappiani, Teresa",
+"p2": "Coronel, Maria Maira / Vivanco, Lorena",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -476,7 +476,7 @@
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Martino, Mariana / Trama, Laura",
 "p2": "Murillo, María Victoria / Sánchez, Cintia",
 "res": "",
 "sede": "Padel & Social"
@@ -501,7 +501,7 @@
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Chilano, Sofía / Larralde, María Soledad",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -1439,7 +1439,7 @@
 "013001-D3-B2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -1608,13 +1608,13 @@
 "013001-D4-A3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Gallegos, Gabriela / Perotti, Silvina Emilse",
 "p2": "Díaz, Patricia / Villoria, Martina",
-"res": "",
+"res": "4/6 7/5 6/2",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -1699,7 +1699,7 @@
 "013001-D4-C3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -1764,7 +1764,7 @@
 "013001-D4-E2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -2037,13 +2037,13 @@
 "013001-D5-D2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "La Pioggia, Jimena / Najurieta, Juana",
 "p2": "Alsina, Estefania / Fappiani, Teresa",
-"res": "",
+"res": "7/5 6/0",
 "sede": "Padel & Social",
 "zona": "D"
 },
@@ -2245,13 +2245,13 @@
 "013001-D5-I3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 1,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Martino, Mariana / Trama, Laura",
 "p2": "Abate, Natasha / Diaz, Daniela",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "Padel & Social",
 "zona": "I"
 },
@@ -3324,7 +3324,7 @@
 "013001-D8-D2": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",

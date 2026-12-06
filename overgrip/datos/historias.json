@@ -3618,5 +3618,28 @@
   "en_buffer": "6b15dd09e86a979a5a663ace",
   "modo": "auto",
   "publicada_en": "2026-12-06 19:09"
+ },
+ {
+  "creada": "2026-12-06 20:38",
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "inst": "Semifinal",
+  "organiza": "alphapadel_ok",
+  "codigos": {
+   "SL8-C7-3400": "6/2 6/3"
+  },
+  "archivo": "SL-grand-master-alpha-padel-2026/semifinal-azul-1206-2038-1.png",
+  "grupo": "SL-grand-master-alpha-padel-2026|Semifinal|azul|2026-12-06",
+  "demorados": [
+   "SL8-C3-3340",
+   "SL8-C3-3341",
+   "SL8-C5-3370",
+   "SL8-C5-3371",
+   "SL8-C7-3401",
+   "SL8-V5+45-3433",
+   "SL8-V5+45-3434"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/semifinal-azul-1206-2038-1.png",
+  "alt": "Semifinales: Caballeros 7ma, ganaron Humberto Loto Á. / Colosi S. 6/2 6/3",
+  "publicada": false
  }
 ]
