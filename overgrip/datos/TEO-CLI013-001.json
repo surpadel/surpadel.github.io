@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 09:09",
+"actualizado": "2026-12-06 09:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2765,7 +2765,7 @@
 "013001-D7-A1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -2986,7 +2986,7 @@
 "013001-D7-F3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
@@ -3142,7 +3142,7 @@
 "013001-D7-J3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Zona",
