@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 15:38",
+"actualizado": "2026-12-06 19:07",
 "cruces": {
 "SL8-C1/2-3467": {
 "cat": "Caballeros 2da",
@@ -557,7 +557,7 @@
 "cat": "Caballeros 7ma",
 "dia": "2026-12-06",
 "estado": "Pendiente",
-"gan": null,
+"gan": 2,
 "hora": "16:15",
 "inst": "Semifinal",
 "p1": "Rueda, Matias / Soto, Lucas",

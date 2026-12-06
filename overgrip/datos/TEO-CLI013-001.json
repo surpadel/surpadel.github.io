@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 18:38",
+"actualizado": "2026-12-06 19:07",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -93,7 +93,7 @@
 "hora": "10:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Waimann, Coral / Zabala, Carla",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -140,7 +140,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Benítez, Cielo / Brandan, Macarena",
 "p2": "Macenco, Vanina / Todino, Lucía",
 "res": "",
 "sede": "Sanset Padel"
@@ -957,7 +957,7 @@
 "hora": "11:30",
 "inst": "16avos",
 "p1": "",
-"p2": "",
+"p2": "Reartes, Belen / Salerno, Carola",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -992,7 +992,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Bonomo, Milagros / Gerbruers, Maribel",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1387,7 +1387,7 @@
 "013001-D3-A1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -1478,13 +1478,13 @@
 "013001-D3-C2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Melluso, Mariana / Taboada, Manuela",
 "p2": "Waimann, Coral / Zabala, Carla",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -1608,7 +1608,7 @@
 "013001-D4-A3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -1725,7 +1725,7 @@
 "013001-D4-D2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -2225,7 +2225,7 @@
 "inst": "Zona",
 "p1": "Coronel, Maria Maira / Vivanco, Lorena",
 "p2": "Martino, Mariana / Trama, Laura",
-"res": "6/3 6/4",
+"res": "6/4 6/4",
 "sede": "Padel & Social",
 "zona": "I"
 },
@@ -2297,7 +2297,7 @@
 "013001-D5-K1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2323,7 +2323,7 @@
 "013001-D5-K3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -2466,7 +2466,7 @@
 "013001-D6-D2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -2934,13 +2934,13 @@
 "013001-D7-E2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Bonomo, Milagros / Gerbruers, Maribel",
 "p2": "Reartes, Belen / Salerno, Carola",
-"res": "",
+"res": "6/4 7/6",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "E"
 },
@@ -3129,7 +3129,7 @@
 "013001-D7-J2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
