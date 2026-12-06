@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 10:08",
+"actualizado": "2026-12-06 10:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -416,7 +416,7 @@
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
-"p1": "",
+"p1": "Ravenna, Angelina / Velasquez, Johana",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -537,7 +537,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Hoffman, Marissa / Quintana, Florencia",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -704,7 +704,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "Ayesa, Soledad / Sposito, Agostina",
+"p1": "",
 "p2": "Fanzi, Magali / Pisacco, Jorgelina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -729,7 +729,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "Funes, Belen / Stefanelli, Antonela",
+"p2": "Ayesa, Soledad / Sposito, Agostina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -800,7 +800,7 @@
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Fanzi, Magali / Pisacco, Jorgelina",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -896,7 +896,7 @@
 "gan": null,
 "hora": "12:45",
 "inst": "16avos",
-"p1": "",
+"p1": "Botticelli, Noelia / Mansilla, Alejandra",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -1029,7 +1029,7 @@
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Laterza, Daiana / Obregozo, Julieta",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1933,7 +1933,7 @@
 "013001-D5-A3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2024,7 +2024,7 @@
 "013001-D5-D1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2284,13 +2284,13 @@
 "013001-D5-J3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "González, Silvana / Rodríguez, Lucrecia Ana",
 "p2": "Ravenna, Angelina / Velasquez, Johana",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "Padel & Social",
 "zona": "J"
 },
@@ -2375,7 +2375,7 @@
 "013001-D6-B1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2674,7 +2674,7 @@
 "013001-D6-I3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2713,7 +2713,7 @@
 "013001-D6-J3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2908,7 +2908,7 @@
 "013001-D7-D3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -2986,13 +2986,13 @@
 "013001-D7-F3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Laterza, Daiana / Obregozo, Julieta",
 "p2": "Botticelli, Noelia / Mansilla, Alejandra",
-"res": "",
+"res": "6/2 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "F"
 },
@@ -3142,13 +3142,13 @@
 "013001-D7-J3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "Zona",
 "p1": "Funes, Luciana / González, Sol",
 "p2": "Guanini, Rocio / Ruiz, Veronica Daniela",
-"res": "",
+"res": "6/2 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "J"
 },
@@ -3220,7 +3220,7 @@
 "013001-D8-A3": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
