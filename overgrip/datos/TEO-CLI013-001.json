@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 19:07",
+"actualizado": "2026-12-06 19:37",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -933,7 +933,7 @@
 "hora": "11:30",
 "inst": "16avos",
 "p1": "Ardanaz, Ana Ines / Fernández Candia, María Gimena",
-"p2": "",
+"p2": "Simonetti, Pia / Vargas, Verina",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -980,7 +980,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Ignacio, Paola / Saez Valenti, Florencia",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1335,7 +1335,7 @@
 "013001-D2-C3": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -1374,13 +1374,13 @@
 "013001-D2-D3": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Muravchik, María Claudia / Vanina, Ramírez",
 "p2": "Bedrossian, Agustina / Martínez, Agustina",
-"res": "",
+"res": "7/5 6/1",
 "sede": "Sanset Padel",
 "zona": "D"
 },
@@ -2037,7 +2037,7 @@
 "013001-D5-D2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -2323,13 +2323,13 @@
 "013001-D5-K3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Astesano, Magali / Salvado, Alesia",
 "p2": "González, María Ana / Silvani, Soledad",
-"res": "",
+"res": "4/6 6/3 6/4",
 "sede": "Padel & Social",
 "zona": "K"
 },
@@ -3051,7 +3051,7 @@
 "013001-D7-H2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Zona",
@@ -3077,13 +3077,13 @@
 "013001-D7-I1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Estrebou, Lucero / Villanueva, Noelia",
 "p2": "Simonetti, Pia / Vargas, Verina",
-"res": "",
+"res": "7/5 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "I"
 },

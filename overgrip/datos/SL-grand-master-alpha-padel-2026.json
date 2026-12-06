@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 19:07",
+"actualizado": "2026-12-06 19:37",
 "cruces": {
 "SL8-C1/2-3467": {
 "cat": "Caballeros 2da",
@@ -556,13 +556,13 @@
 "SL8-C7-3400": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-06",
-"estado": "Pendiente",
+"estado": "Finalizado",
 "gan": 2,
 "hora": "16:15",
 "inst": "Semifinal",
 "p1": "Rueda, Matias / Soto, Lucas",
 "p2": "Humberto Loto, Ángel / Colosi, Santino",
-"res": "",
+"res": "6/2 6/3",
 "sede": ""
 },
 "SL8-C7-3401": {
@@ -584,7 +584,7 @@
 "gan": null,
 "hora": "20:00",
 "inst": "Final",
-"p1": "",
+"p1": "Humberto Loto, Ángel / Colosi, Santino",
 "p2": "",
 "res": "",
 "sede": ""

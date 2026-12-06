@@ -1,39 +1,6 @@
 [
  {
   "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-22 23:38",
-  "partidos": [
-   {
-    "codigo": "011001-C5-60",
-    "cat": "Caballeros 5ta",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-22",
-    "hora": "20:45",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Palacios, Nazareno / Ponce, César",
-    "p2": "Corbalan, Leonardo / Padovani, Marcos",
-    "res": "6/2 6/4",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C7-60",
-    "cat": "Caballeros 7ma",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-22",
-    "hora": "20:45",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Jaime, Facundo / Jamardo, Agustín",
-    "p2": "Di Maio, Agustín / Sokol, Pablo",
-    "res": "6/2 7/5",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
   "hora": "2026-11-23 00:08",
   "partidos": [
    {
@@ -3605,5 +3572,24 @@
    }
   ],
   "dibujada": true
+ },
+ {
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "hora": "2026-12-06 19:37",
+  "partidos": [
+   {
+    "codigo": "SL8-C7-3400",
+    "cat": "Caballeros 7ma",
+    "dia": "2026-12-06",
+    "hora": "16:15",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Rueda, Matias / Soto, Lucas",
+    "p2": "Humberto Loto, Ángel / Colosi, Santino",
+    "res": "6/2 6/3",
+    "gan": 2,
+    "inst": "Semifinal"
+   }
+  ]
  }
 ]
