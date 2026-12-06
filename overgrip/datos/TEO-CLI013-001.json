@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 12:08",
+"actualizado": "2026-12-06 12:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -2154,7 +2154,7 @@
 "013001-D5-G2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Zona",
@@ -2440,7 +2440,7 @@
 "013001-D6-C3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -3337,13 +3337,13 @@
 "013001-D8-D3": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "11:30",
 "inst": "Zona",
 "p1": "Leon López, Brisa / Palmieri, Ornela",
 "p2": "Manterola, Jimena / Padilla, Catalina",
-"res": "",
+"res": "6/2 6/1",
 "sede": "Padel & Social",
 "zona": "D"
 }
