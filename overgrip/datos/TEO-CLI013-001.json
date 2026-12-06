@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 23:38",
+"actualizado": "2026-12-06 00:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -657,7 +657,7 @@
 "hora": "09:00",
 "inst": "16avos",
 "p1": "",
-"p2": "",
+"p2": "Benbenuto, Natacha / Goonzalez, Claudia",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -692,7 +692,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
-"p1": "",
+"p1": "Cucurull, Fernanda / Suárez, María Cristina",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1322,13 +1322,13 @@
 "013001-D2-C2": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Di Tullio, Emma / Reboredo, Daiana",
 "p2": "Cardozo, Martina / Monaco, Denise",
-"res": "",
+"res": "6/4 5/7 6/3",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -2141,13 +2141,13 @@
 "013001-D5-G1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Garcia, María de las Mercedes / Guerra, Verónica",
 "p2": "Barela, Laura / Moras, Agustina",
-"res": "",
+"res": "6/4 6/7 6/2",
 "sede": "Padel & Social",
 "zona": "G"
 },
@@ -2752,13 +2752,13 @@
 "013001-D6-K3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Cucurull, Fernanda / Suárez, María Cristina",
 "p2": "Rodríguez, Milagros / Rodríguez, Priscila",
-"res": "",
+"res": "7/5 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "K"
 },
