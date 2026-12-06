@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 20:38",
+"actualizado": "2026-12-05 21:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1634,13 +1634,13 @@
 "013001-D4-B1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Andrade, Florencia / Bravo, Laura",
 "p2": "Bonomo, Vanesa / Bustamante, Carina",
-"res": "",
+"res": "6/4 6/7 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
@@ -1673,7 +1673,7 @@
 "013001-D4-C1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -1972,13 +1972,13 @@
 "013001-D5-B3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Magni, Mariela / Moreyra, Carla",
 "p2": "González Bracciale, Celeste / Ulivi, Sabrina",
-"res": "",
+"res": "7/6 6/2",
 "sede": "Padel & Social",
 "zona": "B"
 },
@@ -2063,7 +2063,7 @@
 "013001-D5-E1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2557,7 +2557,7 @@
 "013001-D6-F3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2570,7 +2570,7 @@
 "013001-D6-G1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2947,13 +2947,13 @@
 "013001-D7-E3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Blanc, Amparo / Ponce, Martina",
 "p2": "Reartes, Belen / Salerno, Carola",
-"res": "",
+"res": "7/6 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "E"
 },
@@ -3012,13 +3012,13 @@
 "013001-D7-G2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Debil, Florencia / Pérez, Amancay",
 "p2": "Peña, Martina / Sorensen, Lara",
-"res": "",
+"res": "6/2 7/6",
 "sede": "Sanset Padel",
 "zona": "G"
 },
