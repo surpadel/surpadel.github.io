@@ -1,18 +1,18 @@
 {
-"actualizado": "2026-12-05 19:08",
+"actualizado": "2026-12-05 22:08",
 "cruces": {},
 "torneo": "SL-grand-master-alpha-padel-2026",
 "zonas": {
 "SL8-C1/2-3463": {
 "cat": "Caballeros 2da",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Romero, Andres / Perea, Ivan",
 "p2": "Peluso, Juan Manuel / Barrameda, Alejo",
-"res": "",
+"res": "1/6 7/5 6/4",
 "sede": "",
 "zona": "única"
 },
@@ -36,8 +36,8 @@
 "gan": null,
 "hora": "11:15",
 "inst": "Zona",
-"p1": "",
-"p2": "",
+"p1": "Romero, Andres / Perea, Ivan",
+"p2": "Guerreiro, Lautaro / Grabiel, Galo",
 "res": "",
 "sede": "",
 "zona": "única"
@@ -49,8 +49,8 @@
 "gan": null,
 "hora": "11:15",
 "inst": "Zona",
-"p1": "",
-"p2": "",
+"p1": "Lagana, Mariano / Villareal, Lucas",
+"p2": "Peluso, Juan Manuel / Barrameda, Alejo",
 "res": "",
 "sede": "",
 "zona": "única"
@@ -123,13 +123,13 @@
 "SL8-D5-3408": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Cufre, Guadalupe / Hatrick, Margarita",
 "p2": "Dos Santos, Emilia / Gogenola, Florencia",
-"res": "",
+"res": "6/0 6/1",
 "sede": "",
 "zona": "B"
 },

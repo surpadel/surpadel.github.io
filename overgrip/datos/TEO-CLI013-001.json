@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 21:38",
+"actualizado": "2026-12-05 22:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1257,13 +1257,13 @@
 "013001-D2-A3": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Genova, Andrea / Monzon, Adriana",
 "p2": "Campos, Mora / Santiago, Julieta",
-"res": "",
+"res": "6/4 6/4",
 "sede": "Sanset Padel",
 "zona": "A"
 },
@@ -1673,13 +1673,13 @@
 "013001-D4-C1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Díaz, Mónica / Rivero, María Alejandra",
 "p2": "Buvier, Julieta / Martínez, Andrea",
-"res": "",
+"res": "6/1 6/3",
 "sede": "Padel & Social",
 "zona": "C"
 },
@@ -1842,7 +1842,7 @@
 "013001-D4-G2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
@@ -2063,13 +2063,13 @@
 "013001-D5-E1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Soule Canau, Inés / Vincent, Valeria",
 "p2": "Di Lullo, Marianela / Quiroga, Yanina",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Padel & Social",
 "zona": "E"
 },
@@ -2141,7 +2141,7 @@
 "013001-D5-G1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
@@ -2401,7 +2401,7 @@
 "013001-D6-B3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2830,13 +2830,13 @@
 "013001-D7-B3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Balercia, Candela / Zangara, Giovanna",
 "p2": "Ibáñez, Emilia / Mas, Juana",
-"res": "",
+"res": "6/3 4/6 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
@@ -3116,7 +3116,7 @@
 "013001-D7-J1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
