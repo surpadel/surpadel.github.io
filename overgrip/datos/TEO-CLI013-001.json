@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 19:37",
+"actualizado": "2026-12-06 20:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -105,7 +105,7 @@
 "hora": "10:15",
 "inst": "Octavos de Final",
 "p1": "Holowiniec, Agustina / Vidal, Camila",
-"p2": "",
+"p2": "Sosa, Yesica / Tripiana, Rocío",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -116,7 +116,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Peñaflor, Jimena / Settimi, Camila",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -249,7 +249,7 @@
 "hora": "11:30",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Eleicegui, Yanina / Tieri, Flavia",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -261,7 +261,7 @@
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Moreno, Alejandra / Rios, Guillermina",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -680,7 +680,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
-"p1": "",
+"p1": "Asti, Noelia / Zubeldia, Marisu",
 "p2": "Batiller, Daniela / Opazo, Jesica",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -753,7 +753,7 @@
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Garcia Duffy, Soledad / Leiva, Belen",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -920,7 +920,7 @@
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
-"p1": "",
+"p1": "Santemase, Agata / Serrano, Carolina",
 "p2": "Dimasi, Fiorella / Sagues, Josefina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1041,7 +1041,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Guanini, Rocio / Ruiz, Veronica Daniela",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1387,13 +1387,13 @@
 "013001-D3-A1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Ciganda, Paloma / Della Maggiora, Virginia",
 "p2": "Peñaflor, Jimena / Settimi, Camila",
-"res": "",
+"res": "1/6 6/4 6/3",
 "sede": "Sanset Padel",
 "zona": "A"
 },
@@ -1725,13 +1725,13 @@
 "013001-D4-D2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Eleicegui, Yanina / Tieri, Flavia",
 "p2": "Moreno, Alejandra / Rios, Guillermina",
-"res": "",
+"res": "7/6 6/4",
 "sede": "Padel & Social",
 "zona": "D"
 },
@@ -2466,13 +2466,13 @@
 "013001-D6-D2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Amitrano, Tatiana / Kalle, Ruth",
 "p2": "Asti, Noelia / Zubeldia, Marisu",
-"res": "",
+"res": "6/4 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "D"
 },
@@ -2791,7 +2791,7 @@
 "013001-D7-A3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -2804,7 +2804,7 @@
 "013001-D7-B1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -3129,13 +3129,13 @@
 "013001-D7-J2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Santemase, Agata / Serrano, Carolina",
 "p2": "Guanini, Rocio / Ruiz, Veronica Daniela",
-"res": "",
+"res": "7/5 6/4",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "J"
 },
@@ -3246,7 +3246,7 @@
 "013001-D8-B2": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
