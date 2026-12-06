@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-05 22:08",
+"actualizado": "2026-12-05 22:39",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -452,7 +452,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "",
+"p1": "Lujan, María José / Tripodi, Paula",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -477,7 +477,7 @@
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Murillo, María Victoria / Sánchez, Cintia",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -1322,7 +1322,7 @@
 "013001-D2-C2": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
@@ -1348,7 +1348,7 @@
 "013001-D2-D1": {
 "cat": "Damas 2da",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2193,13 +2193,13 @@
 "013001-D5-H2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Lujan, María José / Tripodi, Paula",
 "p2": "Fernandez Conni, Maricruz / Rodriguez, Milena",
-"res": "",
+"res": "6/4 6/1",
 "sede": "Padel & Social",
 "zona": "H"
 },
@@ -2401,13 +2401,13 @@
 "013001-D6-B3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Espil, Pierina / Heredia, Yesica",
 "p2": "González, Celeste / Ibarra, Valeria Andrea",
-"res": "",
+"res": "6/1 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
@@ -2752,7 +2752,7 @@
 "013001-D6-K3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-05",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
