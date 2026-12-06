@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 17:38",
+"actualizado": "2026-12-06 18:07",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -921,7 +921,7 @@
 "hora": "10:15",
 "inst": "16avos",
 "p1": "",
-"p2": "",
+"p2": "Dimasi, Fiorella / Sagues, Josefina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -932,7 +932,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
-"p1": "",
+"p1": "Ardanaz, Ana Ines / Fernández Candia, María Gimena",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -1005,7 +1005,7 @@
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Christensen, Cecilia / Salomon, Luciana",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1016,7 +1016,7 @@
 "gan": null,
 "hora": "15:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Fabris, Clarisa / Goicoechea, Ana María",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1270,13 +1270,13 @@
 "013001-D2-B1": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Di Nezio, Johana / Salas, Manuela",
 "p2": "Amengual, Karina / Esterlich, Melina",
-"res": "",
+"res": "7/6 6/3",
 "sede": "Sanset Padel",
 "zona": "B"
 },
@@ -1374,7 +1374,7 @@
 "013001-D2-D3": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -2843,13 +2843,13 @@
 "013001-D7-C1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Cardenau, Alejandra / Moscardi, Marianela",
 "p2": "Fabris, Clarisa / Goicoechea, Ana María",
-"res": "",
+"res": "4/6 6/2 6/2",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -2895,13 +2895,13 @@
 "013001-D7-D2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "WO",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Christensen, Cecilia / Salomon, Luciana",
 "p2": "Basili, Alejandra / Senesi, María Fernanda",
-"res": "",
+"res": "WO 6/0 6/0",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "D"
 },
