@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 13:38",
+"actualizado": "2026-12-06 14:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1400,7 +1400,7 @@
 "013001-D3-A2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -1465,13 +1465,13 @@
 "013001-D3-C1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Melluso, Mariana / Taboada, Manuela",
 "p2": "Benítez, Cielo / Brandan, Macarena",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -2778,13 +2778,13 @@
 "013001-D7-A2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Balsategui, Florencia / Cepeda, Natalia",
 "p2": "Banks, Milagros / Iglesias, Romina",
-"res": "",
+"res": "6/4 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "A"
 },
@@ -2882,7 +2882,7 @@
 "013001-D7-D1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Zona",
@@ -3090,13 +3090,13 @@
 "013001-D7-I2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Zona",
 "p1": "Estrebou, Lucero / Villanueva, Noelia",
 "p2": "Ignacio, Paola / Saez Valenti, Florencia",
-"res": "",
+"res": "6/2 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "I"
 },
