@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 16:08",
+"actualizado": "2026-12-06 17:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -201,7 +201,7 @@
 "hora": "12:45",
 "inst": "16avos",
 "p1": "",
-"p2": "",
+"p2": "Bonomo, Vanesa / Bustamante, Carina",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -297,7 +297,7 @@
 "hora": "11:30",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Andrade, Florencia / Bravo, Laura",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -1647,13 +1647,13 @@
 "013001-D4-B2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Andrade, Florencia / Bravo, Laura",
 "p2": "Goicoechea, Laura / Vitangeli, Mónica",
-"res": "",
+"res": "7/6 7/5",
 "sede": "Padel & Social",
 "zona": "B"
 },
