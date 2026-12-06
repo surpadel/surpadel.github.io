@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 18:07",
+"actualizado": "2026-12-06 18:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1160,7 +1160,7 @@
 "gan": null,
 "hora": "19:30",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Deschamps, Gabriela / Elverdin, Florencia",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -1172,7 +1172,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Rodríguez Altuna, Emma / Zubiri, Josefina",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -2219,13 +2219,13 @@
 "013001-D5-I1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Coronel, Maria Maira / Vivanco, Lorena",
 "p2": "Martino, Mariana / Trama, Laura",
-"res": "",
+"res": "6/3 6/4",
 "sede": "Padel & Social",
 "zona": "I"
 },
@@ -3077,7 +3077,7 @@
 "013001-D7-I1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Zona",
@@ -3298,13 +3298,13 @@
 "013001-D8-C3": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Diez, Florencia / Saleres, Yolanda",
 "p2": "Rodríguez Altuna, Emma / Zubiri, Josefina",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Padel & Social",
 "zona": "C"
 },
