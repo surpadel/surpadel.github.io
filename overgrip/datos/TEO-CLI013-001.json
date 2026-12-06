@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 11:39",
+"actualizado": "2026-12-06 12:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1426,7 +1426,7 @@
 "013001-D3-B1": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Zona",
@@ -1517,7 +1517,7 @@
 "013001-D3-D2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -1829,7 +1829,7 @@
 "013001-D4-G1": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Zona",
@@ -1933,13 +1933,13 @@
 "013001-D5-A3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Belleggia, Sandra / Meloni, Marisa",
 "p2": "Montero, Carina / Rodríguez, Silvina",
-"res": "",
+"res": "7/5 4/6 6/2",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -2713,13 +2713,13 @@
 "013001-D6-J3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Zona",
 "p1": "Aquino, Joana / Santa Maria, Analia",
 "p2": "Buzzi, Juliana / Luciani, Laurena",
-"res": "",
+"res": "6/2 1/6 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "J"
 },
