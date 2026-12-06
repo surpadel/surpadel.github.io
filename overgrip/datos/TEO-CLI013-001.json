@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 14:38",
+"actualizado": "2026-12-06 15:09",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1920,13 +1920,13 @@
 "013001-D5-A2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Zona",
 "p1": "Lavore, Natalia / Romano, Patricia Gladys",
 "p2": "Montero, Carina / Rodríguez, Silvina",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -3168,7 +3168,7 @@
 "013001-D7-K2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Zona",
