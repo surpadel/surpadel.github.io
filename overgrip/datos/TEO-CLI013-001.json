@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 15:38",
+"actualizado": "2026-12-06 16:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -392,7 +392,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
-"p1": "",
+"p1": "Defino, Jacqueline / Trecco, Verónica",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -525,7 +525,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Berrueta, Natalia / Berrueta, Milagros",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -909,7 +909,7 @@
 "hora": "10:15",
 "inst": "16avos",
 "p1": "",
-"p2": "",
+"p2": "Altube, Rocio Cristal / Veri, Antonina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -944,7 +944,7 @@
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
-"p1": "",
+"p1": "Aimar, Sofía / Baril, Delfina",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1400,13 +1400,13 @@
 "013001-D3-A2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Zona",
 "p1": "Ciganda, Paloma / Della Maggiora, Virginia",
 "p2": "Sosa, Yesica / Tripiana, Rocío",
-"res": "",
+"res": "6/1 2/6 6/2",
 "sede": "Sanset Padel",
 "zona": "A"
 },
@@ -2115,13 +2115,13 @@
 "013001-D5-F2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Álvarez, Agostina / López, Jessica",
 "p2": "Defino, Jacqueline / Trecco, Verónica",
-"res": "",
+"res": "6/0 6/3",
 "sede": "Padel & Social",
 "zona": "F"
 },
@@ -2843,7 +2843,7 @@
 "013001-D7-C1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Zona",
@@ -3168,13 +3168,13 @@
 "013001-D7-K2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Zona",
 "p1": "Altube, Rocio Cristal / Veri, Antonina",
 "p2": "Aimar, Sofía / Baril, Delfina",
-"res": "",
+"res": "6/1 0/6 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "K"
 },
