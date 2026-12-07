@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 23:37",
+"actualizado": "2026-12-07 00:07",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -21,7 +21,7 @@
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Ginel, Belen / Hugon, Mariana",
-"p2": "Muravchik, María Claudia / Vanina, Ramírez",
+"p2": "Muravchik, María Claudia / Ramírez, Vanina",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -224,7 +224,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Chevel, Micaela / Espinoza, Micaela",
 "p2": "Alissiardi, Serena / Buselli, Eugenia",
 "res": "",
 "sede": "Padel & Social"
@@ -284,7 +284,7 @@
 "gan": null,
 "hora": "10:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Belleggia, Marianela / Ferrero, Paola",
 "p2": "Caso, Noelia / Colavitta, Jimena",
 "res": "",
 "sede": "Padel & Social"
@@ -668,7 +668,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
-"p1": "",
+"p1": "Aquino, Joana / Santa Maria, Analia",
 "p2": "Ahumada, Marina / Tartara, María",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -789,7 +789,7 @@
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "Fittipaldi, Manuela / Solari, Carolina",
-"p2": "",
+"p2": "Buzzi, Juliana / Luciani, Laurena",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1353,7 +1353,7 @@
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Hankel, Azul / Vucerich, Melanie",
-"p2": "Muravchik, María Claudia / Vanina, Ramírez",
+"p2": "Muravchik, María Claudia / Ramírez, Vanina",
 "res": "6/2 6/2",
 "sede": "Sanset Padel",
 "zona": "D"
@@ -1378,7 +1378,7 @@
 "gan": 1,
 "hora": "17:00",
 "inst": "Zona",
-"p1": "Muravchik, María Claudia / Vanina, Ramírez",
+"p1": "Muravchik, María Claudia / Ramírez, Vanina",
 "p2": "Bedrossian, Agustina / Martínez, Agustina",
 "res": "7/5 6/1",
 "sede": "Sanset Padel",
@@ -1855,13 +1855,13 @@
 "013001-D4-G3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Chevel, Micaela / Espinoza, Micaela",
 "p2": "Belleggia, Marianela / Ferrero, Paola",
-"res": "",
+"res": "6/2 1/6 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "G"
 },
@@ -2700,13 +2700,13 @@
 "013001-D6-J2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Di Nenno, Antonela / Ruggiero, Jorgelina",
 "p2": "Buzzi, Juliana / Luciani, Laurena",
-"res": "",
+"res": "7/6 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "J"
 },
