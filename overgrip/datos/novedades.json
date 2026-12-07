@@ -3552,5 +3552,122 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 10:38",
+  "partidos": [
+   {
+    "codigo": "013001-D6-47",
+    "cat": "Damas 6ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Fantasia, Rocio / Smoulenar, Marisol",
+    "p2": "Fanzi, Magali / Pisacco, Jorgelina",
+    "res": "6/3 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D8-59",
+    "cat": "Damas 8va",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Rodríguez Altuna, Emma / Zubiri, Josefina",
+    "p2": "Leon López, Brisa / Palmieri, Ornela",
+    "res": "6/4 6/4",
+    "gan": 1
+   }
+  ]
+ },
+ {
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "hora": "2026-12-07 10:38",
+  "partidos": [
+   {
+    "codigo": "SL8-C3-3340",
+    "cat": "Caballeros 3ra",
+    "dia": "2026-12-06",
+    "hora": "16:15",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Maldonado, Bruno / Zevola, Marco",
+    "p2": "Llorens, Juan Ignacio / Malacalza, Luca",
+    "res": "6/1 6/3",
+    "gan": 1,
+    "inst": "Semifinal"
+   },
+   {
+    "codigo": "SL8-C3-3341",
+    "cat": "Caballeros 3ra",
+    "dia": "2026-12-06",
+    "hora": "16:15",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Mckormack, Pablo / Labria, Mariano",
+    "p2": "Ligorria, Gaston / Sharry, Bruno",
+    "res": "6/4 6/4",
+    "gan": 2,
+    "inst": "Semifinal"
+   },
+   {
+    "codigo": "SL8-C5-3371",
+    "cat": "Caballeros 5ta",
+    "dia": "2026-12-06",
+    "hora": "15:00",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Calcena, Pol / García Mutto, Ezequiel",
+    "p2": "Pedone, Matias / Sanchez, Nicolas",
+    "res": "6/3 6/4",
+    "gan": 2,
+    "inst": "Semifinal"
+   },
+   {
+    "codigo": "SL8-V5+45-3433",
+    "cat": "Caballeros 5ta VETERANOS_45",
+    "dia": "2026-12-06",
+    "hora": "13:45",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Bautista, Renee / De Rose, Mariano",
+    "p2": "Edgardo Gural, Esteban / Burgos, Martin",
+    "res": "6/4 2/6 7/6",
+    "gan": 1,
+    "inst": "Semifinal"
+   },
+   {
+    "codigo": "SL8-V5+45-3434",
+    "cat": "Caballeros 5ta VETERANOS_45",
+    "dia": "2026-12-06",
+    "hora": "13:45",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Oliverio, Victor / Quattrochi, Luciano",
+    "p2": "Pane, Diego / Erceg, Gustavo",
+    "res": "7/6 7/5",
+    "gan": 1,
+    "inst": "Semifinal"
+   },
+   {
+    "codigo": "SL8-V6+55-3457",
+    "cat": "Caballeros 6ta VETERANOS_55",
+    "dia": "2026-12-06",
+    "hora": "15:00",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Pagano, Abel / Scorcelli, Guillermo",
+    "p2": "Marchini, Martin / Arias, Jorge",
+    "res": "6/1 6/4",
+    "gan": 1,
+    "inst": "Final"
+   }
+  ],
+  "dibujada": true
  }
 ]

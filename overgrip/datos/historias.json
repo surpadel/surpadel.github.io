@@ -3731,5 +3731,52 @@
   "en_buffer": "6b16a1e8fbe82883f8845979",
   "modo": "auto",
   "publicada_en": "2026-12-07 09:09"
+ },
+ {
+  "creada": "2026-12-07 10:38",
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "inst": "Semifinal",
+  "organiza": "alphapadel_ok",
+  "codigos": {
+   "SL8-C3-3340": "6/1 6/3",
+   "SL8-C3-3341": "6/4 6/4",
+   "SL8-C5-3371": "6/3 6/4",
+   "SL8-V5+45-3433": "6/4 2/6 7/6",
+   "SL8-V5+45-3434": "7/6 7/5"
+  },
+  "archivo": "SL-grand-master-alpha-padel-2026/semifinal-azul-1207-1038-1.png",
+  "grupo": "SL-grand-master-alpha-padel-2026|Semifinal|azul|2026-12-06",
+  "suelta": true,
+  "demorados": [
+   "SL8-C5-3370",
+   "SL8-C7-3401"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/semifinal-azul-1207-1038-1.png",
+  "alt": "Semifinales: Caballeros 3ra, ganaron Maldonado B. / Zevola M. 6/1 6/3; Caballeros 3ra, ganaron Ligorria G. / Sharry B. 6/4 6/4; Caballeros 5ta, ganaron Pedone M. / Sanchez N. 6/3 6/4; Caballeros 5ta VETERANOS_45, ganaron Bautista R. / De Rose M. 6/4 2/6 7/6; Caballeros 5ta VETERANOS_45, ganaron Oliverio V. / Quattrochi L. 7/6 7/5",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-07 10:38",
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "inst": "Final",
+  "organiza": "alphapadel_ok",
+  "codigos": {
+   "SL8-V6+55-3457": "6/1 6/4"
+  },
+  "archivo": "SL-grand-master-alpha-padel-2026/final-azul-1207-1038-1.png",
+  "grupo": "SL-grand-master-alpha-padel-2026|Final|azul|2026-12-06",
+  "suelta": true,
+  "demorados": [
+   "SL8-C1/2-3467",
+   "SL8-C3-3342",
+   "SL8-C4-3357",
+   "SL8-C5-3372",
+   "SL8-C7-3402",
+   "SL8-V5+45-3435",
+   "SL8-V6+45-3512"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/final-azul-1207-1038-1.png",
+  "alt": "Finales: Caballeros 6ta VETERANOS_55, ganaron Pagano A. / Scorcelli G. 6/1 6/4",
+  "publicada": false
  }
 ]
