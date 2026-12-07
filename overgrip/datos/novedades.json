@@ -3674,12 +3674,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "013001-D6-38",
-   "013001-D6-39",
-   "013001-D7-38",
-   "013001-D7-39"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3725,10 +3720,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "013001-D5-39",
-   "013001-D7-43"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "SL-grand-master-alpha-padel-2026",
@@ -3767,7 +3759,8 @@
     "res": "6/3 6/4",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3872,11 +3865,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "013001-D5-34",
-   "013001-D6-42",
-   "013001-D6-43"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "SL-grand-master-alpha-padel-2026",
@@ -3942,10 +3931,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "013001-D4-34",
-   "013001-D7-34"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3977,7 +3963,8 @@
     "res": "6/3 7/6",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -4022,7 +4009,8 @@
     "res": "6/3 6/1",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -4041,7 +4029,8 @@
     "res": "6/4 1/6 7/5",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -4086,7 +4075,8 @@
     "res": "6/0 6/0",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -4137,6 +4127,98 @@
     "res": "6/4 6/4",
     "gan": 1
    }
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 17:38",
+  "partidos": [
+   {
+    "codigo": "013001-D7-50",
+    "cat": "Damas 7ma",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "14:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Ignacio, Paola / Saez Valenti, Florencia",
+    "p2": "Castillos, Eugenia / De Iraola, Helena",
+    "res": "6/3 7/5",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-55",
+    "cat": "Damas 7ma",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "14:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Debil, Florencia / Pérez, Amancay",
+    "p2": "Guanini, Rocio / Ruiz, Veronica Daniela",
+    "res": "6/2 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D6-53",
+    "cat": "Damas 6ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "15:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Irigoin, Nazarena / Klink, Natalia",
+    "p2": "Asti, Noelia / Zubeldia, Marisu",
+    "res": "4/6 7/6 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-52",
+    "cat": "Damas 7ma",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "15:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Dimasi, Fiorella / Sagues, Josefina",
+    "p2": "Christensen, Cecilia / Salomon, Luciana",
+    "res": "6/4 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D7-53",
+    "cat": "Damas 7ma",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "15:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Fabris, Clarisa / Goicoechea, Ana María",
+    "p2": "Ardanaz, Ana Ines / Fernández Candia, María Gimena",
+    "res": "7/5 7/6",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D3-57",
+    "cat": "Damas 3ra",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "17:00",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Peñaflor, Jimena / Settimi, Camila",
+    "p2": "Waimann, Coral / Zabala, Carla",
+    "res": "6/2 6/2",
+    "gan": 1
+   }
+  ],
+  "hechos": [
+   "013001-D6-53",
+   "013001-D7-50",
+   "013001-D7-52",
+   "013001-D7-53",
+   "013001-D7-55"
   ]
  }
 ]
