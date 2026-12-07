@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 14:08",
+"actualizado": "2026-12-07 14:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -472,19 +472,19 @@
 "013001-D5-50": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "Martino, Mariana / Trama, Laura",
 "p2": "Murillo, María Victoria / Sánchez, Cintia",
-"res": "",
+"res": "6/4 6/2",
 "sede": "Padel & Social"
 },
 "013001-D5-51": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
@@ -520,7 +520,7 @@
 "013001-D5-54": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
@@ -561,7 +561,7 @@
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Murillo, María Victoria / Sánchez, Cintia",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -724,7 +724,7 @@
 "013001-D6-50": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
@@ -736,13 +736,13 @@
 "013001-D6-51": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "Garro, Lucía / Sottovia, Carina",
 "p2": "Avila, Karina / Recofsky, Clara",
-"res": "",
+"res": "6/3 7/6",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-52": {
@@ -824,7 +824,7 @@
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Avila, Karina / Recofsky, Clara",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -976,7 +976,7 @@
 "013001-D7-50": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
