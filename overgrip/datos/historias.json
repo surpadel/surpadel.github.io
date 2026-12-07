@@ -4129,7 +4129,10 @@
   "recuperada": true,
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-1749-1.png",
   "alt": "Octavos: Damas 3ra, ganaron Waimann C. / Zabala C. 6/2 6/2; Damas 3ra, ganaron Holowiniec A. / Vidal C. 6/2 6/2; Damas 4ta, ganaron Belleggia M. / Ferrero P. 7/6 4/6 6/3; Damas 4ta, ganaron Eleicegui Y. / Tieri F. 6/3 6/4; Damas 4ta, ganaron Andrade F. / Bravo L. 6/2 6/4; Damas 4ta, ganaron Chico S. / Martínez A. 6/4 1/6 7/5; Damas 5ta, ganaron Murillo M. / Sánchez C. 6/4 6/2; Damas 5ta, ganaron Astesano M. / Salvado A. 6/0 6/4",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b172064bbabb1bf77b60290",
+  "modo": "auto",
+  "publicada_en": "2026-12-07 18:08"
  },
  {
   "creada": "2026-12-07 17:52",
@@ -4187,6 +4190,9 @@
   "recuperada": true,
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/cuartos-rosa-1207-1749-1.png",
   "alt": "Cuartos: Damas 3ra, ganaron Macenco V. / Todino L. 2/6 6/4 6/3; Damas 8va, ganaron Rodríguez Altuna E. / Zubiri J. 6/4 6/4",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1720595e784f6756d586d0",
+  "modo": "auto",
+  "publicada_en": "2026-12-07 18:08"
  }
 ]
