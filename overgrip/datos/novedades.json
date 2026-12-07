@@ -4106,5 +4106,37 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 17:08",
+  "partidos": [
+   {
+    "codigo": "013001-D5-52",
+    "cat": "Damas 5ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "15:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Ardiles, Melina / Marcos, Luciana",
+    "p2": "Chilano, Sofía / Larralde, María Soledad",
+    "res": "7/5 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D5-53",
+    "cat": "Damas 5ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "15:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Miccio, Florencia / Piazza, María Clara",
+    "p2": "Alsina, Estefania / Fappiani, Teresa",
+    "res": "6/4 6/4",
+    "gan": 1
+   }
+  ]
  }
 ]

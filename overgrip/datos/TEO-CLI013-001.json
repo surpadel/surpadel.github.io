@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 16:38",
+"actualizado": "2026-12-07 17:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -148,7 +148,7 @@
 "013001-D3-60": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Cuartos de Final",
@@ -268,7 +268,7 @@
 "013001-D4-54": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Octavos de Final",
@@ -496,25 +496,25 @@
 "013001-D5-52": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "Ardiles, Melina / Marcos, Luciana",
 "p2": "Chilano, Sofía / Larralde, María Soledad",
-"res": "",
+"res": "7/5 6/1",
 "sede": "Padel & Social"
 },
 "013001-D5-53": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "Miccio, Florencia / Piazza, María Clara",
 "p2": "Alsina, Estefania / Fappiani, Teresa",
-"res": "",
+"res": "6/4 6/4",
 "sede": "Padel & Social"
 },
 "013001-D5-54": {
@@ -573,7 +573,7 @@
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Astesano, Magali / Salvado, Alesia",
-"p2": "",
+"p2": "Chilano, Sofía / Larralde, María Soledad",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -584,7 +584,7 @@
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Miccio, Florencia / Piazza, María Clara",
 "p2": "González, María Ana / Silvani, Soledad",
 "res": "",
 "sede": "Padel & Social"
