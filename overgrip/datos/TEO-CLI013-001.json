@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 16:08",
+"actualizado": "2026-12-07 16:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -112,7 +112,7 @@
 "013001-D3-57": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "17:00",
 "inst": "Cuartos de Final",
@@ -124,13 +124,13 @@
 "013001-D3-58": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Cuartos de Final",
 "p1": "Fantilli, Rocio / Ferreyra, Nahir",
 "p2": "Maureira, Paula / Merino, Carolina",
-"res": "",
+"res": "6/4 6/2",
 "sede": "Sanset Padel"
 },
 "013001-D3-59": {
@@ -165,7 +165,7 @@
 "hora": "09:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Fantilli, Rocio / Ferreyra, Nahir",
 "res": "",
 "sede": "Sanset Padel"
 },
