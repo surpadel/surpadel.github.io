@@ -3887,5 +3887,23 @@
   "en_buffer": "6b16cc8a61e966098b069c28",
   "modo": "auto",
   "publicada_en": "2026-12-07 12:11"
+ },
+ {
+  "creada": "2026-12-07 13:38",
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "inst": "Final",
+  "organiza": "alphapadel_ok",
+  "codigos": {
+   "SL8-C3-3342": "6/3 6/2"
+  },
+  "archivo": "SL-grand-master-alpha-padel-2026/final-azul-1207-1338-1.png",
+  "grupo": "SL-grand-master-alpha-padel-2026|Final|azul|2026-12-06",
+  "suelta": true,
+  "demorados": [
+   "SL8-C4-3357"
+  ],
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/final-azul-1207-1338-1.png",
+  "alt": "Finales: Caballeros 3ra, ganaron Maldonado B. / Zevola M. 6/3 6/2",
+  "publicada": false
  }
 ]

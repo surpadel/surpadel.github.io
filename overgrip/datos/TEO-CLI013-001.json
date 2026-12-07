@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 13:08",
+"actualizado": "2026-12-07 13:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -232,7 +232,7 @@
 "013001-D4-51": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",
@@ -292,13 +292,13 @@
 "013001-D4-56": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "11:30",
 "inst": "Octavos de Final",
 "p1": "Díaz, Patricia / Villoria, Martina",
 "p2": "Andrade, Florencia / Bravo, Laura",
-"res": "",
+"res": "6/2 6/4",
 "sede": "Padel & Social"
 },
 "013001-D4-57": {
@@ -345,7 +345,7 @@
 "hora": "15:15",
 "inst": "Cuartos de Final",
 "p1": "Belleggia, Marianela / Ferrero, Paola",
-"p2": "",
+"p2": "Andrade, Florencia / Bravo, Laura",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -388,13 +388,13 @@
 "013001-D5-34": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:30",
 "inst": "16avos",
 "p1": "Defino, Jacqueline / Trecco, Verónica",
 "p2": "Barela, Laura / Moras, Agustina",
-"res": "",
+"res": "2/6 6/4 6/4",
 "sede": "Padel & Social"
 },
 "013001-D5-38": {
@@ -465,14 +465,14 @@
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "Montero, Carina / Rodríguez, Silvina",
-"p2": "",
+"p2": "Defino, Jacqueline / Trecco, Verónica",
 "res": "",
 "sede": "Padel & Social"
 },
 "013001-D5-50": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",
@@ -676,25 +676,25 @@
 "013001-D6-42": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:30",
 "inst": "16avos",
 "p1": "Asti, Noelia / Zubeldia, Marisu",
 "p2": "Batiller, Daniela / Opazo, Jesica",
-"res": "",
+"res": "6/4 6/4",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-43": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "11:30",
 "inst": "16avos",
 "p1": "Cucurull, Fernanda / Suárez, María Cristina",
 "p2": "Berrueta, Eugenia / Corral, Ana B",
-"res": "",
+"res": "6/3 6/2",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-47": {
@@ -765,7 +765,7 @@
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "Irigoin, Nazarena / Klink, Natalia",
-"p2": "",
+"p2": "Asti, Noelia / Zubeldia, Marisu",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -776,7 +776,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Berrueta, Eugenia / Corral, Ana B",
 "p2": "Aleksovich, Evelyn / Lascalea, Estefania",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -784,7 +784,7 @@
 "013001-D6-55": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",

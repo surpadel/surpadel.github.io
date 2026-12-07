@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 12:08",
+"actualizado": "2026-12-07 13:38",
 "cruces": {
 "SL8-C1/2-3467": {
 "cat": "Caballeros 2da",
@@ -88,13 +88,13 @@
 "SL8-C3-3342": {
 "cat": "Caballeros 3ra",
 "dia": "2026-12-06",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:00",
 "inst": "Final",
 "p1": "Maldonado, Bruno / Zevola, Marco",
 "p2": "Ligorria, Gaston / Sharry, Bruno",
-"res": "",
+"res": "6/3 6/2",
 "sede": ""
 },
 "SL8-C4-3344": {
