@@ -3659,6 +3659,7 @@
   "archivo": "TEO-CLI013-001/llaves.png",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/llaves.png",
   "alt": "Ya están las llaves de Women's Pádel: se juegan desde el lunes 7/12. Mirá tu cruce en app.overgrip.com.ar.",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  }
 ]
