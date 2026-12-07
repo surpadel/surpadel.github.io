@@ -1,26 +1,6 @@
 [
  {
   "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-23 16:38",
-  "partidos": [
-   {
-    "codigo": "011001-C7-64",
-    "cat": "Caballeros 7ma",
-    "inst": "Final",
-    "dia": "2026-11-23",
-    "hora": "15:00",
-    "sede": "Mitre Padel",
-    "estado": "Finalizado",
-    "p1": "Bengler, Fernando / Knorr, Mario",
-    "p2": "Arbarzua, Carlos / Fernández, Walter",
-    "res": "7/6 6/3",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
   "hora": "2026-11-23 17:08",
   "partidos": [
    {
@@ -3452,7 +3432,8 @@
     "res": "6/0 6/1",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3485,9 +3466,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "013001-D8-59"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "SL-grand-master-alpha-padel-2026",
@@ -3618,9 +3597,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "013001-D3-59"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "SL-grand-master-alpha-padel-2026",
@@ -3802,6 +3779,12 @@
     "res": "6/4 6/4",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "013001-D6-38",
+   "013001-D6-39",
+   "013001-D7-38",
+   "013001-D7-39"
   ]
  },
  {
@@ -3847,6 +3830,10 @@
     "res": "6/1 6/1",
     "gan": 1
    }
+  ],
+  "hechos": [
+   "013001-D5-39",
+   "013001-D7-43"
   ]
  },
  {
@@ -3931,7 +3918,8 @@
     "res": "6/3 6/3",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3989,6 +3977,11 @@
     "res": "6/3 6/2",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "013001-D5-34",
+   "013001-D6-42",
+   "013001-D6-43"
   ]
  },
  {
@@ -4010,5 +4003,54 @@
    }
   ],
   "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 14:08",
+  "partidos": [
+   {
+    "codigo": "013001-D4-34",
+    "cat": "Damas 4ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "12:45",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Lindon, Belen / Otamendi, Florencia",
+    "p2": "Bonomo, Vanesa / Bustamante, Carina",
+    "res": "6/4 4/6 6/0",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D6-56",
+    "cat": "Damas 6ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "12:45",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Fanzi, Magali / Pisacco, Jorgelina",
+    "p2": "Espil, Pierina / Heredia, Yesica",
+    "res": "6/0 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-34",
+    "cat": "Damas 7ma",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "12:45",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Botticelli, Noelia / Mansilla, Alejandra",
+    "p2": "Peña, Martina / Sorensen, Lara",
+    "res": "6/2 6/3",
+    "gan": 2
+   }
+  ],
+  "hechos": [
+   "013001-D4-34",
+   "013001-D7-34"
+  ]
  }
 ]
