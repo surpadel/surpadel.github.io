@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 00:07",
+"actualizado": "2026-12-07 08:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -9,7 +9,7 @@
 "hora": "18:15",
 "inst": "Cuartos de Final",
 "p1": "Baron, Nadia / Portugal, Luciana",
-"p2": "",
+"p2": "Sánchez, Victoria / Trejo, Tatiana",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -45,7 +45,7 @@
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Genova, Andrea / Monzon, Adriana",
-"p2": "",
+"p2": "Di Nezio, Johana / Salas, Manuela",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -1283,13 +1283,13 @@
 "013001-D2-B2": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Di Nezio, Johana / Salas, Manuela",
 "p2": "Sánchez, Victoria / Trejo, Tatiana",
-"res": "",
+"res": "2/6 6/2 6/1",
 "sede": "Sanset Padel",
 "zona": "B"
 },
