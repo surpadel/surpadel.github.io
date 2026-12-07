@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 19:37",
+"actualizado": "2026-12-06 21:38",
 "cruces": {
 "SL8-C1/2-3467": {
 "cat": "Caballeros 2da",
@@ -473,7 +473,7 @@
 "cat": "Caballeros 6ta",
 "dia": "2026-12-06",
 "estado": "Pendiente",
-"gan": null,
+"gan": 1,
 "hora": "18:45",
 "inst": "Final",
 "p1": "Taruschio, Mateo / Massola, Alvaro",

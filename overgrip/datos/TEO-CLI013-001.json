@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 21:08",
+"actualizado": "2026-12-06 21:37",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -92,7 +92,7 @@
 "gan": null,
 "hora": "10:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Lay, Ayelen / Sánchez, Silvia Gabriela",
 "p2": "Waimann, Coral / Zabala, Carla",
 "res": "",
 "sede": "Sanset Padel"
@@ -153,7 +153,7 @@
 "hora": "17:00",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Cano, Jesica / De Dios, María",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -1161,7 +1161,7 @@
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Deschamps, Gabriela / Elverdin, Florencia",
-"p2": "",
+"p2": "Manterola, Jimena / Padilla, Catalina",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -1173,7 +1173,7 @@
 "hora": "09:00",
 "inst": "Cuartos de Final",
 "p1": "Rodríguez Altuna, Emma / Zubiri, Josefina",
-"p2": "",
+"p2": "Leon López, Brisa / Palmieri, Ornela",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -1439,13 +1439,13 @@
 "013001-D3-B2": {
 "cat": "Damas 3ra",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Cano, Jesica / De Dios, María",
 "p2": "Ciganda, Isabela / Gavilan, Isabela",
-"res": "",
+"res": "4/6 6/3 6/1",
 "sede": "Sanset Padel",
 "zona": "B"
 },
@@ -1621,7 +1621,7 @@
 "013001-D4-A4": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -3324,13 +3324,13 @@
 "013001-D8-D2": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Macedo, Cintia / Torres, Verónica",
 "p2": "Manterola, Jimena / Padilla, Catalina",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Padel & Social",
 "zona": "D"
 },
