@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 20:08",
+"actualizado": "2026-12-07 20:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -568,13 +568,13 @@
 "013001-D5-58": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Astesano, Magali / Salvado, Alesia",
 "p2": "Chilano, Sofía / Larralde, María Soledad",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Padel & Social"
 },
 "013001-D5-59": {
@@ -609,7 +609,7 @@
 "hora": "09:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Chilano, Sofía / Larralde, María Soledad",
 "res": "",
 "sede": "Padel & Social"
 },

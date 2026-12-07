@@ -3784,5 +3784,24 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 20:38",
+  "partidos": [
+   {
+    "codigo": "013001-D5-58",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "19:30",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Astesano, Magali / Salvado, Alesia",
+    "p2": "Chilano, Sofía / Larralde, María Soledad",
+    "res": "6/2 6/2",
+    "gan": 2
+   }
+  ]
  }
 ]
