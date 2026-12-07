@@ -22,10 +22,12 @@ historia con "publicada": false:
   (22:30 a 9:00; antes 00:30 a 8:00, cambiado el 30/11 con OK de Nico porque
   lo publicado después de las 23 no llegaba a nadie): en silencio no publica
   nada, queda para la mañana.
-- Tope por día (pedido de Nico, 3/11: no saturar a los seguidores): 5
-  historias, 8 si ese día hay finales. Sale primero lo más importante
-  (finales, semis, "Hoy se juega", cuartos...). Lo que no entra en el día se
-  omite (no pasa al día siguiente); semis y finales salen igual.
+- Tope por día (pedido de Nico, 3/11: no saturar a los seguidores; subido el
+  7/12): 8 historias, 10 si ese día hay finales. Desde el 7/12 el tope cuenta
+  solo resultados de 16avos, octavos y cuartos: semis, finales, "Hoy se juega",
+  "Lo mejor de las zonas" y "Ya están las llaves" salen siempre y no ocupan
+  lugar. Sale primero lo más importante. Lo que no entra en el día se omite
+  (no pasa al día siguiente).
 - Siempre al canal de Instagram de Sur Padel y solo como historia:
   el código no puede publicar en otro canal ni en el feed.
 - Avisa a Nico en un issue del repositorio (llega por mail).
@@ -54,12 +56,18 @@ API = "https://api.buffer.com"
 CANAL_INSTAGRAM = "6ae29db22f1f5ed648070dca"  # @surpadelstore, fijo a propósito
 OVERGRIP = "overgripapp"
 TOPE_POR_CORRIDA = 2
-TOPE_DIA = 5
-TOPE_DIA_FINALES = 8
+TOPE_DIA = 8
+TOPE_DIA_FINALES = 10
 # Orden de prioridad: primero lo más importante.
 PRIORIDAD = {"Final": 0, "Semifinal": 1, "hoy": 2, "llaves": 3, "Cuartos de Final": 4, "zona": 5,
              "Octavos de Final": 6, "16avos": 7}
 SIEMPRE = {"Final", "Semifinal"}  # semis y campeones salen aunque se haya llegado al tope
+LIBRES = {"hoy", "zona", "llaves"}  # especiales: tampoco cuentan para el tope (7/12)
+
+
+def libre(h):
+    """No cuenta para el tope del día ni se omite por él (pedido de Nico, 7/12)."""
+    return h.get("inst") in SIEMPRE or h.get("tipo") in LIBRES
 
 
 def clase(h):
@@ -257,15 +265,16 @@ def main():
     hay_finales = any(h.get("inst") == "Final" and (h.get("creada", "")[:10] == hoy or not h.get("publicada"))
                       for h in hist)
     tope_dia = TOPE_DIA_FINALES if hay_finales else TOPE_DIA
-    hechas_hoy = sum(1 for h in hist if h.get("modo") == "auto" and h.get("publicada_en", "")[:10] == hoy)
-    autos, lineas = 0, []
+    hechas_hoy = sum(1 for h in hist if h.get("modo") == "auto" and h.get("publicada_en", "")[:10] == hoy
+                     and not libre(h))
+    autos, contadas, lineas = 0, 0, []
     for h in pend:
         creada = h.get("creada", hoy)
         de_anoche = (creada[:10] == (ahora - timedelta(days=1)).strftime("%Y-%m-%d")
                      and creada[11:16] >= "%02d:%02d" % SILENCIO[0])  # quedó por el silencio de la noche
         vieja = (creada[:10] < hoy and not de_anoche and h.get("inst") not in SIEMPRE
                  and h.get("tipo") != "zona")  # "Lo mejor de las zonas" puede salir a la mañana siguiente
-        lleno = hechas_hoy + autos >= tope_dia and h.get("inst") not in SIEMPRE
+        lleno = hechas_hoy + contadas >= tope_dia and not libre(h)
         if (vieja or lleno) and not prueba:
             h["publicada"] = True
             h["modo"] = "omitida"
@@ -311,6 +320,7 @@ def main():
         h["publicada"] = True  # ya está en Buffer (sale sola, recordatorio o borrador): no se repite
         if modo == "auto":
             autos += 1
+            contadas += not libre(h)
         cartel = {"auto": "✅ Publicada", "recordatorio": "🔔 Lista para publicar con sticker (aviso de Buffer)",
                   "borrador": "📝 Quedó como borrador para revisar"}[modo]
         extra = f" — {'; '.join(motivos)}" if motivos else ""

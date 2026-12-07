@@ -40,6 +40,10 @@ SALIDA = RAIZ / "instagram" / "overgrip"
 RAW = "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/"
 ARG = timezone(timedelta(hours=-3))
 MAX_POR_HISTORIA = 6  # entran 6 marcadores cómodos (probado 15/11)
+# Resumen (pedido de Nico, 7/12): si un grupo no entra en una historia de 6, en vez
+# de partirlo en varias se usa un formato compacto de hasta 10 marcadores, así
+# salen menos historias y no se pierden por el tope del día.
+MAX_RESUMEN = 10
 DEMORA = timedelta(hours=4)  # pasó su hora + 4 h sin resultado: demorado
 # (OverGrip suele cargar los resultados entre 1 y 3,5 horas después de la hora del partido)
 LEJOS = timedelta(minutes=120)  # programado 2 h o más después de los ya terminados: va aparte
@@ -151,8 +155,9 @@ def armar_trabajos(listos, conf, hist):
         if inst == "Final" and rama == "rosa":
             titulo = "Las <span class=gold>campeonas</span>"
         info = conf.get(torneo, {})
-        partes = -(-len(ps) // MAX_POR_HISTORIA)
-        tam = -(-len(ps) // partes)  # reparte parejo: 6 -> 3 + 3, no 5 + 1
+        maximo = MAX_RESUMEN if len(ps) > MAX_POR_HISTORIA else MAX_POR_HISTORIA
+        partes = -(-len(ps) // maximo)
+        tam = -(-len(ps) // partes)  # reparte parejo: 12 -> 6 + 6, no 10 + 2
         for n in range(0, len(ps), tam):
             tramo = ps[n:n + tam]
             slug = f"{inst.split()[0].lower()}-{rama}-{sello}-{n // tam + 1}"
@@ -191,9 +196,16 @@ def dibujar(trabajos):
 
     def html(d):
         t = gen.THEMES[d["tema"]]
+        n = len(d["partidos"])
         css = premier.base_css(t, 1080, 1920, d["fondo"]) + (
             ".wrap{padding:140px 70px 230px}"
             ".list{width:100%;flex:1;display:flex;flex-direction:column;justify-content:center;gap:18px;padding:40px 0 60px}")
+        if n > MAX_POR_HISTORIA:  # resumen compacto (7 a 10 marcadores)
+            fila = 50 if n <= 8 else 42
+            css += (f".list{{gap:{12 if n <= 8 else 9}px;padding:24px 0 40px}}"
+                    ".sb .hd{padding:3px 16px;font-size:17px}"
+                    f".row{{height:{fila}px}}.row .nm{{font-size:{28 if n <= 8 else 25}px}}"
+                    f".set{{width:{54 if n <= 8 else 50}px;font-size:{34 if n <= 8 else 30}px}}")
         if d["tema"] == "rosa":
             css += ".gold{background:linear-gradient(180deg,#ffe0ee 0%,#ff6fa8 45%,#c23a78 58%,#ff8fbd 100%);-webkit-background-clip:text}"
         org = f'Torneo <b>@{d["organiza"]}</b> · ' if d["organiza"] else ""
@@ -203,7 +215,7 @@ def dibujar(trabajos):
                 '<div class=brand>@SURPADELSTORE · SURPADEL.COM.AR</div></div>')
         cards = "".join(premier.scoreboard(m, m["tag"]) for m in d["partidos"])
         body = (premier.cabecera(t, d["corto"], d["strip"], d["titulo"], gen.LOGO,
-                                 compacto=len(d["partidos"]) >= 6)
+                                 compacto=n >= 6)
                 + f'<div class=list>{cards}</div>{foot}')
         return (f"<html><head><meta charset=utf-8><style>{css}</style></head>"
                 f"<body>{premier.deco(t)}<div class=wrap>{body}</div></body></html>")
