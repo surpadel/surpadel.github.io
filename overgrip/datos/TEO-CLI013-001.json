@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 23:08",
+"actualizado": "2026-12-06 23:37",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -21,7 +21,7 @@
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Ginel, Belen / Hugon, Mariana",
-"p2": "",
+"p2": "Muravchik, María Claudia / Vanina, Ramírez",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -33,7 +33,7 @@
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Di Tullio, Emma / Reboredo, Daiana",
-"p2": "",
+"p2": "Hankel, Azul / Vucerich, Melanie",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -1283,7 +1283,7 @@
 "013001-D2-B2": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
@@ -1361,13 +1361,13 @@
 "013001-D2-D2": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Hankel, Azul / Vucerich, Melanie",
 "p2": "Bedrossian, Agustina / Martínez, Agustina",
-"res": "",
+"res": "6/2 6/3",
 "sede": "Sanset Padel",
 "zona": "D"
 },
