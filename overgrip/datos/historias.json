@@ -3925,7 +3925,8 @@
   "grupo": "TEO-CLI013-001|16avos|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/16avos-rosa-1207-1408-1.png",
   "alt": "16avos: Damas 4ta, ganaron Lindon B. / Otamendi F. 6/4 4/6 6/0; Damas 5ta, ganaron Astesano M. / Salvado A. 6/1 6/2; Damas 5ta, ganaron Lujan M. / Tripodi P. 6/0 6/1; Damas 5ta, ganaron Alsina E. / Fappiani T. 6/3 3/6 7/5; Damas 5ta, ganaron González M. / Silvani S. 6/1 6/4",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 14:08",
@@ -3943,7 +3944,8 @@
   "grupo": "TEO-CLI013-001|16avos|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/16avos-rosa-1207-1408-2.png",
   "alt": "16avos: Damas 5ta, ganaron Ardiles M. / Marcos L. 6/2 7/5; Damas 5ta, ganaron Defino J. / Trecco V. 2/6 6/4 6/4; Damas 6ta, ganaron Fanzi M. / Pisacco J. 6/3 6/2; Damas 6ta, ganaron Avila K. / Recofsky C. 6/3 7/5; Damas 6ta, ganaron Ahumada M. / Tartara M. 4/6 6/3 7/5",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 14:08",
@@ -3961,7 +3963,8 @@
   "grupo": "TEO-CLI013-001|16avos|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/16avos-rosa-1207-1408-3.png",
   "alt": "16avos: Damas 6ta, ganaron Minor M. / Stefanazzi L. 7/5 6/2; Damas 6ta, ganaron Asti N. / Zubeldia M. 6/4 6/4; Damas 6ta, ganaron Berrueta E. / Corral A. 6/3 6/2; Damas 7ma, ganaron Altube R. / Veri A. 6/2 6/4; Damas 7ma, ganaron Dimasi F. / Sagues J. 6/4 6/4",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 14:08",
@@ -3978,6 +3981,7 @@
   "grupo": "TEO-CLI013-001|16avos|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/16avos-rosa-1207-1408-4.png",
   "alt": "16avos: Damas 7ma, ganaron Aimar S. / Baril D. 6/1 6/1; Damas 7ma, ganaron Ardanaz A. / Fernández Candia M. 6/4 6/4; Damas 7ma, ganaron Reartes B. / Salerno C. 6/3 6/3; Damas 7ma, ganaron Peña M. / Sorensen L. 6/2 6/3",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  }
 ]
