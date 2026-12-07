@@ -3752,5 +3752,37 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 20:08",
+  "partidos": [
+   {
+    "codigo": "013001-D4-53",
+    "cat": "Damas 4ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "18:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Haritchelhar, Mariana / Pérez, Estefania",
+    "p2": "Moreno, Alejandra / Rios, Guillermina",
+    "res": "6/1 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D6-52",
+    "cat": "Damas 6ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "18:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Ahumada, Marina / Tartara, María",
+    "p2": "Garcia Duffy, Soledad / Leiva, Belen",
+    "res": "6/4 6/4",
+    "gan": 1
+   }
+  ]
  }
 ]

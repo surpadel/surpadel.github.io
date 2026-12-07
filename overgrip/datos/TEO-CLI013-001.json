@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 19:38",
+"actualizado": "2026-12-07 20:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -256,13 +256,13 @@
 "013001-D4-53": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "Haritchelhar, Mariana / Pérez, Estefania",
 "p2": "Moreno, Alejandra / Rios, Guillermina",
-"res": "",
+"res": "6/1 6/3",
 "sede": "Padel & Social"
 },
 "013001-D4-54": {
@@ -332,7 +332,7 @@
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Haritchelhar, Mariana / Pérez, Estefania",
 "p2": "Haunold, Viviana / Moro, Noelia",
 "res": "",
 "sede": "Padel & Social"
@@ -748,13 +748,13 @@
 "013001-D6-52": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "Ahumada, Marina / Tartara, María",
 "p2": "Garcia Duffy, Soledad / Leiva, Belen",
-"res": "",
+"res": "6/4 6/4",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-53": {
@@ -825,7 +825,7 @@
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Avila, Karina / Recofsky, Clara",
-"p2": "",
+"p2": "Ahumada, Marina / Tartara, María",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -844,7 +844,7 @@
 "013001-D6-60": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Cuartos de Final",
@@ -1156,7 +1156,7 @@
 "013001-D8-58": {
 "cat": "Damas 8va",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Cuartos de Final",
@@ -1180,7 +1180,7 @@
 "013001-D8-60": {
 "cat": "Damas 8va",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Cuartos de Final",
