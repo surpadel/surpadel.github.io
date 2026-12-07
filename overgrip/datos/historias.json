@@ -3798,7 +3798,8 @@
   "grupo": "TEO-CLI013-001|Cuartos de Final|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/cuartos-rosa-1207-1109-1.png",
   "alt": "Cuartos: Damas 3ra, ganaron Macenco V. / Todino L. 2/6 6/4 6/3; Damas 8va, ganaron Rodríguez Altuna E. / Zubiri J. 6/4 6/4",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 11:09",
@@ -3816,7 +3817,10 @@
   ],
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/SL-grand-master-alpha-padel-2026/semifinal-azul-1207-1109-1.png",
   "alt": "Semifinales: Caballeros 7ma, ganaron Basualdo A. / López Vara G. 3/6 6/4 7/5",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b16c50647b9bc0d1dca3ce0",
+  "modo": "auto",
+  "publicada_en": "2026-12-07 11:39"
  },
  {
   "creada": "2026-12-07 11:09",
