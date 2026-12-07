@@ -3661,5 +3661,26 @@
   "alt": "Ya están las llaves de Women's Pádel: se juegan desde el lunes 7/12. Mirá tu cruce en app.overgrip.com.ar.",
   "publicada": true,
   "modo": "omitida"
+ },
+ {
+  "creada": "2026-12-06 23:08",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Zonas",
+  "tipo": "zona",
+  "clave": "zona-TEO-CLI013-001-2026-12-06-rosa",
+  "organiza": "wopnecochea",
+  "etiquetas": [
+   "wopnecochea"
+  ],
+  "codigos": {
+   "013001-D3-B1": "6/7 6/4 6/3",
+   "013001-D5-B2": "6/4 4/6 6/4",
+   "013001-D6-G3": "3/6 7/6 7/5",
+   "013001-D7-B1": "4/6 6/4 7/6"
+  },
+  "archivo": "TEO-CLI013-001/zonas-2026-12-06-rosa.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/zonas-2026-12-06-rosa.png",
+  "alt": "Lo mejor de las zonas del domingo 6/12: Damas 3ra, ganaron Cano J. / De Dios M. 6/7 6/4 6/3; Damas 5ta, ganaron González Bracciale C. / Ulivi S. 6/4 4/6 6/4; Damas 6ta, ganaron Fittipaldi M. / Solari C. 3/6 7/6 7/5; Damas 7ma, ganaron Otamendi Y. / Otamendi C. 4/6 6/4 7/6",
+  "publicada": false
  }
 ]

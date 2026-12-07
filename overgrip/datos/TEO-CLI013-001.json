@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 22:37",
+"actualizado": "2026-12-06 23:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -441,7 +441,7 @@
 "hora": "10:15",
 "inst": "16avos",
 "p1": "González, María Ana / Silvani, Soledad",
-"p2": "",
+"p2": "Belleggia, Sandra / Meloni, Marisa",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -464,7 +464,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Montero, Carina / Rodríguez, Silvina",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -644,8 +644,8 @@
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
-"p1": "",
-"p2": "",
+"p1": "Minor, Marta / Stefanazzi, Luisina",
+"p2": "Ardanaz, María Belen / Venegas, María Eva",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -777,7 +777,7 @@
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Aleksovich, Evelyn / Lascalea, Estefania",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -788,7 +788,7 @@
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Fittipaldi, Manuela / Solari, Carolina",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -897,7 +897,7 @@
 "hora": "12:45",
 "inst": "16avos",
 "p1": "Botticelli, Noelia / Mansilla, Alejandra",
-"p2": "",
+"p2": "Peña, Martina / Sorensen, Lara",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -1040,7 +1040,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Debil, Florencia / Pérez, Amancay",
 "p2": "Guanini, Rocio / Ruiz, Veronica Daniela",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1907,13 +1907,13 @@
 "013001-D5-A1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Lavore, Natalia / Romano, Patricia Gladys",
 "p2": "Belleggia, Sandra / Meloni, Marisa",
-"res": "",
+"res": "6/2 6/3",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -2544,13 +2544,13 @@
 "013001-D6-F2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Ibarra, Rocío / Roppel, Monica",
 "p2": "Minor, Marta / Stefanazzi, Luisina",
-"res": "",
+"res": "6/3 6/3",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "F"
 },
@@ -2596,13 +2596,13 @@
 "013001-D6-G3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Fittipaldi, Manuela / Solari, Carolina",
 "p2": "Ardanaz, María Belen / Venegas, María Eva",
-"res": "",
+"res": "3/6 7/6 7/5",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "G"
 },
@@ -3025,13 +3025,13 @@
 "013001-D7-G3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Lazarte, María Ángela / Rodríguez, Guillermina",
 "p2": "Peña, Martina / Sorensen, Lara",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Sanset Padel",
 "zona": "G"
 },
