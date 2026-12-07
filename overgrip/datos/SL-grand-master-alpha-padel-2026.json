@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 11:08",
+"actualizado": "2026-12-07 12:08",
 "cruces": {
 "SL8-C1/2-3467": {
 "cat": "Caballeros 2da",
@@ -760,13 +760,13 @@
 "SL8-V5+45-3435": {
 "cat": "Caballeros 5ta VETERANOS_45",
 "dia": "2026-12-06",
-"estado": "Pendiente",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:00",
 "inst": "Final",
 "p1": "Bautista, Renee / De Rose, Mariano",
 "p2": "Oliverio, Victor / Quattrochi, Luciano",
-"res": "",
+"res": "7/6 6/1",
 "sede": ""
 },
 "SL8-V6+45-3499": {

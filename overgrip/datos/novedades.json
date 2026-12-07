@@ -3836,5 +3836,70 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 12:08",
+  "partidos": [
+   {
+    "codigo": "013001-D4-55",
+    "cat": "Damas 4ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Belleggia, Marianela / Ferrero, Paola",
+    "p2": "Caso, Noelia / Colavitta, Jimena",
+    "res": "7/6 4/6 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D5-39",
+    "cat": "Damas 5ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Ravenna, Angelina / Velasquez, Johana",
+    "p2": "Ardiles, Melina / Marcos, Luciana",
+    "res": "6/2 7/5",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D7-43",
+    "cat": "Damas 7ma",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Aimar, Sofía / Baril, Delfina",
+    "p2": "Banks, Milagros / Iglesias, Romina",
+    "res": "6/1 6/1",
+    "gan": 1
+   }
+  ]
+ },
+ {
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "hora": "2026-12-07 12:08",
+  "partidos": [
+   {
+    "codigo": "SL8-V5+45-3435",
+    "cat": "Caballeros 5ta VETERANOS_45",
+    "dia": "2026-12-06",
+    "hora": "20:00",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Bautista, Renee / De Rose, Mariano",
+    "p2": "Oliverio, Victor / Quattrochi, Luciano",
+    "res": "7/6 6/1",
+    "gan": 2,
+    "inst": "Final"
+   }
+  ],
+  "dibujada": true
  }
 ]

@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 11:38",
+"actualizado": "2026-12-07 12:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -280,13 +280,13 @@
 "013001-D4-55": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Octavos de Final",
 "p1": "Belleggia, Marianela / Ferrero, Paola",
 "p2": "Caso, Noelia / Colavitta, Jimena",
-"res": "",
+"res": "7/6 4/6 6/3",
 "sede": "Padel & Social"
 },
 "013001-D4-56": {
@@ -344,7 +344,7 @@
 "gan": null,
 "hora": "15:15",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Belleggia, Marianela / Ferrero, Paola",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -412,13 +412,13 @@
 "013001-D5-39": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "16avos",
 "p1": "Ravenna, Angelina / Velasquez, Johana",
 "p2": "Ardiles, Melina / Marcos, Luciana",
-"res": "",
+"res": "6/2 7/5",
 "sede": "Padel & Social"
 },
 "013001-D5-42": {
@@ -500,7 +500,7 @@
 "gan": null,
 "hora": "15:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Ardiles, Melina / Marcos, Luciana",
 "p2": "Chilano, Sofía / Larralde, María Soledad",
 "res": "",
 "sede": "Padel & Social"
@@ -688,7 +688,7 @@
 "013001-D6-43": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
@@ -940,19 +940,19 @@
 "013001-D7-43": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "16avos",
 "p1": "Aimar, Sofía / Baril, Delfina",
 "p2": "Banks, Milagros / Iglesias, Romina",
-"res": "",
+"res": "6/1 6/1",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-47": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
@@ -1028,7 +1028,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Aimar, Sofía / Baril, Delfina",
 "p2": "Laterza, Daiana / Obregozo, Julieta",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
