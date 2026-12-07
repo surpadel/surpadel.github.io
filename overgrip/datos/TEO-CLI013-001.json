@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 10:38",
+"actualizado": "2026-12-07 11:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -88,7 +88,7 @@
 "013001-D3-50": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "Octavos de Final",
@@ -136,13 +136,13 @@
 "013001-D3-59": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "Cuartos de Final",
 "p1": "Benítez, Cielo / Brandan, Macarena",
 "p2": "Macenco, Vanina / Todino, Lucía",
-"res": "",
+"res": "2/6 6/4 6/3",
 "sede": "Sanset Padel"
 },
 "013001-D3-60": {
@@ -176,7 +176,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Macenco, Vanina / Todino, Lucía",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -412,7 +412,7 @@
 "013001-D5-39": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
@@ -424,25 +424,25 @@
 "013001-D5-42": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "16avos",
 "p1": "Alsina, Estefania / Fappiani, Teresa",
 "p2": "Coronel, Maria Maira / Vivanco, Lorena",
-"res": "",
+"res": "6/3 3/6 7/5",
 "sede": "Padel & Social"
 },
 "013001-D5-43": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "16avos",
 "p1": "González, María Ana / Silvani, Soledad",
 "p2": "Belleggia, Sandra / Meloni, Marisa",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Padel & Social"
 },
 "013001-D5-47": {
@@ -513,7 +513,7 @@
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "Miccio, Florencia / Piazza, María Clara",
-"p2": "",
+"p2": "Alsina, Estefania / Fappiani, Teresa",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -524,7 +524,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "González, María Ana / Silvani, Soledad",
 "p2": "Berrueta, Natalia / Berrueta, Milagros",
 "res": "",
 "sede": "Padel & Social"

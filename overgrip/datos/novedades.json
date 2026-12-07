@@ -1,38 +1,5 @@
 [
  {
-  "torneo": "TEO-CLI015-001",
-  "hora": "2026-11-23 12:38",
-  "partidos": [
-   {
-    "codigo": "015001-C2-61",
-    "cat": "Caballeros 2da",
-    "inst": "Semifinal",
-    "dia": "2026-11-22",
-    "hora": "20:30",
-    "sede": "Estación Norte",
-    "estado": "Finalizado",
-    "p1": "Di Gregori, Marcos / Grabiel, Galo Nahuel",
-    "p2": "Rechiutti, Alejandro / Tocho, Diego",
-    "res": "6/7 6/4 6/3",
-    "gan": 2
-   },
-   {
-    "codigo": "015001-C3-61",
-    "cat": "Caballeros 3ra",
-    "inst": "Semifinal",
-    "dia": "2026-11-22",
-    "hora": "20:30",
-    "sede": "Estación Norte",
-    "estado": "Finalizado",
-    "p1": "Sala, Agustín / Yop, Octavio",
-    "p2": "Barrameda, Leonardo Gabriel / Casanovas, Juan Pablo",
-    "res": "6/1 6/3",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
   "torneo": "TEO-CLI011-001",
   "hora": "2026-11-23 14:08",
   "partidos": [
@@ -3583,6 +3550,9 @@
     "res": "6/4 6/4",
     "gan": 1
    }
+  ],
+  "hechos": [
+   "013001-D8-59"
   ]
  },
  {
@@ -3664,6 +3634,152 @@
     "p1": "Pagano, Abel / Scorcelli, Guillermo",
     "p2": "Marchini, Martin / Arias, Jorge",
     "res": "6/1 6/4",
+    "gan": 1,
+    "inst": "Final"
+   }
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 11:08",
+  "partidos": [
+   {
+    "codigo": "013001-D3-59",
+    "cat": "Damas 3ra",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Benítez, Cielo / Brandan, Macarena",
+    "p2": "Macenco, Vanina / Todino, Lucía",
+    "res": "2/6 6/4 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D5-42",
+    "cat": "Damas 5ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Alsina, Estefania / Fappiani, Teresa",
+    "p2": "Coronel, Maria Maira / Vivanco, Lorena",
+    "res": "6/3 3/6 7/5",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D5-43",
+    "cat": "Damas 5ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "González, María Ana / Silvani, Soledad",
+    "p2": "Belleggia, Sandra / Meloni, Marisa",
+    "res": "6/1 6/4",
+    "gan": 1
+   }
+  ],
+  "hechos": [
+   "013001-D3-59"
+  ]
+ },
+ {
+  "torneo": "SL-grand-master-alpha-padel-2026",
+  "hora": "2026-12-07 11:08",
+  "partidos": [
+   {
+    "codigo": "SL8-C5-3372",
+    "cat": "Caballeros 5ta",
+    "dia": "2026-12-06",
+    "hora": "20:00",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Alonso, Angel / Jurado, Jorge",
+    "p2": "Pedone, Matias / Sanchez, Nicolas",
+    "res": "6/1 6/7 6/3",
+    "gan": 2,
+    "inst": "Final"
+   },
+   {
+    "codigo": "SL8-C7-3401",
+    "cat": "Caballeros 7ma",
+    "dia": "2026-12-06",
+    "hora": "16:15",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Garcia, Agustin Nicolas / Carricart, Andres",
+    "p2": "Basualdo, Ariel / López Vara, Gaston",
+    "res": "3/6 6/4 7/5",
+    "gan": 2,
+    "inst": "Semifinal"
+   },
+   {
+    "codigo": "SL8-C7-3402",
+    "cat": "Caballeros 7ma",
+    "dia": "2026-12-06",
+    "hora": "20:00",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Humberto Loto, Ángel / Colosi, Santino",
+    "p2": "Basualdo, Ariel / López Vara, Gaston",
+    "res": "6/3 6/0",
+    "gan": 2,
+    "inst": "Final"
+   },
+   {
+    "codigo": "SL8-D5-3411",
+    "cat": "Damas 5ta",
+    "dia": "2026-12-06",
+    "hora": "17:30",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Lopez, Carolina / López, Victoria",
+    "p2": "Ledesma, Lourdes / Gomes, Melisa",
+    "res": "6/1 6/4",
+    "gan": 2,
+    "inst": "Final"
+   },
+   {
+    "codigo": "SL8-D6-3426",
+    "cat": "Damas 6ta",
+    "dia": "2026-12-06",
+    "hora": "18:45",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Acuña, Claudia / Jmelnitzky, Lorena",
+    "p2": "Arranz, Paula / Elizabeth Novoa, Miriam",
+    "res": "3/6 6/1 6/1",
+    "gan": 1,
+    "inst": "Final"
+   },
+   {
+    "codigo": "SL8-C1/2-3467",
+    "cat": "Caballeros 2da",
+    "dia": "2026-12-06",
+    "hora": "18:45",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Romero, Andres / Perea, Ivan",
+    "p2": "Peluso, Juan Manuel / Barrameda, Alejo",
+    "res": "0/6 6/1 6/3",
+    "gan": 2,
+    "inst": "Final"
+   },
+   {
+    "codigo": "SL8-V6+45-3512",
+    "cat": "Caballeros 6ta VETERANOS_45",
+    "dia": "2026-12-06",
+    "hora": "17:30",
+    "sede": "",
+    "estado": "Finalizado",
+    "p1": "Foppiani, Gustavo / Perez, Cristian",
+    "p2": "Orona, Alejandro / Isasi, Juan Manuel",
+    "res": "7/5 6/2",
     "gan": 1,
     "inst": "Final"
    }
