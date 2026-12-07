@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 15:38",
+"actualizado": "2026-12-07 16:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -496,7 +496,7 @@
 "013001-D5-52": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Octavos de Final",
@@ -508,7 +508,7 @@
 "013001-D5-53": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Octavos de Final",
@@ -520,25 +520,25 @@
 "013001-D5-54": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "González, María Ana / Silvani, Soledad",
 "p2": "Berrueta, Natalia / Berrueta, Milagros",
-"res": "",
+"res": "4/6 6/3 6/2",
 "sede": "Padel & Social"
 },
 "013001-D5-55": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "Campora Ibarroule, Desire / Giordano, Lucia",
 "p2": "Hoffman, Marissa / Quintana, Florencia",
-"res": "",
+"res": "6/1 6/1",
 "sede": "Padel & Social"
 },
 "013001-D5-56": {
@@ -585,7 +585,7 @@
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "González, María Ana / Silvani, Soledad",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -596,7 +596,7 @@
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Campora Ibarroule, Desire / Giordano, Lucia",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -1048,13 +1048,13 @@
 "013001-D7-56": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "Reartes, Belen / Salerno, Carola",
 "p2": "Balercia, Candela / Zangara, Giovanna",
-"res": "",
+"res": "6/0 6/0",
 "sede": "Sanset Padel"
 },
 "013001-D7-57": {
@@ -1101,7 +1101,7 @@
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Balercia, Candela / Zangara, Giovanna",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },

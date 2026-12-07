@@ -4042,5 +4042,50 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 16:08",
+  "partidos": [
+   {
+    "codigo": "013001-D5-54",
+    "cat": "Damas 5ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "14:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "González, María Ana / Silvani, Soledad",
+    "p2": "Berrueta, Natalia / Berrueta, Milagros",
+    "res": "4/6 6/3 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D5-55",
+    "cat": "Damas 5ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "14:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Campora Ibarroule, Desire / Giordano, Lucia",
+    "p2": "Hoffman, Marissa / Quintana, Florencia",
+    "res": "6/1 6/1",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-56",
+    "cat": "Damas 7ma",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "15:15",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Reartes, Belen / Salerno, Carola",
+    "p2": "Balercia, Candela / Zangara, Giovanna",
+    "res": "6/0 6/0",
+    "gan": 2
+   }
+  ]
  }
 ]
