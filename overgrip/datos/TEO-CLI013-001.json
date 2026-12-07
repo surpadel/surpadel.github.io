@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 09:08",
+"actualizado": "2026-12-07 09:39",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -400,7 +400,7 @@
 "013001-D5-38": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
@@ -424,7 +424,7 @@
 "013001-D5-42": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
@@ -448,7 +448,7 @@
 "013001-D5-47": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
@@ -652,7 +652,7 @@
 "013001-D6-38": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
@@ -664,7 +664,7 @@
 "013001-D6-39": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
@@ -700,7 +700,7 @@
 "013001-D6-47": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "16avos",
