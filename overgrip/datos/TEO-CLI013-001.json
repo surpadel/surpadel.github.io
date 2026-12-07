@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 20:38",
+"actualizado": "2026-12-06 21:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -20,7 +20,7 @@
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Ginel, Belen / Hugon, Mariana",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -32,7 +32,7 @@
 "gan": null,
 "hora": "19:30",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Di Tullio, Emma / Reboredo, Daiana",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -945,7 +945,7 @@
 "hora": "10:15",
 "inst": "16avos",
 "p1": "Aimar, Sofía / Baril, Delfina",
-"p2": "",
+"p2": "Banks, Milagros / Iglesias, Romina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -956,7 +956,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
-"p1": "",
+"p1": "Benavente, Carla / Tottene, Ivone",
 "p2": "Reartes, Belen / Salerno, Carola",
 "res": "",
 "sede": "Sanset Padel"
@@ -968,7 +968,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Balsategui, Florencia / Cepeda, Natalia",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -981,7 +981,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "Ignacio, Paola / Saez Valenti, Florencia",
-"p2": "",
+"p2": "Castillos, Eugenia / De Iraola, Helena",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1149,7 +1149,7 @@
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Nogues, Ivana / Ortiz, Licina",
-"p2": "",
+"p2": "Lopez, Maria Luisa / Mansilla, Andrea",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -1185,7 +1185,7 @@
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Huesa, Verónica / Suero, Florencia",
-"p2": "",
+"p2": "Sequeira, Tiziana / Sequeira, Graciela",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1231,7 +1231,7 @@
 "013001-D2-A1": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "19:30",
 "inst": "Zona",
@@ -1335,13 +1335,13 @@
 "013001-D2-C3": {
 "cat": "Damas 2da",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Ginel, Belen / Hugon, Mariana",
 "p2": "Cardozo, Martina / Monaco, Denise",
-"res": "",
+"res": "7/5 4/6 6/3",
 "sede": "Sanset Padel",
 "zona": "C"
 },
@@ -2167,7 +2167,7 @@
 "013001-D5-G3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2596,7 +2596,7 @@
 "013001-D6-G3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Zona",
@@ -2791,13 +2791,13 @@
 "013001-D7-A3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Arena, Celeste / Zanga Arena, Anita",
 "p2": "Banks, Milagros / Iglesias, Romina",
-"res": "",
+"res": "6/3 6/1",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "A"
 },
@@ -3051,13 +3051,13 @@
 "013001-D7-H2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Zona",
 "p1": "Castillos, Eugenia / De Iraola, Helena",
 "p2": "Benavente, Carla / Tottene, Ivone",
-"res": "",
+"res": "7/6 6/2",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "H"
 },
@@ -3246,13 +3246,13 @@
 "013001-D8-B2": {
 "cat": "Damas 8va",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Arostegui, Maria Cristina / Ferreras, Elba",
 "p2": "Sequeira, Tiziana / Sequeira, Graciela",
-"res": "",
+"res": "6/0 6/1",
 "sede": "Sanset Padel",
 "zona": "B"
 },
