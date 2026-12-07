@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 11:08",
+"actualizado": "2026-12-07 11:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -88,25 +88,25 @@
 "013001-D3-50": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "Octavos de Final",
 "p1": "Lay, Ayelen / Sánchez, Silvia Gabriela",
 "p2": "Waimann, Coral / Zabala, Carla",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Sanset Padel"
 },
 "013001-D3-55": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:15",
 "inst": "Octavos de Final",
 "p1": "Holowiniec, Agustina / Vidal, Camila",
 "p2": "Sosa, Yesica / Tripiana, Rocío",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Sanset Padel"
 },
 "013001-D3-57": {
@@ -117,7 +117,7 @@
 "hora": "17:00",
 "inst": "Cuartos de Final",
 "p1": "Peñaflor, Jimena / Settimi, Camila",
-"p2": "",
+"p2": "Waimann, Coral / Zabala, Carla",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -152,7 +152,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Holowiniec, Agustina / Vidal, Camila",
 "p2": "Cano, Jesica / De Dios, María",
 "res": "",
 "sede": "Sanset Padel"
@@ -244,7 +244,7 @@
 "013001-D4-52": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "Octavos de Final",
@@ -640,7 +640,7 @@
 "013001-D6-34": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
@@ -652,31 +652,31 @@
 "013001-D6-38": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "16avos",
 "p1": "Avila, Karina / Recofsky, Clara",
 "p2": "Benbenuto, Natacha / Goonzalez, Claudia",
-"res": "",
+"res": "6/3 7/5",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-39": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "16avos",
 "p1": "Aquino, Joana / Santa Maria, Analia",
 "p2": "Ahumada, Marina / Tartara, María",
-"res": "",
+"res": "4/6 6/3 7/5",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-42": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
@@ -741,7 +741,7 @@
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "Garro, Lucía / Sottovia, Carina",
-"p2": "",
+"p2": "Avila, Karina / Recofsky, Clara",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -752,7 +752,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Ahumada, Marina / Tartara, María",
 "p2": "Garcia Duffy, Soledad / Leiva, Belen",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -904,31 +904,31 @@
 "013001-D7-38": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "16avos",
 "p1": "Ibáñez, Emilia / Mas, Juana",
 "p2": "Altube, Rocio Cristal / Veri, Antonina",
-"res": "",
+"res": "6/2 6/4",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-39": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:15",
 "inst": "16avos",
 "p1": "Santemase, Agata / Serrano, Carolina",
 "p2": "Dimasi, Fiorella / Sagues, Josefina",
-"res": "",
+"res": "6/4 6/4",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-42": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:30",
 "inst": "16avos",
@@ -940,7 +940,7 @@
 "013001-D7-43": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
@@ -993,7 +993,7 @@
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "Bonomo, Milagros / Gerbruers, Maribel",
-"p2": "",
+"p2": "Altube, Rocio Cristal / Veri, Antonina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1004,7 +1004,7 @@
 "gan": null,
 "hora": "15:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Dimasi, Fiorella / Sagues, Josefina",
 "p2": "Christensen, Cecilia / Salomon, Luciana",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"

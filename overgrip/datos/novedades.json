@@ -1,39 +1,6 @@
 [
  {
   "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-23 14:08",
-  "partidos": [
-   {
-    "codigo": "011001-C7-61",
-    "cat": "Caballeros 7ma",
-    "inst": "Semifinal",
-    "dia": "2026-11-23",
-    "hora": "12:00",
-    "sede": "Mitre Padel",
-    "estado": "Finalizado",
-    "p1": "Aramburu, Alejandro / Lisio, Leandro",
-    "p2": "Bengler, Fernando / Knorr, Mario",
-    "res": "6/2 7/6",
-    "gan": 2
-   },
-   {
-    "codigo": "011001-C7-62",
-    "cat": "Caballeros 7ma",
-    "inst": "Semifinal",
-    "dia": "2026-11-23",
-    "hora": "12:00",
-    "sede": "Mitre Padel",
-    "estado": "Finalizado",
-    "p1": "Arbarzua, Carlos / Fernández, Walter",
-    "p2": "Jaime, Facundo / Jamardo, Agustín",
-    "res": "7/6 6/2",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI011-001",
   "hora": "2026-11-23 15:08",
   "partidos": [
    {
@@ -3785,5 +3752,89 @@
    }
   ],
   "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 11:38",
+  "partidos": [
+   {
+    "codigo": "013001-D6-38",
+    "cat": "Damas 6ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Avila, Karina / Recofsky, Clara",
+    "p2": "Benbenuto, Natacha / Goonzalez, Claudia",
+    "res": "6/3 7/5",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D6-39",
+    "cat": "Damas 6ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Aquino, Joana / Santa Maria, Analia",
+    "p2": "Ahumada, Marina / Tartara, María",
+    "res": "4/6 6/3 7/5",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D3-50",
+    "cat": "Damas 3ra",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Lay, Ayelen / Sánchez, Silvia Gabriela",
+    "p2": "Waimann, Coral / Zabala, Carla",
+    "res": "6/2 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D3-55",
+    "cat": "Damas 3ra",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Holowiniec, Agustina / Vidal, Camila",
+    "p2": "Sosa, Yesica / Tripiana, Rocío",
+    "res": "6/2 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-38",
+    "cat": "Damas 7ma",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Ibáñez, Emilia / Mas, Juana",
+    "p2": "Altube, Rocio Cristal / Veri, Antonina",
+    "res": "6/2 6/4",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D7-39",
+    "cat": "Damas 7ma",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "10:15",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Santemase, Agata / Serrano, Carolina",
+    "p2": "Dimasi, Fiorella / Sagues, Josefina",
+    "res": "6/4 6/4",
+    "gan": 2
+   }
+  ]
  }
 ]
