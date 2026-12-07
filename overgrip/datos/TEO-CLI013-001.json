@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 08:08",
+"actualizado": "2026-12-07 09:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -136,7 +136,7 @@
 "013001-D3-59": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Cuartos de Final",
@@ -1168,7 +1168,7 @@
 "013001-D8-59": {
 "cat": "Damas 8va",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Cuartos de Final",
