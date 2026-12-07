@@ -4001,7 +4001,8 @@
   "grupo": "TEO-CLI013-001|Octavos de Final|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-1742-1.png",
   "alt": "Octavos: Damas 3ra, ganaron Waimann C. / Zabala C. 6/2 6/2; Damas 3ra, ganaron Holowiniec A. / Vidal C. 6/2 6/2; Damas 4ta, ganaron Belleggia M. / Ferrero P. 7/6 4/6 6/3; Damas 4ta, ganaron Eleicegui Y. / Tieri F. 6/3 6/4; Damas 4ta, ganaron Andrade F. / Bravo L. 6/2 6/4; Damas 4ta, ganaron Chico S. / Martínez A. 6/4 1/6 7/5",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 17:42",
@@ -4020,7 +4021,8 @@
   "grupo": "TEO-CLI013-001|Octavos de Final|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-1742-2.png",
   "alt": "Octavos: Damas 5ta, ganaron Murillo M. / Sánchez C. 6/4 6/2; Damas 5ta, ganaron Astesano M. / Salvado A. 6/0 6/4; Damas 5ta, ganaron González M. / Silvani S. 4/6 6/3 6/2; Damas 5ta, ganaron Campora Ibarroule D. / Giordano L. 6/1 6/1; Damas 5ta, ganaron Chilano S. / Larralde M. 7/5 6/1; Damas 5ta, ganaron Miccio F. / Piazza M. 6/4 6/4",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 17:42",
@@ -4039,7 +4041,8 @@
   "grupo": "TEO-CLI013-001|Octavos de Final|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-1742-3.png",
   "alt": "Octavos: Damas 6ta, ganaron Fanzi M. / Pisacco J. 6/0 6/2; Damas 6ta, ganaron Avila K. / Recofsky C. 6/3 7/6; Damas 6ta, ganaron Buzzi J. / Luciani L. 3/6 6/4 6/3; Damas 6ta, ganaron Correa M. / Wunderlich J. 6/3 6/1; Damas 6ta, ganaron Irigoin N. / Klink N. 4/6 7/6 6/2; Damas 7ma, ganaron Balercia C. / Zangara G. 6/0 6/0",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  },
  {
   "creada": "2026-12-07 17:42",
@@ -4056,6 +4059,7 @@
   "grupo": "TEO-CLI013-001|Octavos de Final|rosa|2026-12-07",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-1742-4.png",
   "alt": "Octavos: Damas 7ma, ganaron Ignacio P. / Saez Valenti F. 6/3 7/5; Damas 7ma, ganaron Guanini R. / Ruiz V. 6/2 6/1; Damas 7ma, ganaron Christensen C. / Salomon L. 6/4 6/2; Damas 7ma, ganaron Fabris C. / Goicoechea A. 7/5 7/6",
-  "publicada": false
+  "publicada": true,
+  "modo": "omitida"
  }
 ]
