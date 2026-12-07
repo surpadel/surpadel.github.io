@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 15:08",
+"actualizado": "2026-12-07 15:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -124,7 +124,7 @@
 "013001-D3-58": {
 "cat": "Damas 3ra",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Cuartos de Final",
@@ -232,13 +232,13 @@
 "013001-D4-51": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:45",
 "inst": "Octavos de Final",
 "p1": "Beloso, Silvina / Hottier, Luciana",
 "p2": "Chico, Sol / Martínez, Abigail",
-"res": "",
+"res": "6/4 1/6 7/5",
 "sede": "Padel & Social"
 },
 "013001-D4-52": {
@@ -320,7 +320,7 @@
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Chico, Sol / Martínez, Abigail",
 "p2": "Eleicegui, Yanina / Tieri, Flavia",
 "res": "",
 "sede": "Padel & Social"
@@ -340,7 +340,7 @@
 "013001-D4-60": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Cuartos de Final",
@@ -1048,7 +1048,7 @@
 "013001-D7-56": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:15",
 "inst": "Octavos de Final",
