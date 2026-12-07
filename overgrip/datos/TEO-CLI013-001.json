@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-06 21:37",
+"actualizado": "2026-12-06 22:07",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -200,7 +200,7 @@
 "gan": null,
 "hora": "12:45",
 "inst": "16avos",
-"p1": "",
+"p1": "Lindon, Belen / Otamendi, Florencia",
 "p2": "Bonomo, Vanesa / Bustamante, Carina",
 "res": "",
 "sede": "Padel & Social"
@@ -212,7 +212,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Gallegos, Gabriela / Perotti, Silvina Emilse",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -236,7 +236,7 @@
 "gan": null,
 "hora": "12:45",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Beloso, Silvina / Hottier, Luciana",
 "p2": "Chico, Sol / Martínez, Abigail",
 "res": "",
 "sede": "Padel & Social"
@@ -248,7 +248,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Haritchelhar, Mariana / Pérez, Estefania",
 "p2": "Eleicegui, Yanina / Tieri, Flavia",
 "res": "",
 "sede": "Padel & Social"
@@ -260,7 +260,7 @@
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Buvier, Julieta / Martínez, Andrea",
 "p2": "Moreno, Alejandra / Rios, Guillermina",
 "res": "",
 "sede": "Padel & Social"
@@ -272,7 +272,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Martínez, Carina / Suárez, Natalia",
 "p2": "Haunold, Viviana / Moro, Noelia",
 "res": "",
 "sede": "Padel & Social"
@@ -296,7 +296,7 @@
 "gan": null,
 "hora": "11:30",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Díaz, Patricia / Villoria, Martina",
 "p2": "Andrade, Florencia / Bravo, Laura",
 "res": "",
 "sede": "Padel & Social"
@@ -908,7 +908,7 @@
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
-"p1": "",
+"p1": "Ibáñez, Emilia / Mas, Juana",
 "p2": "Altube, Rocio Cristal / Veri, Antonina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1053,7 +1053,7 @@
 "hora": "15:15",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Balercia, Candela / Zangara, Giovanna",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -1621,13 +1621,13 @@
 "013001-D4-A4": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:45",
 "inst": "Zona",
 "p1": "Campanella, Solange Mariela / Hiriart, Mariela Susana",
 "p2": "Lindon, Belen / Otamendi, Florencia",
-"res": "",
+"res": "6/1 6/0",
 "sede": "Padel & Social",
 "zona": "A"
 },
@@ -1699,13 +1699,13 @@
 "013001-D4-C3": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Buvier, Julieta / Martínez, Andrea",
 "p2": "Haritchelhar, Mariana / Pérez, Estefania",
-"res": "",
+"res": "5/7 6/3 6/2",
 "sede": "Padel & Social",
 "zona": "C"
 },
@@ -1764,13 +1764,13 @@
 "013001-D4-E2": {
 "cat": "Damas 4ta",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Beloso, Silvina / Hottier, Luciana",
 "p2": "Llull, Natasha / Villegas, Josefina",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Padel & Social",
 "zona": "E"
 },
@@ -1907,7 +1907,7 @@
 "013001-D5-A1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
@@ -2544,7 +2544,7 @@
 "013001-D6-F2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
@@ -2804,13 +2804,13 @@
 "013001-D7-B1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Zona",
 "p1": "Otamendi, Yulisa / Otamendi, Cecilia",
 "p2": "Balercia, Candela / Zangara, Giovanna",
-"res": "",
+"res": "4/6 6/4 7/6",
 "sede": "ChezClub | Padel y Tenis",
 "zona": "B"
 },
@@ -3025,7 +3025,7 @@
 "013001-D7-G3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-06",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Zona",
