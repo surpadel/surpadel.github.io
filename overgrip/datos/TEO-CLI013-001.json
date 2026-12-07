@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 09:39",
+"actualizado": "2026-12-07 10:07",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -400,13 +400,13 @@
 "013001-D5-38": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "16avos",
 "p1": "González Bracciale, Celeste / Ulivi, Sabrina",
 "p2": "Astesano, Magali / Salvado, Alesia",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Padel & Social"
 },
 "013001-D5-39": {
@@ -436,7 +436,7 @@
 "013001-D5-43": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:15",
 "inst": "16avos",
@@ -448,13 +448,13 @@
 "013001-D5-47": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "16avos",
 "p1": "Lujan, María José / Tripodi, Paula",
 "p2": "Soule Canau, Inés / Vincent, Valeria",
-"res": "",
+"res": "6/0 6/1",
 "sede": "Padel & Social"
 },
 "013001-D5-49": {
@@ -489,7 +489,7 @@
 "hora": "14:00",
 "inst": "Octavos de Final",
 "p1": "Di Lullo, Marianela / Quiroga, Yanina",
-"p2": "",
+"p2": "Astesano, Magali / Salvado, Alesia",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -548,7 +548,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Lujan, María José / Tripodi, Paula",
 "p2": "Magni, Mariela / Moreyra, Carla",
 "res": "",
 "sede": "Padel & Social"

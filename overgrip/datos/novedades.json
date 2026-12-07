@@ -1,51 +1,5 @@
 [
  {
-  "torneo": "TEO-CLI011-001",
-  "hora": "2026-11-23 08:07",
-  "partidos": [
-   {
-    "codigo": "011001-C6-57",
-    "cat": "Caballeros 6ta",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-22",
-    "hora": "22:00",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Novello, Santiago / Rodríguez, Leonardo",
-    "p2": "Dermisache, Nahuel / Díaz, Patricio",
-    "res": "4/6 6/4 7/6",
-    "gan": 1
-   },
-   {
-    "codigo": "011001-C6-58",
-    "cat": "Caballeros 6ta",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-22",
-    "hora": "23:15",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Fons, Pablo Alberto / Roura, Ignacio Daniel",
-    "p2": "Ammaturo, Marcelo Leonel / Dubini, Emilio",
-    "res": "6/1 3/6 6/2",
-    "gan": 2
-   },
-   {
-    "codigo": "011001-C6-60",
-    "cat": "Caballeros 6ta",
-    "inst": "Cuartos de Final",
-    "dia": "2026-11-22",
-    "hora": "23:15",
-    "sede": "El Portal",
-    "estado": "Finalizado",
-    "p1": "Espindola, Javier Alejandro / Paz, Mariano",
-    "p2": "Garay, Diego / Gómez, Agustín",
-    "res": "6/2 6/2",
-    "gan": 2
-   }
-  ],
-  "dibujada": true
- },
- {
   "torneo": "TEO-CLI015-001",
   "hora": "2026-11-23 12:38",
   "partidos": [
@@ -3566,5 +3520,37 @@
    }
   ],
   "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 10:07",
+  "partidos": [
+   {
+    "codigo": "013001-D5-38",
+    "cat": "Damas 5ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "González Bracciale, Celeste / Ulivi, Sabrina",
+    "p2": "Astesano, Magali / Salvado, Alesia",
+    "res": "6/1 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D5-47",
+    "cat": "Damas 5ta",
+    "inst": "16avos",
+    "dia": "2026-12-07",
+    "hora": "09:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Lujan, María José / Tripodi, Paula",
+    "p2": "Soule Canau, Inés / Vincent, Valeria",
+    "res": "6/0 6/1",
+    "gan": 1
+   }
+  ]
  }
 ]
