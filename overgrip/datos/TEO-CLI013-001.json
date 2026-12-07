@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 18:38",
+"actualizado": "2026-12-07 19:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -208,19 +208,19 @@
 "013001-D4-49": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "Gallegos, Gabriela / Perotti, Silvina Emilse",
 "p2": "Lindon, Belen / Otamendi, Florencia",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Padel & Social"
 },
 "013001-D4-50": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
@@ -256,7 +256,7 @@
 "013001-D4-53": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
@@ -308,7 +308,7 @@
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Lindon, Belen / Otamendi, Florencia",
 "p2": "",
 "res": "",
 "sede": "Padel & Social"
@@ -340,13 +340,13 @@
 "013001-D4-60": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "15:15",
 "inst": "Cuartos de Final",
 "p1": "Belleggia, Marianela / Ferrero, Paola",
 "p2": "Andrade, Florencia / Bravo, Laura",
-"res": "",
+"res": "6/7 6/4 6/4",
 "sede": "Padel & Social"
 },
 "013001-D4-61": {
@@ -369,7 +369,7 @@
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Belleggia, Marianela / Ferrero, Paola",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -460,13 +460,13 @@
 "013001-D5-49": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "Montero, Carina / Rodríguez, Silvina",
 "p2": "Defino, Jacqueline / Trecco, Verónica",
-"res": "",
+"res": "1/6 6/2 6/3",
 "sede": "Padel & Social"
 },
 "013001-D5-50": {
@@ -544,13 +544,13 @@
 "013001-D5-56": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "Lujan, María José / Tripodi, Paula",
 "p2": "Magni, Mariela / Moreyra, Carla",
-"res": "",
+"res": "6/7 6/4 6/4",
 "sede": "Padel & Social"
 },
 "013001-D5-57": {
@@ -560,7 +560,7 @@
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Defino, Jacqueline / Trecco, Verónica",
 "p2": "Murillo, María Victoria / Sánchez, Cintia",
 "res": "",
 "sede": "Padel & Social"
@@ -597,7 +597,7 @@
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Campora Ibarroule, Desire / Giordano, Lucia",
-"p2": "",
+"p2": "Magni, Mariela / Moreyra, Carla",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -748,7 +748,7 @@
 "013001-D6-52": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "18:15",
 "inst": "Octavos de Final",
@@ -988,13 +988,13 @@
 "013001-D7-51": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "Bonomo, Milagros / Gerbruers, Maribel",
 "p2": "Altube, Rocio Cristal / Veri, Antonina",
-"res": "",
+"res": "6/7 6/1 6/1",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-52": {
@@ -1024,13 +1024,13 @@
 "013001-D7-54": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Octavos de Final",
 "p1": "Aimar, Sofía / Baril, Delfina",
 "p2": "Laterza, Daiana / Obregozo, Julieta",
-"res": "",
+"res": "6/1 5/7 7/6",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-55": {
@@ -1076,7 +1076,7 @@
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Bonomo, Milagros / Gerbruers, Maribel",
 "p2": "Christensen, Cecilia / Salomon, Luciana",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1089,7 +1089,7 @@
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Fabris, Clarisa / Goicoechea, Ana María",
-"p2": "",
+"p2": "Aimar, Sofía / Baril, Delfina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
