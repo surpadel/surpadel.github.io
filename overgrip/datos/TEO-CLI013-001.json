@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 22:38",
+"actualizado": "2026-12-07 23:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -40,13 +40,13 @@
 "013001-D2-60": {
 "cat": "Damas 2da",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Genova, Andrea / Monzon, Adriana",
 "p2": "Di Nezio, Johana / Salas, Manuela",
-"res": "",
+"res": "6/1 6/0",
 "sede": "Sanset Padel"
 },
 "013001-D2-61": {
@@ -69,7 +69,7 @@
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "Di Tullio, Emma / Reboredo, Daiana",
-"p2": "",
+"p2": "Di Nezio, Johana / Salas, Manuela",
 "res": "",
 "sede": "Sanset Padel"
 },
@@ -304,7 +304,7 @@
 "013001-D4-57": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
@@ -556,13 +556,13 @@
 "013001-D5-57": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Defino, Jacqueline / Trecco, Verónica",
 "p2": "Murillo, María Victoria / Sánchez, Cintia",
-"res": "",
+"res": "4/6 6/2 6/1",
 "sede": "Padel & Social"
 },
 "013001-D5-58": {
@@ -608,7 +608,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Murillo, María Victoria / Sánchez, Cintia",
 "p2": "Chilano, Sofía / Larralde, María Soledad",
 "res": "",
 "sede": "Padel & Social"
