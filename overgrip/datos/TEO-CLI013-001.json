@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 10:38",
+"actualizado": "2026-12-08 11:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -352,7 +352,7 @@
 "013001-D4-61": {
 "cat": "Damas 4ta",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
@@ -364,7 +364,7 @@
 "013001-D4-62": {
 "cat": "Damas 4ta",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
