@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 16:08",
+"actualizado": "2026-12-08 17:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -76,13 +76,13 @@
 "013001-D2-64": {
 "cat": "Damas 2da",
 "dia": "2026-12-08",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:30",
 "inst": "Final",
 "p1": "Muravchik, María Claudia / Ramírez, Vanina",
 "p2": "Di Nezio, Johana / Salas, Manuela",
-"res": "",
+"res": "6/2 4/6 6/1",
 "sede": "Sanset Padel"
 },
 "013001-D3-50": {
