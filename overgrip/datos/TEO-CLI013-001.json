@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 08:08",
+"actualizado": "2026-12-08 09:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -160,7 +160,7 @@
 "013001-D3-61": {
 "cat": "Damas 3ra",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
@@ -172,7 +172,7 @@
 "013001-D3-62": {
 "cat": "Damas 3ra",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
@@ -604,7 +604,7 @@
 "013001-D5-61": {
 "cat": "Damas 5ta",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
@@ -616,7 +616,7 @@
 "013001-D5-62": {
 "cat": "Damas 5ta",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
@@ -1192,7 +1192,7 @@
 "013001-D8-61": {
 "cat": "Damas 8va",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
