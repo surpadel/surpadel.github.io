@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 12:08",
+"actualizado": "2026-12-08 12:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -352,13 +352,13 @@
 "013001-D4-61": {
 "cat": "Damas 4ta",
 "dia": "2026-12-08",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "Chevel, Micaela / Espinoza, Micaela",
 "p2": "Chico, Sol / Martínez, Abigail",
-"res": "",
+"res": "6/4 2/6 7/6",
 "sede": "Padel & Social"
 },
 "013001-D4-62": {
@@ -380,7 +380,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Final",
-"p1": "",
+"p1": "Chico, Sol / Martínez, Abigail",
 "p2": "Belleggia, Marianela / Ferrero, Paola",
 "res": "",
 "sede": "Padel & Social"

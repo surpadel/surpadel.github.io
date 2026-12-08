@@ -3336,5 +3336,24 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-08 12:38",
+  "partidos": [
+   {
+    "codigo": "013001-D4-61",
+    "cat": "Damas 4ta",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "10:30",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Chevel, Micaela / Espinoza, Micaela",
+    "p2": "Chico, Sol / Martínez, Abigail",
+    "res": "6/4 2/6 7/6",
+    "gan": 2
+   }
+  ]
  }
 ]
