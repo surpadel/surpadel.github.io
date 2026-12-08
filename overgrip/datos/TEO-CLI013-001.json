@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 21:08",
+"actualizado": "2026-12-07 21:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -16,7 +16,7 @@
 "013001-D2-58": {
 "cat": "Damas 2da",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -28,13 +28,13 @@
 "013001-D2-59": {
 "cat": "Damas 2da",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Di Tullio, Emma / Reboredo, Daiana",
 "p2": "Hankel, Azul / Vucerich, Melanie",
-"res": "",
+"res": "6/0 6/7 6/3",
 "sede": "Sanset Padel"
 },
 "013001-D2-60": {
@@ -68,7 +68,7 @@
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Di Tullio, Emma / Reboredo, Daiana",
 "p2": "",
 "res": "",
 "sede": "Sanset Padel"
@@ -556,7 +556,7 @@
 "013001-D5-57": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -808,7 +808,7 @@
 "013001-D6-57": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
@@ -1144,13 +1144,13 @@
 "013001-D8-57": {
 "cat": "Damas 8va",
 "dia": "2026-12-07",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Nogues, Ivana / Ortiz, Licina",
 "p2": "Lopez, Maria Luisa / Mansilla, Andrea",
-"res": "",
+"res": "6/1 6/1",
 "sede": "Padel & Social"
 },
 "013001-D8-58": {
@@ -1180,13 +1180,13 @@
 "013001-D8-60": {
 "cat": "Damas 8va",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Huesa, Verónica / Suero, Florencia",
 "p2": "Sequeira, Tiziana / Sequeira, Graciela",
-"res": "",
+"res": "3/6 7/5 6/1",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D8-61": {
@@ -1196,7 +1196,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Nogues, Ivana / Ortiz, Licina",
 "p2": "Manterola, Jimena / Padilla, Catalina",
 "res": "",
 "sede": "Padel & Social"
@@ -1209,7 +1209,7 @@
 "hora": "09:00",
 "inst": "Semifinal",
 "p1": "Rodríguez Altuna, Emma / Zubiri, Josefina",
-"p2": "",
+"p2": "Huesa, Verónica / Suero, Florencia",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
