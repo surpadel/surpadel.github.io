@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 23:38",
+"actualizado": "2026-12-08 00:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1060,13 +1060,13 @@
 "013001-D7-57": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Peña, Martina / Sorensen, Lara",
 "p2": "Ignacio, Paola / Saez Valenti, Florencia",
-"res": "",
+"res": "2/6 7/6 6/0",
 "sede": "Sanset Padel"
 },
 "013001-D7-58": {
@@ -1112,7 +1112,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Peña, Martina / Sorensen, Lara",
 "p2": "",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
