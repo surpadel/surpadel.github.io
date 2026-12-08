@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 11:38",
+"actualizado": "2026-12-08 12:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -52,7 +52,7 @@
 "013001-D2-61": {
 "cat": "Damas 2da",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "12:00",
 "inst": "Semifinal",
@@ -364,13 +364,13 @@
 "013001-D4-62": {
 "cat": "Damas 4ta",
 "dia": "2026-12-08",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "Haunold, Viviana / Moro, Noelia",
 "p2": "Belleggia, Marianela / Ferrero, Paola",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Padel & Social"
 },
 "013001-D4-64": {
@@ -381,7 +381,7 @@
 "hora": "14:00",
 "inst": "Final",
 "p1": "",
-"p2": "",
+"p2": "Belleggia, Marianela / Ferrero, Paola",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -856,25 +856,25 @@
 "013001-D6-61": {
 "cat": "Damas 6ta",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "Minor, Marta / Stefanazzi, Luisina",
 "p2": "Ahumada, Marina / Tartara, María",
-"res": "",
+"res": "6/3 7/6",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-62": {
 "cat": "Damas 6ta",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "Irigoin, Nazarena / Klink, Natalia",
 "p2": "Fanzi, Magali / Pisacco, Jorgelina",
-"res": "",
+"res": "6/4 6/4",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-64": {
@@ -884,8 +884,8 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Final",
-"p1": "",
-"p2": "",
+"p1": "Minor, Marta / Stefanazzi, Luisina",
+"p2": "Fanzi, Magali / Pisacco, Jorgelina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
