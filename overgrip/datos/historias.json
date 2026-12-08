@@ -4206,5 +4206,43 @@
   "en_buffer": "6b1720595e784f6756d586d0",
   "modo": "auto",
   "publicada_en": "2026-12-07 18:08"
+ },
+ {
+  "creada": "2026-12-07 21:09",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Octavos de Final",
+  "organiza": "wopnecochea",
+  "codigos": {
+   "013001-D4-54": "6/0 6/0",
+   "013001-D4-49": "6/1 6/2",
+   "013001-D4-53": "6/1 6/3",
+   "013001-D4-50": "3/6 6/2 6/3",
+   "013001-D5-49": "1/6 6/2 6/3",
+   "013001-D5-56": "6/7 6/4 6/4"
+  },
+  "archivo": "TEO-CLI013-001/octavos-rosa-1207-2109-1.png",
+  "grupo": "TEO-CLI013-001|Octavos de Final|rosa|2026-12-07",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-2109-1.png",
+  "alt": "Octavos: Damas 4ta, ganaron Haunold V. / Moro N. 6/0 6/0; Damas 4ta, ganaron Lindon B. / Otamendi F. 6/1 6/2; Damas 4ta, ganaron Haritchelhar M. / Pérez E. 6/1 6/3; Damas 4ta, ganaron Chevel M. / Espinoza M. 3/6 6/2 6/3; Damas 5ta, ganaron Defino J. / Trecco V. 1/6 6/2 6/3; Damas 5ta, ganaron Magni M. / Moreyra C. 6/7 6/4 6/4",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-07 21:09",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Octavos de Final",
+  "organiza": "wopnecochea",
+  "codigos": {
+   "013001-D6-49": "6/4 2/6 6/3",
+   "013001-D6-54": "6/0 6/2",
+   "013001-D6-52": "6/4 6/4",
+   "013001-D7-51": "6/7 6/1 6/1",
+   "013001-D7-54": "6/1 5/7 7/6",
+   "013001-D7-49": "6/2 6/4"
+  },
+  "archivo": "TEO-CLI013-001/octavos-rosa-1207-2109-2.png",
+  "grupo": "TEO-CLI013-001|Octavos de Final|rosa|2026-12-07",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/octavos-rosa-1207-2109-2.png",
+  "alt": "Octavos: Damas 6ta, ganaron Minor M. / Stefanazzi L. 6/4 2/6 6/3; Damas 6ta, ganaron Berrueta E. / Corral A. 6/0 6/2; Damas 6ta, ganaron Ahumada M. / Tartara M. 6/4 6/4; Damas 7ma, ganaron Bonomo M. / Gerbruers M. 6/7 6/1 6/1; Damas 7ma, ganaron Aimar S. / Baril D. 6/1 5/7 7/6; Damas 7ma, ganaron Peña M. / Sorensen L. 6/2 6/4",
+  "publicada": false
  }
 ]

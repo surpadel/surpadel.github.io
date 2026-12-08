@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 20:38",
+"actualizado": "2026-12-07 21:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -220,13 +220,13 @@
 "013001-D4-50": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:15",
 "inst": "Octavos de Final",
 "p1": "Chevel, Micaela / Espinoza, Micaela",
 "p2": "Alissiardi, Serena / Buselli, Eugenia",
-"res": "",
+"res": "3/6 6/2 6/3",
 "sede": "Padel & Social"
 },
 "013001-D4-51": {
@@ -309,7 +309,7 @@
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Lindon, Belen / Otamendi, Florencia",
-"p2": "",
+"p2": "Chevel, Micaela / Espinoza, Micaela",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -580,7 +580,7 @@
 "013001-D5-59": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -592,7 +592,7 @@
 "013001-D5-60": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -844,13 +844,13 @@
 "013001-D6-60": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Buzzi, Juliana / Luciani, Laurena",
 "p2": "Fanzi, Magali / Pisacco, Jorgelina",
-"res": "",
+"res": "6/2 7/6",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-61": {
@@ -873,7 +873,7 @@
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Fanzi, Magali / Pisacco, Jorgelina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1072,7 +1072,7 @@
 "013001-D7-58": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -1084,7 +1084,7 @@
 "013001-D7-59": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "20:45",
 "inst": "Cuartos de Final",
@@ -1096,13 +1096,13 @@
 "013001-D7-60": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Guanini, Rocio / Ruiz, Veronica Daniela",
 "p2": "Balercia, Candela / Zangara, Giovanna",
-"res": "",
+"res": "6/4 6/1",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-61": {
@@ -1125,7 +1125,7 @@
 "hora": "09:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Balercia, Candela / Zangara, Giovanna",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -1156,13 +1156,13 @@
 "013001-D8-58": {
 "cat": "Damas 8va",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:30",
 "inst": "Cuartos de Final",
 "p1": "Deschamps, Gabriela / Elverdin, Florencia",
 "p2": "Manterola, Jimena / Padilla, Catalina",
-"res": "",
+"res": "6/2 6/1",
 "sede": "Padel & Social"
 },
 "013001-D8-59": {
@@ -1197,7 +1197,7 @@
 "hora": "09:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Manterola, Jimena / Padilla, Catalina",
 "res": "",
 "sede": "Padel & Social"
 },

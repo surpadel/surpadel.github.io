@@ -3609,6 +3609,9 @@
     "res": "6/0 6/0",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "013001-D4-54"
   ]
  },
  {
@@ -3693,6 +3696,13 @@
     "res": "6/1 6/2",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "013001-D4-49",
+   "013001-D5-49",
+   "013001-D5-56",
+   "013001-D7-51",
+   "013001-D7-54"
   ]
  },
  {
@@ -3751,6 +3761,11 @@
     "res": "6/2 6/4",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "013001-D6-49",
+   "013001-D6-54",
+   "013001-D7-49"
   ]
  },
  {
@@ -3783,7 +3798,8 @@
     "res": "6/4 6/4",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3802,6 +3818,67 @@
     "res": "6/2 6/2",
     "gan": 2
    }
+  ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 21:08",
+  "partidos": [
+   {
+    "codigo": "013001-D4-50",
+    "cat": "Damas 4ta",
+    "inst": "Octavos de Final",
+    "dia": "2026-12-07",
+    "hora": "18:15",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Chevel, Micaela / Espinoza, Micaela",
+    "p2": "Alissiardi, Serena / Buselli, Eugenia",
+    "res": "3/6 6/2 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D6-60",
+    "cat": "Damas 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "19:30",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Buzzi, Juliana / Luciani, Laurena",
+    "p2": "Fanzi, Magali / Pisacco, Jorgelina",
+    "res": "6/2 7/6",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D7-60",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "19:30",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Guanini, Rocio / Ruiz, Veronica Daniela",
+    "p2": "Balercia, Candela / Zangara, Giovanna",
+    "res": "6/4 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D8-58",
+    "cat": "Damas 8va",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "19:30",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Deschamps, Gabriela / Elverdin, Florencia",
+    "p2": "Manterola, Jimena / Padilla, Catalina",
+    "res": "6/2 6/1",
+    "gan": 2
+   }
+  ],
+  "hechos": [
+   "013001-D4-50"
   ]
  }
 ]
