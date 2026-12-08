@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 13:38",
+"actualizado": "2026-12-08 14:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -1216,13 +1216,13 @@
 "013001-D8-64": {
 "cat": "Damas 8va",
 "dia": "2026-12-08",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "12:30",
 "inst": "Final",
 "p1": "Nogues, Ivana / Ortiz, Licina",
 "p2": "Huesa, Verónica / Suero, Florencia",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Sanset Padel"
 }
 },
