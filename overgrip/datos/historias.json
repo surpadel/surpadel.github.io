@@ -4250,5 +4250,47 @@
   "en_buffer": "6b174ada966eb50a7a214943",
   "modo": "auto",
   "publicada_en": "2026-12-07 21:09"
+ },
+ {
+  "creada": "2026-12-07 22:38",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Cuartos de Final",
+  "organiza": "wopnecochea",
+  "codigos": {
+   "013001-D2-57": "6/3 6/2",
+   "013001-D2-59": "6/0 6/7 6/3",
+   "013001-D2-58": "6/3 6/0",
+   "013001-D3-58": "6/4 6/2",
+   "013001-D3-57": "6/2 6/2",
+   "013001-D3-60": "6/3 6/2",
+   "013001-D4-60": "6/7 6/4 6/4",
+   "013001-D5-58": "6/2 6/2"
+  },
+  "archivo": "TEO-CLI013-001/cuartos-rosa-1207-2238-1.png",
+  "grupo": "TEO-CLI013-001|Cuartos de Final|rosa|2026-12-07",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/cuartos-rosa-1207-2238-1.png",
+  "alt": "Cuartos: Damas 2da, ganaron Sánchez V. / Trejo T. 6/3 6/2; Damas 2da, ganaron Di Tullio E. / Reboredo D. 6/0 6/7 6/3; Damas 2da, ganaron Muravchik M. / Ramírez V. 6/3 6/0; Damas 3ra, ganaron Fantilli R. / Ferreyra N. 6/4 6/2; Damas 3ra, ganaron Peñaflor J. / Settimi C. 6/2 6/2; Damas 3ra, ganaron Holowiniec A. / Vidal C. 6/3 6/2; Damas 4ta, ganaron Belleggia M. / Ferrero P. 6/7 6/4 6/4; Damas 5ta, ganaron Chilano S. / Larralde M. 6/2 6/2",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-07 22:38",
+  "torneo": "TEO-CLI013-001",
+  "inst": "Cuartos de Final",
+  "organiza": "wopnecochea",
+  "codigos": {
+   "013001-D5-59": "6/4 6/2",
+   "013001-D5-60": "7/6 6/4",
+   "013001-D6-60": "6/2 7/6",
+   "013001-D7-60": "6/4 6/1",
+   "013001-D7-59": "6/3 6/1",
+   "013001-D8-58": "6/2 6/1",
+   "013001-D8-57": "6/1 6/1",
+   "013001-D8-60": "3/6 7/5 6/1"
+  },
+  "archivo": "TEO-CLI013-001/cuartos-rosa-1207-2238-2.png",
+  "grupo": "TEO-CLI013-001|Cuartos de Final|rosa|2026-12-07",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI013-001/cuartos-rosa-1207-2238-2.png",
+  "alt": "Cuartos: Damas 5ta, ganaron Miccio F. / Piazza M. 6/4 6/2; Damas 5ta, ganaron Campora Ibarroule D. / Giordano L. 7/6 6/4; Damas 6ta, ganaron Fanzi M. / Pisacco J. 6/2 7/6; Damas 7ma, ganaron Balercia C. / Zangara G. 6/4 6/1; Damas 7ma, ganaron Aimar S. / Baril D. 6/3 6/1; Damas 8va, ganaron Manterola J. / Padilla C. 6/2 6/1; Damas 8va, ganaron Nogues I. / Ortiz L. 6/1 6/1; Damas 8va, ganaron Huesa V. / Suero F. 3/6 7/5 6/1",
+  "publicada": false
  }
 ]
