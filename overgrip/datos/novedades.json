@@ -2863,5 +2863,50 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-08 15:08",
+  "partidos": [
+   {
+    "codigo": "013001-D5-64",
+    "cat": "Damas 5ta",
+    "inst": "Final",
+    "dia": "2026-12-08",
+    "hora": "12:30",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Chilano, Sofía / Larralde, María Soledad",
+    "p2": "Miccio, Florencia / Piazza, María Clara",
+    "res": "6/2 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D7-64",
+    "cat": "Damas 7ma",
+    "inst": "Final",
+    "dia": "2026-12-08",
+    "hora": "12:30",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Bonomo, Milagros / Gerbruers, Maribel",
+    "p2": "Balercia, Candela / Zangara, Giovanna",
+    "res": "6/2 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D6-64",
+    "cat": "Damas 6ta",
+    "inst": "Final",
+    "dia": "2026-12-08",
+    "hora": "14:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Minor, Marta / Stefanazzi, Luisina",
+    "p2": "Fanzi, Magali / Pisacco, Jorgelina",
+    "res": "6/4 2/6 6/3",
+    "gan": 2
+   }
+  ]
  }
 ]

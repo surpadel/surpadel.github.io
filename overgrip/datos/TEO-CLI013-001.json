@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 14:08",
+"actualizado": "2026-12-08 15:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -628,13 +628,13 @@
 "013001-D5-64": {
 "cat": "Damas 5ta",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:30",
 "inst": "Final",
 "p1": "Chilano, Sofía / Larralde, María Soledad",
 "p2": "Miccio, Florencia / Piazza, María Clara",
-"res": "",
+"res": "6/2 6/3",
 "sede": "Padel & Social"
 },
 "013001-D6-34": {
@@ -880,13 +880,13 @@
 "013001-D6-64": {
 "cat": "Damas 6ta",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Final",
 "p1": "Minor, Marta / Stefanazzi, Luisina",
 "p2": "Fanzi, Magali / Pisacco, Jorgelina",
-"res": "",
+"res": "6/4 2/6 6/3",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-34": {
@@ -1132,13 +1132,13 @@
 "013001-D7-64": {
 "cat": "Damas 7ma",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:30",
 "inst": "Final",
 "p1": "Bonomo, Milagros / Gerbruers, Maribel",
 "p2": "Balercia, Candela / Zangara, Giovanna",
-"res": "",
+"res": "6/2 6/1",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D8-57": {
