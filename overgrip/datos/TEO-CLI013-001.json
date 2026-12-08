@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 23:08",
+"actualizado": "2026-12-07 23:38",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -316,13 +316,13 @@
 "013001-D4-58": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Chico, Sol / Martínez, Abigail",
 "p2": "Eleicegui, Yanina / Tieri, Flavia",
-"res": "",
+"res": "6/1 6/3",
 "sede": "Padel & Social"
 },
 "013001-D4-59": {
@@ -357,7 +357,7 @@
 "hora": "10:30",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Chico, Sol / Martínez, Abigail",
 "res": "",
 "sede": "Padel & Social"
 },
