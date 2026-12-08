@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 15:08",
+"actualizado": "2026-12-08 16:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -76,7 +76,7 @@
 "013001-D2-64": {
 "cat": "Damas 2da",
 "dia": "2026-12-08",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "15:30",
 "inst": "Final",
@@ -184,13 +184,13 @@
 "013001-D3-64": {
 "cat": "Damas 3ra",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Final",
 "p1": "Fantilli, Rocio / Ferreyra, Nahir",
 "p2": "Holowiniec, Agustina / Vidal, Camila",
-"res": "",
+"res": "7/5 6/3",
 "sede": "Sanset Padel"
 },
 "013001-D4-34": {
@@ -376,13 +376,13 @@
 "013001-D4-64": {
 "cat": "Damas 4ta",
 "dia": "2026-12-08",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Final",
 "p1": "Chico, Sol / Martínez, Abigail",
 "p2": "Belleggia, Marianela / Ferrero, Paola",
-"res": "",
+"res": "6/4 7/6",
 "sede": "Padel & Social"
 },
 "013001-D5-34": {

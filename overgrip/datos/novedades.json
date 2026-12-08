@@ -2908,5 +2908,37 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-08 16:08",
+  "partidos": [
+   {
+    "codigo": "013001-D3-64",
+    "cat": "Damas 3ra",
+    "inst": "Final",
+    "dia": "2026-12-08",
+    "hora": "14:00",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Fantilli, Rocio / Ferreyra, Nahir",
+    "p2": "Holowiniec, Agustina / Vidal, Camila",
+    "res": "7/5 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D4-64",
+    "cat": "Damas 4ta",
+    "inst": "Final",
+    "dia": "2026-12-08",
+    "hora": "14:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Chico, Sol / Martínez, Abigail",
+    "p2": "Belleggia, Marianela / Ferrero, Paola",
+    "res": "6/4 7/6",
+    "gan": 1
+   }
+  ]
  }
 ]
