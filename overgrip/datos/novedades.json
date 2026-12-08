@@ -3749,5 +3749,50 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-07 22:08",
+  "partidos": [
+   {
+    "codigo": "013001-D5-59",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "20:45",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Miccio, Florencia / Piazza, María Clara",
+    "p2": "González, María Ana / Silvani, Soledad",
+    "res": "6/4 6/2",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D5-60",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "20:45",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Campora Ibarroule, Desire / Giordano, Lucia",
+    "p2": "Magni, Mariela / Moreyra, Carla",
+    "res": "7/6 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-59",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "20:45",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Fabris, Clarisa / Goicoechea, Ana María",
+    "p2": "Aimar, Sofía / Baril, Delfina",
+    "res": "6/3 6/1",
+    "gan": 2
+   }
+  ]
  }
 ]

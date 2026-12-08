@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-07 21:38",
+"actualizado": "2026-12-07 22:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -580,25 +580,25 @@
 "013001-D5-59": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Miccio, Florencia / Piazza, María Clara",
 "p2": "González, María Ana / Silvani, Soledad",
-"res": "",
+"res": "6/4 6/2",
 "sede": "Padel & Social"
 },
 "013001-D5-60": {
 "cat": "Damas 5ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Campora Ibarroule, Desire / Giordano, Lucia",
 "p2": "Magni, Mariela / Moreyra, Carla",
-"res": "",
+"res": "7/6 6/4",
 "sede": "Padel & Social"
 },
 "013001-D5-61": {
@@ -620,8 +620,8 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
-"p1": "",
-"p2": "",
+"p1": "Miccio, Florencia / Piazza, María Clara",
+"p2": "Campora Ibarroule, Desire / Giordano, Lucia",
 "res": "",
 "sede": "Padel & Social"
 },
@@ -820,7 +820,7 @@
 "013001-D6-58": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "22:00",
 "inst": "Cuartos de Final",
@@ -1084,13 +1084,13 @@
 "013001-D7-59": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Fabris, Clarisa / Goicoechea, Ana María",
 "p2": "Aimar, Sofía / Baril, Delfina",
-"res": "",
+"res": "6/3 6/1",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-60": {
@@ -1124,7 +1124,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Aimar, Sofía / Baril, Delfina",
 "p2": "Balercia, Candela / Zangara, Giovanna",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
