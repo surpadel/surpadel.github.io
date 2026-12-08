@@ -3174,7 +3174,8 @@
     "res": "6/2 6/3",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3245,7 +3246,8 @@
     "res": "6/2 7/6",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3290,7 +3292,8 @@
     "res": "6/1 6/2",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3335,7 +3338,8 @@
     "res": "6/4 6/4",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3354,6 +3358,27 @@
     "res": "6/4 2/6 7/6",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-08 13:38",
+  "partidos": [
+   {
+    "codigo": "013001-D2-61",
+    "cat": "Damas 2da",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "12:00",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Sánchez, Victoria / Trejo, Tatiana",
+    "p2": "Muravchik, María Claudia / Ramírez, Vanina",
+    "res": "6/3 6/2",
+    "gan": 2
+   }
+  ],
+  "dibujada": true
  }
 ]
