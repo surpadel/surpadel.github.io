@@ -3175,5 +3175,76 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-08 10:38",
+  "partidos": [
+   {
+    "codigo": "013001-D3-61",
+    "cat": "Damas 3ra",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "09:00",
+    "sede": "Sanset Padel",
+    "estado": "Finalizado",
+    "p1": "Peñaflor, Jimena / Settimi, Camila",
+    "p2": "Fantilli, Rocio / Ferreyra, Nahir",
+    "res": "6/4 6/1",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D5-62",
+    "cat": "Damas 5ta",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "09:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Miccio, Florencia / Piazza, María Clara",
+    "p2": "Campora Ibarroule, Desire / Giordano, Lucia",
+    "res": "6/4 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D7-61",
+    "cat": "Damas 7ma",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "09:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Peña, Martina / Sorensen, Lara",
+    "p2": "Bonomo, Milagros / Gerbruers, Maribel",
+    "res": "7/5 6/4",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D7-62",
+    "cat": "Damas 7ma",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "09:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Aimar, Sofía / Baril, Delfina",
+    "p2": "Balercia, Candela / Zangara, Giovanna",
+    "res": "6/4 7/5",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D8-61",
+    "cat": "Damas 8va",
+    "inst": "Semifinal",
+    "dia": "2026-12-08",
+    "hora": "09:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Nogues, Ivana / Ortiz, Licina",
+    "p2": "Manterola, Jimena / Padilla, Catalina",
+    "res": "6/2 7/6",
+    "gan": 1
+   }
+  ]
  }
 ]
