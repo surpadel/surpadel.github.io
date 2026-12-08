@@ -3317,7 +3317,8 @@
     "res": "6/1 6/0",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3336,7 +3337,8 @@
     "res": "6/1 6/3",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI013-001",
@@ -3355,6 +3357,92 @@
     "res": "2/6 7/6 6/0",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI013-001",
+  "hora": "2026-12-08 08:08",
+  "partidos": [
+   {
+    "codigo": "013001-D7-58",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "20:45",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Bonomo, Milagros / Gerbruers, Maribel",
+    "p2": "Christensen, Cecilia / Salomon, Luciana",
+    "res": "7/6 3/6 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D4-57",
+    "cat": "Damas 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "22:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Lindon, Belen / Otamendi, Florencia",
+    "p2": "Chevel, Micaela / Espinoza, Micaela",
+    "res": "6/4 4/6 7/5",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D4-59",
+    "cat": "Damas 4ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "22:00",
+    "sede": "Padel & Social",
+    "estado": "Finalizado",
+    "p1": "Haritchelhar, Mariana / Pérez, Estefania",
+    "p2": "Haunold, Viviana / Moro, Noelia",
+    "res": "3/6 6/2 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D6-57",
+    "cat": "Damas 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "22:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Minor, Marta / Stefanazzi, Luisina",
+    "p2": "Correa, Mónica / Wunderlich, Jaqueline",
+    "res": "6/4 5/7 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "013001-D6-58",
+    "cat": "Damas 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "22:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Avila, Karina / Recofsky, Clara",
+    "p2": "Ahumada, Marina / Tartara, María",
+    "res": "7/6 3/6 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "013001-D6-59",
+    "cat": "Damas 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-07",
+    "hora": "22:00",
+    "sede": "ChezClub | Padel y Tenis",
+    "estado": "Finalizado",
+    "p1": "Irigoin, Nazarena / Klink, Natalia",
+    "p2": "Berrueta, Eugenia / Corral, Ana B",
+    "res": "7/6 3/6 6/3",
+    "gan": 1
+   }
+  ],
+  "dibujada": true
  }
 ]

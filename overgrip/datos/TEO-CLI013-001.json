@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-08 00:08",
+"actualizado": "2026-12-08 08:08",
 "cruces": {
 "013001-D2-57": {
 "cat": "Damas 2da",
@@ -304,13 +304,13 @@
 "013001-D4-57": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Lindon, Belen / Otamendi, Florencia",
 "p2": "Chevel, Micaela / Espinoza, Micaela",
-"res": "",
+"res": "6/4 4/6 7/5",
 "sede": "Padel & Social"
 },
 "013001-D4-58": {
@@ -328,13 +328,13 @@
 "013001-D4-59": {
 "cat": "Damas 4ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Haritchelhar, Mariana / Pérez, Estefania",
 "p2": "Haunold, Viviana / Moro, Noelia",
-"res": "",
+"res": "3/6 6/2 6/3",
 "sede": "Padel & Social"
 },
 "013001-D4-60": {
@@ -356,7 +356,7 @@
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Chevel, Micaela / Espinoza, Micaela",
 "p2": "Chico, Sol / Martínez, Abigail",
 "res": "",
 "sede": "Padel & Social"
@@ -368,7 +368,7 @@
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Haunold, Viviana / Moro, Noelia",
 "p2": "Belleggia, Marianela / Ferrero, Paola",
 "res": "",
 "sede": "Padel & Social"
@@ -808,37 +808,37 @@
 "013001-D6-57": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Minor, Marta / Stefanazzi, Luisina",
 "p2": "Correa, Mónica / Wunderlich, Jaqueline",
-"res": "",
+"res": "6/4 5/7 6/3",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-58": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Avila, Karina / Recofsky, Clara",
 "p2": "Ahumada, Marina / Tartara, María",
-"res": "",
+"res": "7/6 3/6 6/3",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-59": {
 "cat": "Damas 6ta",
 "dia": "2026-12-07",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Cuartos de Final",
 "p1": "Irigoin, Nazarena / Klink, Natalia",
 "p2": "Berrueta, Eugenia / Corral, Ana B",
-"res": "",
+"res": "7/6 3/6 6/3",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D6-60": {
@@ -860,8 +860,8 @@
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
-"p1": "",
-"p2": "",
+"p1": "Minor, Marta / Stefanazzi, Luisina",
+"p2": "Ahumada, Marina / Tartara, María",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
@@ -872,7 +872,7 @@
 "gan": null,
 "hora": "10:30",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Irigoin, Nazarena / Klink, Natalia",
 "p2": "Fanzi, Magali / Pisacco, Jorgelina",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
@@ -1072,13 +1072,13 @@
 "013001-D7-58": {
 "cat": "Damas 7ma",
 "dia": "2026-12-07",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:45",
 "inst": "Cuartos de Final",
 "p1": "Bonomo, Milagros / Gerbruers, Maribel",
 "p2": "Christensen, Cecilia / Salomon, Luciana",
-"res": "",
+"res": "7/6 3/6 6/4",
 "sede": "ChezClub | Padel y Tenis"
 },
 "013001-D7-59": {
@@ -1113,7 +1113,7 @@
 "hora": "09:00",
 "inst": "Semifinal",
 "p1": "Peña, Martina / Sorensen, Lara",
-"p2": "",
+"p2": "Bonomo, Milagros / Gerbruers, Maribel",
 "res": "",
 "sede": "ChezClub | Padel y Tenis"
 },
