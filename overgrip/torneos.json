@@ -208,9 +208,9 @@
    "Damas 7ma",
    "Damas 8va"
   ],
-  "estado": "En Curso",
+  "estado": "Finalizado",
   "auto": true,
-  "activo": true,
+  "activo": false,
   "alta": "2026-11-01",
   "fondos": {
    "azul": "fondo-13-reflejos.jpg",
@@ -351,7 +351,7 @@
   "categorias": [],
   "estado": "En Curso",
   "auto": true,
-  "activo": true,
+  "activo": false,
   "alta": "2026-11-15",
   "fondos": {
    "azul": "fondo-10-tunel.jpg",
