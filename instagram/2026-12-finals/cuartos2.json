@@ -1,0 +1,11 @@
+{"franja": "Finals Barcelona", "bajada": "Viernes · cuartos",
+ "titulo": "Sábado de <span class=gold>argentinos</span>",
+ "bloques": [
+  {"rama": "Caballeros", "tema": "azul", "resumen": "2 a semis", "nota": "volvió Galán",
+   "partidos": [{"g": "Augsburger / Lebrón", "p": "Arce / Tello", "s": "6/4 7/6", "et": "Cuartos"},
+                {"g": "Chingotto / Galán", "p": "Alfonso / Libaak", "s": "6/0 6/2", "et": "Cuartos"}]},
+  {"rama": "Damas", "tema": "rosa", "resumen": "Jensen a semis", "nota": "batacazo",
+   "partidos": [{"g": "Jensen / Icardo", "p": "Sánchez / Ustero", "s": "6/4 3/6 6/4", "et": "Cuartos"}]}
+ ],
+ "dato": "Jensen e Icardo habían perdido <b>5 de 6</b> cruces del año con Sánchez y Ustero: esta vez ganaron en casi 2 h 30. Sábado de semis: <b>Tapia vs Stupaczuk</b> y <b>Augsburger vs Chingotto</b>.",
+ "cred": "Sábado: semis · Seguí las Finals con <b>@surpadelstore</b>"}
