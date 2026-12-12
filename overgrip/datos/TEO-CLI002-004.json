@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 17:08",
+"actualizado": "2026-12-12 17:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -835,13 +835,13 @@
 "002004-C6-E1": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:00",
 "inst": "Zona",
 "p1": "Bulazio, Mario / García, Gustavo Gabriel",
 "p2": "Ortega, Ariel / Puliti, Leonel",
-"res": "",
+"res": "6/1 6/1",
 "sede": "Estación Norte",
 "zona": "E"
 },
