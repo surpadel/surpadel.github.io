@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 18:38",
+"actualizado": "2026-12-12 19:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -8,7 +8,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Altamirano, Carlos Eugenio / Raggio, Alejandro César",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -44,7 +44,7 @@
 "gan": null,
 "hora": "10:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Cairo, Juan Cruz / De Rose, Mariano Federico",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -356,7 +356,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Arranz, Paula / Novoa, Miriam",
 "p2": "Insaurralde, Patricia / Pihuala, María",
 "res": "",
 "sede": "Estación Norte"
@@ -368,7 +368,7 @@
 "gan": null,
 "hora": "13:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Rodríguez, Alejandra Valeria / Silva, Mia Agustina",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -404,7 +404,7 @@
 "gan": null,
 "hora": "13:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Altamirano, Cynthia / Gago, Natalin",
 "p2": "Actis, Rocío / Vega, Ana",
 "res": "",
 "sede": "Estación Norte"
@@ -536,13 +536,13 @@
 "002004-C4+40-A2": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Cairo, Juan Cruz / De Rose, Mariano Federico",
 "p2": "Altamirano, Carlos Eugenio / Raggio, Alejandro César",
-"res": "",
+"res": "6/2 7/5",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -861,13 +861,13 @@
 "002004-C6-E3": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Ortega, Ariel / Puliti, Leonel",
 "p2": "Mansilla, Jonatan / Mendivil, Maximiliano",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Estación Norte",
 "zona": "E"
 },
@@ -891,7 +891,7 @@
 "gan": null,
 "hora": "19:00",
 "inst": "Zona",
-"p1": "Centurion, Eloy / Rodríguez, Néstor",
+"p1": "Guglielmino, Luis Alberto / Rodríguez, Néstor",
 "p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
 "res": "",
 "sede": "Estación Norte",
@@ -1199,13 +1199,13 @@
 "002004-D6-A4": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Zona",
 "p1": "Altamirano, Cynthia / Gago, Natalin",
 "p2": "Armelini, Andrea Soledad / Fernández, Luciana",
-"res": "",
+"res": "6/4 7/5",
 "sede": "Estación Norte",
 "zona": "A"
 },
