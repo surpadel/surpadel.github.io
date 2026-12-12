@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 17:38",
+"actualizado": "2026-12-12 18:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -225,7 +225,7 @@
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Lucero, Facundo / Murace, Ezequiel",
-"p2": "",
+"p2": "Etcheveste, Roberto / Vicente, Diego",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -237,7 +237,7 @@
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Gomez, Jonathan / Penayo, Matias",
-"p2": "",
+"p2": "Bidondo Burgois, Augusto / Griguoli, Justo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -744,13 +744,13 @@
 "002004-C6-B3": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:00",
 "inst": "Zona",
 "p1": "Madril, Gabriel / Madril, Elías",
 "p2": "Castro, Gaston / Flores, Agustin",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -891,7 +891,7 @@
 "gan": null,
 "hora": "19:00",
 "inst": "Zona",
-"p1": "Artuzamunoa, Franco / Rodríguez, Néstor",
+"p1": "Centurion, Eloy / Rodríguez, Néstor",
 "p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
 "res": "",
 "sede": "Estación Norte",
@@ -1004,13 +1004,13 @@
 "002004-C7-D1": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Zona",
 "p1": "Etcheveste, Roberto / Vicente, Diego",
 "p2": "Chaures, Thomas / Pais, Juan Ignacio",
-"res": "",
+"res": "6/0 6/1",
 "sede": "Estación Norte",
 "zona": "D"
 },
@@ -1043,13 +1043,13 @@
 "002004-D5-A1": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:00",
 "inst": "Zona",
 "p1": "González, Cintia / Roberto, María Belen",
 "p2": "Soria, Lorena Noelia / Tomiello, Daiana",
-"res": "",
+"res": "6/4 6/4",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -1251,13 +1251,13 @@
 "002004-D6-C1": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Zona",
 "p1": "Calvi, Erika / Jairo, Siri",
 "p2": "Lozada, Karina / Villalba, Marcela",
-"res": "",
+"res": "6/1 6/4",
 "sede": "Estación Norte",
 "zona": "C"
 },
@@ -1433,13 +1433,13 @@
 "002004-D7-C2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "15:00",
 "inst": "Zona",
 "p1": "Cataldi, María Jimena / Ferreyra, Claudia",
 "p2": "Bianchi, María Alejandra / Lucia, María Soledad",
-"res": "",
+"res": "6/3 6/1",
 "sede": "Estación Norte",
 "zona": "C"
 },
