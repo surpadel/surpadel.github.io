@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 18:08",
+"actualizado": "2026-12-12 18:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -653,13 +653,13 @@
 "002004-C4+40-D2": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Zona",
 "p1": "Barnasthpol, Christian / Marioni, Leonardo",
 "p2": "Meilicke Cabrera, Leonardo Antonio / Nicasio, Carlos Alberto",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte",
 "zona": "D"
 },
@@ -1147,13 +1147,13 @@
 "002004-D5-C3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Zona",
 "p1": "Gómez Sabbatini, Camila / Movia, María Belen",
 "p2": "Roccuzzo, María Belén / Spina, Julieta",
-"res": "",
+"res": "6/4 2/6 11/5",
 "sede": "Estación Norte",
 "zona": "C"
 },
@@ -1186,13 +1186,13 @@
 "002004-D6-A3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Zona",
 "p1": "Rodríguez, Alejandra Valeria / Silva, Mia Agustina",
 "p2": "Arranz, Paula / Novoa, Miriam",
-"res": "",
+"res": "6/3 0/6 11/7",
 "sede": "Estación Norte",
 "zona": "A"
 },
