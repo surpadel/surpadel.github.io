@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 19:08",
+"actualizado": "2026-12-12 19:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -42,7 +42,7 @@
 "dia": "2026-12-13",
 "estado": "Programado",
 "gan": null,
-"hora": "10:00",
+"hora": "12:00",
 "inst": "Cuartos de Final",
 "p1": "Cairo, Juan Cruz / De Rose, Mariano Federico",
 "p2": "",
@@ -356,7 +356,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Octavos de Final",
-"p1": "Arranz, Paula / Novoa, Miriam",
+"p1": "Altamirano, Cynthia / Gago, Natalin",
 "p2": "Insaurralde, Patricia / Pihuala, María",
 "res": "",
 "sede": "Estación Norte"
@@ -404,7 +404,7 @@
 "gan": null,
 "hora": "13:00",
 "inst": "Cuartos de Final",
-"p1": "Altamirano, Cynthia / Gago, Natalin",
+"p1": "Arranz, Paula / Novoa, Miriam",
 "p2": "Actis, Rocío / Vega, Ana",
 "res": "",
 "sede": "Estación Norte"
@@ -1166,7 +1166,7 @@
 "inst": "Zona",
 "p1": "Rodríguez, Alejandra Valeria / Silva, Mia Agustina",
 "p2": "Altamirano, Cynthia / Gago, Natalin",
-"res": "6/3 1/6 11/9",
+"res": "6/3 1/6 11/7",
 "sede": "Estación Norte",
 "zona": "A"
 },
