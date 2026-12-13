@@ -2096,5 +2096,40 @@
     "gan": 2
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 19:08",
+  "partidos": [
+   {
+    "codigo": "002004-C4+40-64",
+    "cat": "Caballeros 4ta +40",
+    "inst": "Final",
+    "dia": "2026-12-13",
+    "hora": "17:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Barnasthpol, Christian / Marioni, Leonardo",
+    "p2": "Carra, Jerónimo / Zubiría, Pablo",
+    "res": "6/4 6/4",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-D6-62",
+    "cat": "Damas 6ta",
+    "inst": "Semifinal",
+    "dia": "2026-12-13",
+    "hora": "17:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Domínguez, Mariela Inés / Pelli, Agostina",
+    "p2": "Arranz, Paula / Novoa, Miriam",
+    "res": "6/1 5/7 11/5",
+    "gan": 2
+   }
+  ],
+  "hechos": [
+   "002004-C4+40-64"
+  ]
  }
 ]

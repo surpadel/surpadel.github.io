@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 18:38",
+"actualizado": "2026-12-13 19:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -76,13 +76,13 @@
 "002004-C4+40-64": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Final",
 "p1": "Barnasthpol, Christian / Marioni, Leonardo",
 "p2": "Carra, Jerónimo / Zubiría, Pablo",
-"res": "",
+"res": "6/4 6/4",
 "sede": "Estación Norte"
 },
 "002004-C6-50": {
@@ -424,13 +424,13 @@
 "002004-D6-62": {
 "cat": "Damas 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Semifinal",
 "p1": "Domínguez, Mariela Inés / Pelli, Agostina",
 "p2": "Arranz, Paula / Novoa, Miriam",
-"res": "",
+"res": "6/1 5/7 11/5",
 "sede": "Estación Norte"
 },
 "002004-D6-64": {
@@ -441,7 +441,7 @@
 "hora": "19:00",
 "inst": "Final",
 "p1": "Calvi, Erika / Jairo, Siri",
-"p2": "",
+"p2": "Arranz, Paula / Novoa, Miriam",
 "res": "",
 "sede": "Estación Norte"
 },
