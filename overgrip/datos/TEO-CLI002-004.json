@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 21:38",
+"actualizado": "2026-12-12 22:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -874,26 +874,26 @@
 "002004-C7-A1": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Cabillon, Luis Pablo / Pantaleo, Facundo",
 "p2": "Kobla, Hernán / Sarrailh, Alejandro",
-"res": "",
+"res": "6/2 7/5",
 "sede": "Estación Norte",
 "zona": "A"
 },
 "002004-C7-A2": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Guglielmino, Luis Alberto / Rodríguez, Néstor",
 "p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
-"res": "",
+"res": "7/6 4/6 11/8",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -904,8 +904,8 @@
 "gan": null,
 "hora": "21:00",
 "inst": "Zona",
-"p1": "",
-"p2": "",
+"p1": "Kobla, Hernán / Sarrailh, Alejandro",
+"p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
 "res": "",
 "sede": "Estación Norte",
 "zona": "A"
@@ -917,8 +917,8 @@
 "gan": null,
 "hora": "21:00",
 "inst": "Zona",
-"p1": "",
-"p2": "",
+"p1": "Cabillon, Luis Pablo / Pantaleo, Facundo",
+"p2": "Guglielmino, Luis Alberto / Rodríguez, Néstor",
 "res": "",
 "sede": "Estación Norte",
 "zona": "A"
@@ -1316,13 +1316,13 @@
 "002004-D6-D3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Barrios, Natalia / Torales, Mariana",
 "p2": "Díaz Colodrero, Camila / Saldivia, Soledad",
-"res": "",
+"res": "7/5 6/1",
 "sede": "Estación Norte",
 "zona": "D"
 },
