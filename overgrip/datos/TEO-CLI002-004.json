@@ -1,16 +1,16 @@
 {
-"actualizado": "2026-12-13 08:08",
+"actualizado": "2026-12-13 10:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Cuartos de Final",
 "p1": "Altamirano, Carlos Eugenio / Raggio, Alejandro César",
 "p2": "Chiodini, Luciano / Soria, Gustavo",
-"res": "",
+"res": "4/6 6/4 11/8",
 "sede": "Estación Norte"
 },
 "002004-C4+40-58": {
@@ -56,7 +56,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Altamirano, Carlos Eugenio / Raggio, Alejandro César",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -88,25 +88,25 @@
 "002004-C6-50": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "09:00",
 "inst": "Octavos de Final",
 "p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Foppiani, Gustavo / Marchini, Martín",
-"res": "",
+"res": "1/6 6/3 11/5",
 "sede": "Estación Norte"
 },
 "002004-C6-55": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "Octavos de Final",
 "p1": "Martínez Buzzoni, Gonzalo / Ozuna, Gabriel",
 "p2": "Castelli, Germán / Pastor, Emmanuel Matías",
-"res": "",
+"res": "7/6 4/6 11/8",
 "sede": "Estación Norte"
 },
 "002004-C6-57": {
@@ -117,7 +117,7 @@
 "hora": "13:00",
 "inst": "Cuartos de Final",
 "p1": "Díaz, Martino / Lattaro, Guido",
-"p2": "",
+"p2": "García, Sebastián / Hernández, Facundo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -152,7 +152,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Castelli, Germán / Pastor, Emmanuel Matías",
 "p2": "Castro, Gaston / Flores, Agustin",
 "res": "",
 "sede": "Estación Norte"
@@ -196,13 +196,13 @@
 "002004-C7-50": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "Octavos de Final",
 "p1": "Guglielmino, Luis Alberto / Rodríguez, Néstor",
 "p2": "Crotti, Alfredo / Juárez, Gabriel",
-"res": "",
+"res": "7/5 6/3",
 "sede": "Estación Norte"
 },
 "002004-C7-57": {
@@ -213,7 +213,7 @@
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Kobla, Hernán / Sarrailh, Alejandro",
-"p2": "",
+"p2": "Crotti, Alfredo / Juárez, Gabriel",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -352,13 +352,13 @@
 "002004-D6-50": {
 "cat": "Damas 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "09:00",
 "inst": "Octavos de Final",
 "p1": "Altamirano, Cynthia / Gago, Natalin",
 "p2": "Insaurralde, Patricia / Pihuala, María",
-"res": "",
+"res": "6/1 3/6 11/3",
 "sede": "Estación Norte"
 },
 "002004-D6-57": {
@@ -369,7 +369,7 @@
 "hora": "13:00",
 "inst": "Cuartos de Final",
 "p1": "Rodríguez, Alejandra Valeria / Silva, Mia Agustina",
-"p2": "",
+"p2": "Insaurralde, Patricia / Pihuala, María",
 "res": "",
 "sede": "Estación Norte"
 },
