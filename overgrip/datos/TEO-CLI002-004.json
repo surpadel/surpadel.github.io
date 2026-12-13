@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 12:38",
+"actualizado": "2026-12-13 13:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -40,13 +40,13 @@
 "002004-C4+40-60": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "12:00",
 "inst": "Cuartos de Final",
 "p1": "Cairo, Juan Cruz / De Rose, Mariano Federico",
 "p2": "Carra, Jerónimo / Zubiría, Pablo",
-"res": "",
+"res": "6/1 6/3",
 "sede": "Estación Norte"
 },
 "002004-C4+40-61": {
@@ -69,7 +69,7 @@
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Chijlis, Germán / Piñero, Sebastián",
-"p2": "",
+"p2": "Carra, Jerónimo / Zubiría, Pablo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -472,13 +472,13 @@
 "002004-D7-60": {
 "cat": "Damas 7ma",
 "dia": "2026-12-13",
-"estado": "En curso",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Bellavita, Debora / Crignola, Analía",
 "p2": "Monasterio, Paula / Monzón, Alicia",
-"res": "",
+"res": "6/4 6/1",
 "sede": "Estación Norte"
 },
 "002004-D7-61": {
@@ -501,7 +501,7 @@
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Bianchi, María Alejandra / Lucia, María Soledad",
-"p2": "",
+"p2": "Bellavita, Debora / Crignola, Analía",
 "res": "",
 "sede": "Estación Norte"
 },

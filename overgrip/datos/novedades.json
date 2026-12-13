@@ -2912,5 +2912,37 @@
     "gan": 1
    }
   ]
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 13:08",
+  "partidos": [
+   {
+    "codigo": "002004-D7-60",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "11:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Bellavita, Debora / Crignola, Analía",
+    "p2": "Monasterio, Paula / Monzón, Alicia",
+    "res": "6/4 6/1",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-C4+40-60",
+    "cat": "Caballeros 4ta +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "12:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Cairo, Juan Cruz / De Rose, Mariano Federico",
+    "p2": "Carra, Jerónimo / Zubiría, Pablo",
+    "res": "6/1 6/3",
+    "gan": 2
+   }
+  ]
  }
 ]
