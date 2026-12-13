@@ -2131,5 +2131,25 @@
   "hechos": [
    "002004-C4+40-64"
   ]
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 19:38",
+  "partidos": [
+   {
+    "codigo": "002004-D7-64",
+    "cat": "Damas 7ma",
+    "inst": "Final",
+    "dia": "2026-12-13",
+    "hora": "16:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Cataldi, María Jimena / Ferreyra, Claudia",
+    "p2": "Bianchi, María Alejandra / Lucia, María Soledad",
+    "res": "3/6 6/4 11/7",
+    "gan": 2
+   }
+  ],
+  "dibujada": true
  }
 ]
