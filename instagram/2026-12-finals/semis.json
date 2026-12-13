@@ -1,0 +1,11 @@
+{"franja": "Finals Barcelona", "bajada": "Sábado · semifinales",
+ "titulo": "Final con <span class=gold>sello argentino</span>",
+ "bloques": [
+  {"rama": "Caballeros", "tema": "azul", "resumen": "2 a la final", "nota": "remontada",
+   "partidos": [{"g": "Tapia / Coello", "p": "Stupaczuk / Sanz", "s": "7/5 3/6 7/5", "et": "Semis"},
+                {"g": "Augsburger / Lebrón", "p": "Chingotto / Galán", "s": "4/6 6/4 6/2", "et": "Semis"}]},
+  {"rama": "Damas", "tema": "rosa", "resumen": "Jensen afuera", "nota": "final española",
+   "partidos": [{"g": "Fernández / Calvo", "p": "Jensen / Icardo", "s": "6/3 6/3", "et": "Semis"}]}
+ ],
+ "dato": "Tapia y Coello salvaron <b>3 bolas de partido</b> ante Stupaczuk y Sanz. El domingo, <b>Tapia vs Augsburger</b>: el campeón de las Finals tiene <b>argentino seguro</b>.",
+ "cred": "Domingo: final · Seguí las Finals con <b>@surpadelstore</b>"}
