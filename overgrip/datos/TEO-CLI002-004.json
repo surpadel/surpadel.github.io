@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 17:38",
+"actualizado": "2026-12-13 18:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -412,13 +412,13 @@
 "002004-D6-61": {
 "cat": "Damas 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Semifinal",
 "p1": "Insaurralde, Patricia / Pihuala, María",
 "p2": "Calvi, Erika / Jairo, Siri",
-"res": "",
+"res": "6/3 6/2",
 "sede": "Estación Norte"
 },
 "002004-D6-62": {
@@ -440,7 +440,7 @@
 "gan": null,
 "hora": "19:00",
 "inst": "Final",
-"p1": "",
+"p1": "Calvi, Erika / Jairo, Siri",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
