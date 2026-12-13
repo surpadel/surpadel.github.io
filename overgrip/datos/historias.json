@@ -4556,5 +4556,21 @@
   "en_buffer": "6b1ea0022efac0defc1d392a",
   "modo": "auto",
   "publicada_en": "2026-12-13 10:39"
+ },
+ {
+  "creada": "2026-12-13 11:38",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Cuartos de Final",
+  "organiza": "animalpadelok",
+  "codigos": {
+   "002004-C4+40-57": "4/6 6/4 11/8",
+   "002004-C4+40-58": "3/6 6/0 11/6",
+   "002004-C4+40-59": "6/1 6/3"
+  },
+  "archivo": "TEO-CLI002-004/cuartos-azul-1213-1138-1.png",
+  "grupo": "TEO-CLI002-004|Cuartos de Final|azul|2026-12-13",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/cuartos-azul-1213-1138-1.png",
+  "alt": "Cuartos: Caballeros 4ta +40, ganaron Altamirano C. / Raggio A. 4/6 6/4 11/8; Caballeros 4ta +40, ganaron Barnasthpol C. / Marioni L. 3/6 6/0 11/6; Caballeros 4ta +40, ganaron Chijlis G. / Piñero S. 6/1 6/3",
+  "publicada": false
  }
 ]

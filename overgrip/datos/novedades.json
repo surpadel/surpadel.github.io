@@ -2837,11 +2837,68 @@
     "gan": 2
    }
   ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 11:38",
+  "partidos": [
+   {
+    "codigo": "002004-C4+40-58",
+    "cat": "Caballeros 4ta +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "10:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "López, Rodrigo Fidel / Pane, Diego",
+    "p2": "Barnasthpol, Christian / Marioni, Leonardo",
+    "res": "3/6 6/0 11/6",
+    "gan": 2
+   },
+   {
+    "codigo": "002004-C4+40-59",
+    "cat": "Caballeros 4ta +40",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "10:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Chijlis, Germán / Piñero, Sebastián",
+    "p2": "Meilicke Cabrera, Leonardo Antonio / Nicasio, Carlos Alberto",
+    "res": "6/1 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-D5-58",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "10:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Genta, Vanesa / Uriarte, Claudia",
+    "p2": "Roccuzzo, María Belén / Spina, Julieta",
+    "res": "6/3 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "002004-D5-59",
+    "cat": "Damas 5ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "10:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Gómez Sabbatini, Camila / Movia, María Belen",
+    "p2": "González, Cintia / Roberto, María Belen",
+    "res": "6/1 6/0",
+    "gan": 1
+   }
+  ],
   "hechos": [
-   "002004-C6-50",
-   "002004-C6-55",
-   "002004-C7-50",
-   "002004-D6-50"
+   "002004-C4+40-58",
+   "002004-C4+40-59"
   ]
  }
 ]

@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 10:38",
+"actualizado": "2026-12-13 11:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -16,25 +16,25 @@
 "002004-C4+40-58": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "López, Rodrigo Fidel / Pane, Diego",
 "p2": "Barnasthpol, Christian / Marioni, Leonardo",
-"res": "",
+"res": "3/6 6/0 11/6",
 "sede": "Estación Norte"
 },
 "002004-C4+40-59": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "Chijlis, Germán / Piñero, Sebastián",
 "p2": "Meilicke Cabrera, Leonardo Antonio / Nicasio, Carlos Alberto",
-"res": "",
+"res": "6/1 6/3",
 "sede": "Estación Norte"
 },
 "002004-C4+40-60": {
@@ -57,7 +57,7 @@
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Altamirano, Carlos Eugenio / Raggio, Alejandro César",
-"p2": "",
+"p2": "Barnasthpol, Christian / Marioni, Leonardo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -68,7 +68,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Chijlis, Germán / Piñero, Sebastián",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -292,25 +292,25 @@
 "002004-D5-58": {
 "cat": "Damas 5ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "Genta, Vanesa / Uriarte, Claudia",
 "p2": "Roccuzzo, María Belén / Spina, Julieta",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Estación Norte"
 },
 "002004-D5-59": {
 "cat": "Damas 5ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "Gómez Sabbatini, Camila / Movia, María Belen",
 "p2": "González, Cintia / Roberto, María Belen",
-"res": "",
+"res": "6/1 6/0",
 "sede": "Estación Norte"
 },
 "002004-D5-61": {
@@ -321,7 +321,7 @@
 "hora": "17:00",
 "inst": "Semifinal",
 "p1": "Soria, Lorena Noelia / Tomiello, Daiana",
-"p2": "",
+"p2": "Roccuzzo, María Belén / Spina, Julieta",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -332,7 +332,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Gómez Sabbatini, Camila / Movia, María Belen",
 "p2": "González, Emilia / Nuez, Tania Anahí",
 "res": "",
 "sede": "Estación Norte"
@@ -472,7 +472,7 @@
 "002004-D7-60": {
 "cat": "Damas 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
+"estado": "En curso",
 "gan": null,
 "hora": "11:00",
 "inst": "Cuartos de Final",
