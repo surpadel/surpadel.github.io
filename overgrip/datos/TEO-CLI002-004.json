@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 00:08",
+"actualizado": "2026-12-13 08:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -21,7 +21,7 @@
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "López, Rodrigo Fidel / Pane, Diego",
-"p2": "",
+"p2": "Barnasthpol, Christian / Marioni, Leonardo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -33,7 +33,7 @@
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "Chijlis, Germán / Piñero, Sebastián",
-"p2": "",
+"p2": "Meilicke Cabrera, Leonardo Antonio / Nicasio, Carlos Alberto",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -200,7 +200,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "Guglielmino, Luis Alberto / Rodríguez, Néstor",
 "p2": "Crotti, Alfredo / Juárez, Gabriel",
 "res": "",
 "sede": "Estación Norte"
@@ -212,7 +212,7 @@
 "gan": null,
 "hora": "16:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Kobla, Hernán / Sarrailh, Alejandro",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -248,7 +248,7 @@
 "gan": null,
 "hora": "16:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
 "p2": "Quarteroni, Luciano / Silka, Mauricio",
 "res": "",
 "sede": "Estación Norte"
@@ -452,7 +452,7 @@
 "gan": null,
 "hora": "11:00",
 "inst": "Cuartos de Final",
-"p1": "Monasterio, Paula / Monzón, Alicia",
+"p1": "Balceda, María / Ortiz Ibero, Leandra",
 "p2": "Cataldi, María Jimena / Ferreyra, Claudia",
 "res": "",
 "sede": "Estación Norte"
@@ -477,7 +477,7 @@
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Bellavita, Debora / Crignola, Analía",
-"p2": "Balceda, María / Ortiz Ibero, Leandra",
+"p2": "Monasterio, Paula / Monzón, Alicia",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -666,13 +666,13 @@
 "002004-C4+40-D3": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Gerbai, Miguel / Santillan, Alejandro",
 "p2": "Meilicke Cabrera, Leonardo Antonio / Nicasio, Carlos Alberto",
-"res": "",
+"res": "6/4 6/4",
 "sede": "Estación Norte",
 "zona": "D"
 },
@@ -900,13 +900,13 @@
 "002004-C7-A3": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "21:00",
 "inst": "Zona",
 "p1": "Kobla, Hernán / Sarrailh, Alejandro",
 "p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
-"res": "",
+"res": "2/6 6/3 11/7",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -1395,7 +1395,7 @@
 "cat": "Damas 7ma",
 "dia": "2026-12-12",
 "estado": "Finalizado",
-"gan": 2,
+"gan": 1,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Monasterio, Paula / Monzón, Alicia",
