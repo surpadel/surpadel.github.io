@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 11:38",
+"actualizado": "2026-12-13 12:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -388,13 +388,13 @@
 "002004-D6-59": {
 "cat": "Damas 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Domínguez, Mariela Inés / Pelli, Agostina",
 "p2": "Díaz Colodrero, Camila / Saldivia, Soledad",
-"res": "",
+"res": "6/0 6/3",
 "sede": "Estación Norte"
 },
 "002004-D6-60": {
@@ -428,7 +428,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Domínguez, Mariela Inés / Pelli, Agostina",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -460,13 +460,13 @@
 "002004-D7-59": {
 "cat": "Damas 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Bianchi, María Alejandra / Lucia, María Soledad",
 "p2": "Cianciosi, Eleonora / Viscovig, María Lujan",
-"res": "",
+"res": "6/1 6/0",
 "sede": "Estación Norte"
 },
 "002004-D7-60": {
@@ -500,7 +500,7 @@
 "gan": null,
 "hora": "14:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Bianchi, María Alejandra / Lucia, María Soledad",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
