@@ -1,196 +1,5 @@
 [
  {
-  "torneo": "SL-grand-master-alpha-padel-2026",
-  "hora": "2026-12-06 19:37",
-  "partidos": [
-   {
-    "codigo": "SL8-C7-3400",
-    "cat": "Caballeros 7ma",
-    "dia": "2026-12-06",
-    "hora": "16:15",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Rueda, Matias / Soto, Lucas",
-    "p2": "Humberto Loto, Ángel / Colosi, Santino",
-    "res": "6/2 6/3",
-    "gan": 2,
-    "inst": "Semifinal"
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "SL-grand-master-alpha-padel-2026",
-  "hora": "2026-12-06 22:07",
-  "partidos": [
-   {
-    "codigo": "SL8-C6-3387",
-    "cat": "Caballeros 6ta",
-    "dia": "2026-12-06",
-    "hora": "18:45",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Taruschio, Mateo / Massola, Alvaro",
-    "p2": "Becker, Pablo / Damico, Luciano",
-    "res": "4/6 7/5 7/5",
-    "gan": 1,
-    "inst": "Final"
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI013-001",
-  "hora": "2026-12-07 10:07",
-  "partidos": [
-   {
-    "codigo": "013001-D5-38",
-    "cat": "Damas 5ta",
-    "inst": "16avos",
-    "dia": "2026-12-07",
-    "hora": "09:00",
-    "sede": "Padel & Social",
-    "estado": "Finalizado",
-    "p1": "González Bracciale, Celeste / Ulivi, Sabrina",
-    "p2": "Astesano, Magali / Salvado, Alesia",
-    "res": "6/1 6/2",
-    "gan": 2
-   },
-   {
-    "codigo": "013001-D5-47",
-    "cat": "Damas 5ta",
-    "inst": "16avos",
-    "dia": "2026-12-07",
-    "hora": "09:00",
-    "sede": "Padel & Social",
-    "estado": "Finalizado",
-    "p1": "Lujan, María José / Tripodi, Paula",
-    "p2": "Soule Canau, Inés / Vincent, Valeria",
-    "res": "6/0 6/1",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "TEO-CLI013-001",
-  "hora": "2026-12-07 10:38",
-  "partidos": [
-   {
-    "codigo": "013001-D6-47",
-    "cat": "Damas 6ta",
-    "inst": "16avos",
-    "dia": "2026-12-07",
-    "hora": "09:00",
-    "sede": "ChezClub | Padel y Tenis",
-    "estado": "Finalizado",
-    "p1": "Fantasia, Rocio / Smoulenar, Marisol",
-    "p2": "Fanzi, Magali / Pisacco, Jorgelina",
-    "res": "6/3 6/2",
-    "gan": 2
-   },
-   {
-    "codigo": "013001-D8-59",
-    "cat": "Damas 8va",
-    "inst": "Cuartos de Final",
-    "dia": "2026-12-07",
-    "hora": "09:00",
-    "sede": "Sanset Padel",
-    "estado": "Finalizado",
-    "p1": "Rodríguez Altuna, Emma / Zubiri, Josefina",
-    "p2": "Leon López, Brisa / Palmieri, Ornela",
-    "res": "6/4 6/4",
-    "gan": 1
-   }
-  ],
-  "dibujada": true
- },
- {
-  "torneo": "SL-grand-master-alpha-padel-2026",
-  "hora": "2026-12-07 10:38",
-  "partidos": [
-   {
-    "codigo": "SL8-C3-3340",
-    "cat": "Caballeros 3ra",
-    "dia": "2026-12-06",
-    "hora": "16:15",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Maldonado, Bruno / Zevola, Marco",
-    "p2": "Llorens, Juan Ignacio / Malacalza, Luca",
-    "res": "6/1 6/3",
-    "gan": 1,
-    "inst": "Semifinal"
-   },
-   {
-    "codigo": "SL8-C3-3341",
-    "cat": "Caballeros 3ra",
-    "dia": "2026-12-06",
-    "hora": "16:15",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Mckormack, Pablo / Labria, Mariano",
-    "p2": "Ligorria, Gaston / Sharry, Bruno",
-    "res": "6/4 6/4",
-    "gan": 2,
-    "inst": "Semifinal"
-   },
-   {
-    "codigo": "SL8-C5-3371",
-    "cat": "Caballeros 5ta",
-    "dia": "2026-12-06",
-    "hora": "15:00",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Calcena, Pol / García Mutto, Ezequiel",
-    "p2": "Pedone, Matias / Sanchez, Nicolas",
-    "res": "6/3 6/4",
-    "gan": 2,
-    "inst": "Semifinal"
-   },
-   {
-    "codigo": "SL8-V5+45-3433",
-    "cat": "Caballeros 5ta VETERANOS_45",
-    "dia": "2026-12-06",
-    "hora": "13:45",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Bautista, Renee / De Rose, Mariano",
-    "p2": "Edgardo Gural, Esteban / Burgos, Martin",
-    "res": "6/4 2/6 7/6",
-    "gan": 1,
-    "inst": "Semifinal"
-   },
-   {
-    "codigo": "SL8-V5+45-3434",
-    "cat": "Caballeros 5ta VETERANOS_45",
-    "dia": "2026-12-06",
-    "hora": "13:45",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Oliverio, Victor / Quattrochi, Luciano",
-    "p2": "Pane, Diego / Erceg, Gustavo",
-    "res": "7/6 7/5",
-    "gan": 1,
-    "inst": "Semifinal"
-   },
-   {
-    "codigo": "SL8-V6+55-3457",
-    "cat": "Caballeros 6ta VETERANOS_55",
-    "dia": "2026-12-06",
-    "hora": "15:00",
-    "sede": "",
-    "estado": "Finalizado",
-    "p1": "Pagano, Abel / Scorcelli, Guillermo",
-    "p2": "Marchini, Martin / Arias, Jorge",
-    "res": "6/1 6/4",
-    "gan": 1,
-    "inst": "Final"
-   }
-  ],
-  "dibujada": true
- },
- {
   "torneo": "TEO-CLI013-001",
   "hora": "2026-12-07 11:08",
   "partidos": [
@@ -2251,6 +2060,65 @@
     "p1": "Bianchi, María Alejandra / Lucia, María Soledad",
     "p2": "Bellavita, Debora / Crignola, Analía",
     "res": "6/3 6/2",
+    "gan": 1
+   }
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 17:38",
+  "partidos": [
+   {
+    "codigo": "002004-C7-57",
+    "cat": "Caballeros 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "16:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Kobla, Hernán / Sarrailh, Alejandro",
+    "p2": "Crotti, Alfredo / Juárez, Gabriel",
+    "res": "6/4 3/6 15/13",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-C7-58",
+    "cat": "Caballeros 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "16:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Lucero, Facundo / Murace, Ezequiel",
+    "p2": "Etcheveste, Roberto / Vicente, Diego",
+    "res": "6/2 6/2",
+    "gan": 2
+   },
+   {
+    "codigo": "002004-C7-59",
+    "cat": "Caballeros 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "16:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Gomez, Jonathan / Penayo, Matias",
+    "p2": "Bidondo Burgois, Augusto / Griguoli, Justo",
+    "res": "6/4 6/3",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-C7-60",
+    "cat": "Caballeros 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "16:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
+    "p2": "Quarteroni, Luciano / Silka, Mauricio",
+    "res": "7/6 6/3",
     "gan": 1
    }
   ],

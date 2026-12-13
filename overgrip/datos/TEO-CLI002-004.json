@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 16:08",
+"actualizado": "2026-12-13 17:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -208,49 +208,49 @@
 "002004-C7-57": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Kobla, Hernán / Sarrailh, Alejandro",
 "p2": "Crotti, Alfredo / Juárez, Gabriel",
-"res": "",
+"res": "6/4 3/6 15/13",
 "sede": "Estación Norte"
 },
 "002004-C7-58": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Lucero, Facundo / Murace, Ezequiel",
 "p2": "Etcheveste, Roberto / Vicente, Diego",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Estación Norte"
 },
 "002004-C7-59": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Gomez, Jonathan / Penayo, Matias",
 "p2": "Bidondo Burgois, Augusto / Griguoli, Justo",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte"
 },
 "002004-C7-60": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
 "p2": "Quarteroni, Luciano / Silka, Mauricio",
-"res": "",
+"res": "7/6 6/3",
 "sede": "Estación Norte"
 },
 "002004-C7-61": {
@@ -260,8 +260,8 @@
 "gan": null,
 "hora": "18:00",
 "inst": "Semifinal",
-"p1": "",
-"p2": "",
+"p1": "Kobla, Hernán / Sarrailh, Alejandro",
+"p2": "Etcheveste, Roberto / Vicente, Diego",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -272,8 +272,8 @@
 "gan": null,
 "hora": "18:00",
 "inst": "Semifinal",
-"p1": "",
-"p2": "",
+"p1": "Gomez, Jonathan / Penayo, Matias",
+"p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
 "res": "",
 "sede": "Estación Norte"
 },
