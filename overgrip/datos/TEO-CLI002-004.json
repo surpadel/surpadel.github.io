@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 19:38",
+"actualizado": "2026-12-12 21:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -588,13 +588,13 @@
 "002004-C4+40-B3": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:00",
 "inst": "Zona",
 "p1": "Carra, Jerónimo / Zubiría, Pablo",
 "p2": "Oliverio, Víctor Hugo / Quatrocchi, Luciano",
-"res": "",
+"res": "6/3 6/4",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -731,13 +731,13 @@
 "002004-C6-B2": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Castro, Gaston / Flores, Agustin",
-"res": "",
+"res": "7/6 5/7 11/7",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -1069,13 +1069,13 @@
 "002004-D5-A3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:00",
 "inst": "Zona",
 "p1": "Soria, Lorena Noelia / Tomiello, Daiana",
 "p2": "Harriague, Soledad Beatriz / Travacio, Claudia Alejandra",
-"res": "",
+"res": "6/1 6/2",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -1108,13 +1108,13 @@
 "002004-D5-B3": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "González, Emilia / Nuez, Tania Anahí",
 "p2": "Contin, María Laura / Luna, Andrea",
-"res": "",
+"res": "6/3 6/1",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -1407,13 +1407,13 @@
 "002004-D7-B3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "17:00",
 "inst": "Zona",
 "p1": "Belén Arreceigor, Belén / Moccia, Roxana",
 "p2": "Balceda, María / Ortiz Ibero, Leandra",
-"res": "",
+"res": "6/2 7/5",
 "sede": "Estación Norte",
 "zona": "B"
 },
