@@ -4475,5 +4475,38 @@
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/zonas-2026-12-12-rosa.png",
   "alt": "Lo mejor de las zonas del sábado 12/12: Damas 5ta, ganaron Gómez Sabbatini C. / Movia M. 6/4 2/6 11/5; Damas 6ta, ganaron Rodríguez A. / Silva M. 6/3 0/6 11/7; Damas 6ta, ganaron Rodríguez A. / Silva M. 6/3 1/6 11/7; Damas 7ma, ganaron Monasterio P. / Monzón A. 3/6 7/5 11/5",
   "publicada": false
+ },
+ {
+  "creada": "2026-12-13 09:08",
+  "torneo": "TEO-CLI012-001",
+  "inst": "Hoy",
+  "tipo": "hoy",
+  "clave": "hoy-2026-12-13",
+  "organiza": "",
+  "etiquetas": [
+   "retroclub.padel",
+   "animalpadelok"
+  ],
+  "codigos": {},
+  "archivo": "especiales/hoy-2026-12-13.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/especiales/hoy-2026-12-13.png",
+  "alt": "Hoy se juega: Retro Padel Club Retro Padel · Los Hornos; Animal Estación Norte · Ringuelet. Seguí @surpadelstore para tener todos los resultados al día.",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-13 09:08",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Llaves",
+  "tipo": "llaves",
+  "clave": "llaves-TEO-CLI002-004",
+  "organiza": "animalpadelok",
+  "etiquetas": [
+   "animalpadelok"
+  ],
+  "codigos": {},
+  "archivo": "TEO-CLI002-004/llaves.png",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/llaves.png",
+  "alt": "Ya están las llaves de Animal: se juegan desde el domingo 13/12. Mirá tu cruce en app.overgrip.com.ar.",
+  "publicada": false
  }
 ]
