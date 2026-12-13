@@ -4648,7 +4648,10 @@
   "grupo": "TEO-CLI002-004|Semifinal|azul|2026-12-13",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/semifinal-azul-1213-1608-1.png",
   "alt": "Semifinales: Caballeros 4ta +40, ganaron Barnasthpol C. / Marioni L. 6/2 6/1; Caballeros 4ta +40, ganaron Carra J. / Zubiría P. 7/6 3/6 11/3",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1eed54bee0e9daaefb5e94",
+  "modo": "auto",
+  "publicada_en": "2026-12-13 16:09"
  },
  {
   "creada": "2026-12-13 16:08",
@@ -4663,6 +4666,9 @@
   "grupo": "TEO-CLI002-004|Semifinal|rosa|2026-12-13",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/semifinal-rosa-1213-1608-1.png",
   "alt": "Semifinales: Damas 7ma, ganaron Cataldi M. / Ferreyra C. 6/4 6/3; Damas 7ma, ganaron Bianchi M. / Lucia M. 6/3 6/2",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1eed5fbee0e9daaefb6549",
+  "modo": "auto",
+  "publicada_en": "2026-12-13 16:09"
  }
 ]
