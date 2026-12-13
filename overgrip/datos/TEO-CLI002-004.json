@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 23:38",
+"actualizado": "2026-12-13 00:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -380,8 +380,8 @@
 "gan": null,
 "hora": "11:00",
 "inst": "Cuartos de Final",
-"p1": "",
-"p2": "",
+"p1": "Calvi, Erika / Jairo, Siri",
+"p2": "Petringa, María Eva / Sosa Cedrez, Yanela",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -392,8 +392,8 @@
 "gan": null,
 "hora": "11:00",
 "inst": "Cuartos de Final",
-"p1": "",
-"p2": "",
+"p1": "Domínguez, Mariela Inés / Pelli, Agostina",
+"p2": "Díaz Colodrero, Camila / Saldivia, Soledad",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -640,13 +640,13 @@
 "002004-C4+40-D1": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Barnasthpol, Christian / Marioni, Leonardo",
 "p2": "Gerbai, Miguel / Santillan, Alejandro",
-"res": "",
+"res": "6/2 4/6 11/6",
 "sede": "Estación Norte",
 "zona": "D"
 },
@@ -913,13 +913,13 @@
 "002004-C7-A4": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "21:00",
 "inst": "Zona",
 "p1": "Cabillon, Luis Pablo / Pantaleo, Facundo",
 "p2": "Guglielmino, Luis Alberto / Rodríguez, Néstor",
-"res": "",
+"res": "6/2 7/6",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -1264,13 +1264,13 @@
 "002004-D6-C2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "21:00",
 "inst": "Zona",
 "p1": "Calvi, Erika / Jairo, Siri",
 "p2": "Domínguez, Mariela Inés / Pelli, Agostina",
-"res": "",
+"res": "6/4 1/6 11/9",
 "sede": "Estación Norte",
 "zona": "C"
 },
@@ -1303,13 +1303,13 @@
 "002004-D6-D2": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Petringa, María Eva / Sosa Cedrez, Yanela",
 "p2": "Díaz Colodrero, Camila / Saldivia, Soledad",
-"res": "",
+"res": "6/3 6/2",
 "sede": "Estación Norte",
 "zona": "D"
 },
