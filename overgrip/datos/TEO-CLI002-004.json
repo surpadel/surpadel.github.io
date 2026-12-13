@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 21:08",
+"actualizado": "2026-12-12 21:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -104,8 +104,8 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Octavos de Final",
-"p1": "",
-"p2": "",
+"p1": "Martínez Buzzoni, Gonzalo / Ozuna, Gabriel",
+"p2": "Castelli, Germán / Pastor, Emmanuel Matías",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -116,7 +116,7 @@
 "gan": null,
 "hora": "13:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Díaz, Martino / Lattaro, Guido",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -129,7 +129,7 @@
 "hora": "13:00",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Díaz, Juan / Etchevestez, Maximiliano",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -296,8 +296,8 @@
 "gan": null,
 "hora": "10:00",
 "inst": "Cuartos de Final",
-"p1": "",
-"p2": "",
+"p1": "Genta, Vanesa / Uriarte, Claudia",
+"p2": "Roccuzzo, María Belén / Spina, Julieta",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -308,7 +308,7 @@
 "gan": null,
 "hora": "10:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Gómez Sabbatini, Camila / Movia, María Belen",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -333,7 +333,7 @@
 "hora": "17:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "González, Emilia / Nuez, Tania Anahí",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -692,13 +692,13 @@
 "002004-C6-A2": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Zona",
 "p1": "Castelli, Germán / Pastor, Emmanuel Matías",
 "p2": "Díaz, Martino / Lattaro, Guido",
-"res": "",
+"res": "6/3 6/1",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -822,13 +822,13 @@
 "002004-C6-D3": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "22:00",
 "inst": "Zona",
 "p1": "Díaz, Juan / Etchevestez, Maximiliano",
 "p2": "Duarte, Genaro / Mercado, Gonzalo",
-"res": "",
+"res": "6/3 3/6 11/8",
 "sede": "Estación Norte",
 "zona": "D"
 },
@@ -1095,13 +1095,13 @@
 "002004-D5-B2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Genta, Vanesa / Uriarte, Claudia",
 "p2": "Contin, María Laura / Luna, Andrea",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -1134,13 +1134,13 @@
 "002004-D5-C2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:00",
 "inst": "Zona",
 "p1": "García, Marta / Martínez, Anahi Gabriela",
 "p2": "Roccuzzo, María Belén / Spina, Julieta",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte",
 "zona": "C"
 },
@@ -1277,13 +1277,13 @@
 "002004-D6-C3": {
 "cat": "Damas 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "18:00",
 "inst": "Zona",
 "p1": "Lozada, Karina / Villalba, Marcela",
 "p2": "Domínguez, Mariela Inés / Pelli, Agostina",
-"res": "",
+"res": "6/3 6/3",
 "sede": "Estación Norte",
 "zona": "C"
 },
@@ -1420,13 +1420,13 @@
 "002004-D7-C1": {
 "cat": "Damas 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:00",
 "inst": "Zona",
 "p1": "Cataldi, María Jimena / Ferreyra, Claudia",
 "p2": "Grioni, Rocío / Picardo, María Mercedes",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte",
 "zona": "C"
 },
