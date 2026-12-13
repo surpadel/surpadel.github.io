@@ -4491,7 +4491,10 @@
   "archivo": "especiales/hoy-2026-12-13.png",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/especiales/hoy-2026-12-13.png",
   "alt": "Hoy se juega: Retro Padel Club Retro Padel · Los Hornos; Animal Estación Norte · Ringuelet. Seguí @surpadelstore para tener todos los resultados al día.",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1e8ae074fb1334094d8f4e",
+  "modo": "auto",
+  "publicada_en": "2026-12-13 09:09"
  },
  {
   "creada": "2026-12-13 09:08",
@@ -4507,6 +4510,9 @@
   "archivo": "TEO-CLI002-004/llaves.png",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/llaves.png",
   "alt": "Ya están las llaves de Animal: se juegan desde el domingo 13/12. Mirá tu cruce en app.overgrip.com.ar.",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1e8aeb5764005428764a97",
+  "modo": "auto",
+  "publicada_en": "2026-12-13 09:09"
  }
 ]
