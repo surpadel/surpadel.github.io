@@ -4727,5 +4727,22 @@
   "en_buffer": "6b1f1e8fbee0e9daae09dfe6",
   "modo": "auto",
   "publicada_en": "2026-12-13 19:39"
+ },
+ {
+  "creada": "2026-12-13 20:08",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Semifinal",
+  "organiza": "animalpadelok",
+  "codigos": {
+   "002004-D5-61": "6/4 6/4",
+   "002004-D5-62": "6/3 6/0",
+   "002004-D6-61": "6/3 6/2",
+   "002004-D6-62": "6/1 5/7 11/5"
+  },
+  "archivo": "TEO-CLI002-004/semifinal-rosa-1213-2008-1.png",
+  "grupo": "TEO-CLI002-004|Semifinal|rosa|2026-12-13",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/semifinal-rosa-1213-2008-1.png",
+  "alt": "Semifinales: Damas 5ta, ganaron Roccuzzo M. / Spina J. 6/4 6/4; Damas 5ta, ganaron Gómez Sabbatini C. / Movia M. 6/3 6/0; Damas 6ta, ganaron Calvi E. / Jairo S. 6/3 6/2; Damas 6ta, ganaron Arranz P. / Novoa M. 6/1 5/7 11/5",
+  "publicada": false
  }
 ]
