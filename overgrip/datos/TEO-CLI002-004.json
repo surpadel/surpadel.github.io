@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 13:08",
+"actualizado": "2026-12-13 13:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -376,13 +376,13 @@
 "002004-D6-58": {
 "cat": "Damas 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Calvi, Erika / Jairo, Siri",
 "p2": "Petringa, María Eva / Sosa Cedrez, Yanela",
-"res": "",
+"res": "6/7 7/5 11/9",
 "sede": "Estación Norte"
 },
 "002004-D6-59": {
@@ -417,7 +417,7 @@
 "hora": "17:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Calvi, Erika / Jairo, Siri",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -448,13 +448,13 @@
 "002004-D7-58": {
 "cat": "Damas 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Balceda, María / Ortiz Ibero, Leandra",
 "p2": "Cataldi, María Jimena / Ferreyra, Claudia",
-"res": "",
+"res": "5/7 7/5 11/9",
 "sede": "Estación Norte"
 },
 "002004-D7-59": {
@@ -489,7 +489,7 @@
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Cachorro, Camila / Sobota, Julieta",
-"p2": "",
+"p2": "Cataldi, María Jimena / Ferreyra, Claudia",
 "res": "",
 "sede": "Estación Norte"
 },

@@ -2876,10 +2876,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "002004-C4+40-58",
-   "002004-C4+40-59"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI002-004",
@@ -2911,7 +2908,8 @@
     "res": "6/1 6/0",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI002-004",
@@ -2943,6 +2941,42 @@
     "res": "6/1 6/3",
     "gan": 2
    }
+  ],
+  "hechos": [
+   "002004-D7-60"
   ]
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 13:38",
+  "partidos": [
+   {
+    "codigo": "002004-D6-58",
+    "cat": "Damas 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "11:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Calvi, Erika / Jairo, Siri",
+    "p2": "Petringa, María Eva / Sosa Cedrez, Yanela",
+    "res": "6/7 7/5 11/9",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-D7-58",
+    "cat": "Damas 7ma",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "11:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Balceda, María / Ortiz Ibero, Leandra",
+    "p2": "Cataldi, María Jimena / Ferreyra, Claudia",
+    "res": "5/7 7/5 11/9",
+    "gan": 2
+   }
+  ],
+  "dibujada": true
  }
 ]
