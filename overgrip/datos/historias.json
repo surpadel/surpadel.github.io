@@ -4535,7 +4535,10 @@
   "grupo": "TEO-CLI002-004|Octavos de Final|azul|2026-12-13",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/octavos-azul-1213-1038-1.png",
   "alt": "Octavos: Caballeros 6ta, ganaron García S. / Hernández F. 1/6 6/3 11/5; Caballeros 6ta, ganaron Castelli G. / Pastor E. 7/6 4/6 11/8; Caballeros 7ma, ganaron Crotti A. / Juárez G. 7/5 6/3",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1e9ff8cc218f1d97a9f384",
+  "modo": "auto",
+  "publicada_en": "2026-12-13 10:39"
  },
  {
   "creada": "2026-12-13 10:38",
@@ -4549,6 +4552,9 @@
   "grupo": "TEO-CLI002-004|Octavos de Final|rosa|2026-12-13",
   "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/octavos-rosa-1213-1038-1.png",
   "alt": "Octavos: Damas 6ta, ganaron Insaurralde P. / Pihuala M. 6/1 3/6 11/3",
-  "publicada": false
+  "publicada": true,
+  "en_buffer": "6b1ea0022efac0defc1d392a",
+  "modo": "auto",
+  "publicada_en": "2026-12-13 10:39"
  }
 ]
