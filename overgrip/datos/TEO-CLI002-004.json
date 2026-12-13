@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 23:08",
+"actualizado": "2026-12-12 23:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -92,7 +92,7 @@
 "gan": null,
 "hora": "09:00",
 "inst": "Octavos de Final",
-"p1": "",
+"p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Foppiani, Gustavo / Marchini, Martín",
 "res": "",
 "sede": "Estación Norte"
@@ -153,7 +153,7 @@
 "hora": "14:00",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Castro, Gaston / Flores, Agustin",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -201,7 +201,7 @@
 "hora": "09:00",
 "inst": "Octavos de Final",
 "p1": "",
-"p2": "",
+"p2": "Crotti, Alfredo / Juárez, Gabriel",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -249,7 +249,7 @@
 "hora": "16:00",
 "inst": "Cuartos de Final",
 "p1": "",
-"p2": "",
+"p2": "Quarteroni, Luciano / Silka, Mauricio",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -309,7 +309,7 @@
 "hora": "10:00",
 "inst": "Cuartos de Final",
 "p1": "Gómez Sabbatini, Camila / Movia, María Belen",
-"p2": "",
+"p2": "González, Cintia / Roberto, María Belen",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -320,7 +320,7 @@
 "gan": null,
 "hora": "17:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Soria, Lorena Noelia / Tomiello, Daiana",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
@@ -452,8 +452,8 @@
 "gan": null,
 "hora": "11:00",
 "inst": "Cuartos de Final",
-"p1": "",
-"p2": "",
+"p1": "Monasterio, Paula / Monzón, Alicia",
+"p2": "Cataldi, María Jimena / Ferreyra, Claudia",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -464,7 +464,7 @@
 "gan": null,
 "hora": "11:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Bianchi, María Alejandra / Lucia, María Soledad",
 "p2": "Cianciosi, Eleonora / Viscovig, María Lujan",
 "res": "",
 "sede": "Estación Norte"
@@ -477,7 +477,7 @@
 "hora": "11:00",
 "inst": "Cuartos de Final",
 "p1": "Bellavita, Debora / Crignola, Analía",
-"p2": "",
+"p2": "Balceda, María / Ortiz Ibero, Leandra",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -718,13 +718,13 @@
 "002004-C6-B1": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "21:00",
 "inst": "Zona",
 "p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Madril, Gabriel / Madril, Elías",
-"res": "",
+"res": "7/6 6/2",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -926,13 +926,13 @@
 "002004-C7-B1": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Quarteroni, Luciano / Silka, Mauricio",
 "p2": "Di Totto, Diego / Di Totto, Vanesa",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -1056,13 +1056,13 @@
 "002004-D5-A2": {
 "cat": "Damas 5ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "21:00",
 "inst": "Zona",
 "p1": "González, Cintia / Roberto, María Belen",
 "p2": "Harriague, Soledad Beatriz / Travacio, Claudia Alejandra",
-"res": "",
+"res": "6/0 5/7 13/11",
 "sede": "Estación Norte",
 "zona": "A"
 },
@@ -1394,13 +1394,13 @@
 "002004-D7-B2": {
 "cat": "Damas 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Monasterio, Paula / Monzón, Alicia",
 "p2": "Balceda, María / Ortiz Ibero, Leandra",
-"res": "",
+"res": "6/0 6/0",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -1446,13 +1446,13 @@
 "002004-D7-C3": {
 "cat": "Damas 7ma",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Grioni, Rocío / Picardo, María Mercedes",
 "p2": "Bianchi, María Alejandra / Lucia, María Soledad",
-"res": "",
+"res": "1/6 6/1 11/4",
 "sede": "Estación Norte",
 "zona": "C"
 }
