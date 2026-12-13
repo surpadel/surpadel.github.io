@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 15:38",
+"actualizado": "2026-12-13 16:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -64,13 +64,13 @@
 "002004-C4+40-62": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Chijlis, Germán / Piñero, Sebastián",
 "p2": "Carra, Jerónimo / Zubiría, Pablo",
-"res": "",
+"res": "7/6 3/6 11/3",
 "sede": "Estación Norte"
 },
 "002004-C4+40-64": {
@@ -81,7 +81,7 @@
 "hora": "17:00",
 "inst": "Final",
 "p1": "Barnasthpol, Christian / Marioni, Leonardo",
-"p2": "",
+"p2": "Carra, Jerónimo / Zubiría, Pablo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -148,13 +148,13 @@
 "002004-C6-60": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Cuartos de Final",
 "p1": "Castelli, Germán / Pastor, Emmanuel Matías",
 "p2": "Castro, Gaston / Flores, Agustin",
-"res": "",
+"res": "7/6 5/7 11/4",
 "sede": "Estación Norte"
 },
 "002004-C6-61": {
@@ -177,7 +177,7 @@
 "hora": "18:00",
 "inst": "Semifinal",
 "p1": "Alconada, Santiago / Estevez, Felipe",
-"p2": "",
+"p2": "Castro, Gaston / Flores, Agustin",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -484,25 +484,25 @@
 "002004-D7-61": {
 "cat": "Damas 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Cachorro, Camila / Sobota, Julieta",
 "p2": "Cataldi, María Jimena / Ferreyra, Claudia",
-"res": "",
+"res": "6/4 6/3",
 "sede": "Estación Norte"
 },
 "002004-D7-62": {
 "cat": "Damas 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "14:00",
 "inst": "Semifinal",
 "p1": "Bianchi, María Alejandra / Lucia, María Soledad",
 "p2": "Bellavita, Debora / Crignola, Analía",
-"res": "",
+"res": "6/3 6/2",
 "sede": "Estación Norte"
 },
 "002004-D7-64": {
@@ -512,8 +512,8 @@
 "gan": null,
 "hora": "16:00",
 "inst": "Final",
-"p1": "",
-"p2": "",
+"p1": "Cataldi, María Jimena / Ferreyra, Claudia",
+"p2": "Bianchi, María Alejandra / Lucia, María Soledad",
 "res": "",
 "sede": "Estación Norte"
 }

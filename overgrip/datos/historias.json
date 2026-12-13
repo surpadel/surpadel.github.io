@@ -4616,5 +4616,53 @@
   "en_buffer": "6b1edf3c74fb13340968fc21",
   "modo": "auto",
   "publicada_en": "2026-12-13 15:09"
+ },
+ {
+  "creada": "2026-12-13 16:08",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Cuartos de Final",
+  "organiza": "animalpadelok",
+  "codigos": {
+   "002004-C4+40-60": "6/1 6/3",
+   "002004-C6-58": "6/2 6/3",
+   "002004-C6-59": "6/3 6/1",
+   "002004-C6-57": "7/6 6/4",
+   "002004-C6-60": "7/6 5/7 11/4"
+  },
+  "archivo": "TEO-CLI002-004/cuartos-azul-1213-1608-1.png",
+  "grupo": "TEO-CLI002-004|Cuartos de Final|azul|2026-12-13",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/cuartos-azul-1213-1608-1.png",
+  "alt": "Cuartos: Caballeros 4ta +40, ganaron Carra J. / Zubiría P. 6/1 6/3; Caballeros 6ta, ganaron Díaz J. / Etchevestez M. 6/2 6/3; Caballeros 6ta, ganaron Alconada S. / Estevez F. 6/3 6/1; Caballeros 6ta, ganaron García S. / Hernández F. 7/6 6/4; Caballeros 6ta, ganaron Castro G. / Flores A. 7/6 5/7 11/4",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-13 16:08",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Semifinal",
+  "organiza": "animalpadelok",
+  "codigos": {
+   "002004-C4+40-61": "6/2 6/1",
+   "002004-C4+40-62": "7/6 3/6 11/3"
+  },
+  "archivo": "TEO-CLI002-004/semifinal-azul-1213-1608-1.png",
+  "grupo": "TEO-CLI002-004|Semifinal|azul|2026-12-13",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/semifinal-azul-1213-1608-1.png",
+  "alt": "Semifinales: Caballeros 4ta +40, ganaron Barnasthpol C. / Marioni L. 6/2 6/1; Caballeros 4ta +40, ganaron Carra J. / Zubiría P. 7/6 3/6 11/3",
+  "publicada": false
+ },
+ {
+  "creada": "2026-12-13 16:08",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Semifinal",
+  "organiza": "animalpadelok",
+  "codigos": {
+   "002004-D7-61": "6/4 6/3",
+   "002004-D7-62": "6/3 6/2"
+  },
+  "archivo": "TEO-CLI002-004/semifinal-rosa-1213-1608-1.png",
+  "grupo": "TEO-CLI002-004|Semifinal|rosa|2026-12-13",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/semifinal-rosa-1213-1608-1.png",
+  "alt": "Semifinales: Damas 7ma, ganaron Cataldi M. / Ferreyra C. 6/4 6/3; Damas 7ma, ganaron Bianchi M. / Lucia M. 6/3 6/2",
+  "publicada": false
  }
 ]

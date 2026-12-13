@@ -2056,9 +2056,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "002004-D7-60"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI002-004",
@@ -2123,7 +2121,8 @@
     "res": "6/3 6/1",
     "gan": 1
    }
-  ]
+  ],
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI002-004",
@@ -2176,9 +2175,7 @@
     "gan": 2
    }
   ],
-  "hechos": [
-   "002004-D6-57"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI002-004",
@@ -2197,6 +2194,66 @@
     "res": "6/2 6/1",
     "gan": 2
    }
-  ]
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 16:08",
+  "partidos": [
+   {
+    "codigo": "002004-C4+40-62",
+    "cat": "Caballeros 4ta +40",
+    "inst": "Semifinal",
+    "dia": "2026-12-13",
+    "hora": "14:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Chijlis, Germán / Piñero, Sebastián",
+    "p2": "Carra, Jerónimo / Zubiría, Pablo",
+    "res": "7/6 3/6 11/3",
+    "gan": 2
+   },
+   {
+    "codigo": "002004-C6-60",
+    "cat": "Caballeros 6ta",
+    "inst": "Cuartos de Final",
+    "dia": "2026-12-13",
+    "hora": "14:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Castelli, Germán / Pastor, Emmanuel Matías",
+    "p2": "Castro, Gaston / Flores, Agustin",
+    "res": "7/6 5/7 11/4",
+    "gan": 2
+   },
+   {
+    "codigo": "002004-D7-61",
+    "cat": "Damas 7ma",
+    "inst": "Semifinal",
+    "dia": "2026-12-13",
+    "hora": "14:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Cachorro, Camila / Sobota, Julieta",
+    "p2": "Cataldi, María Jimena / Ferreyra, Claudia",
+    "res": "6/4 6/3",
+    "gan": 2
+   },
+   {
+    "codigo": "002004-D7-62",
+    "cat": "Damas 7ma",
+    "inst": "Semifinal",
+    "dia": "2026-12-13",
+    "hora": "14:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Bianchi, María Alejandra / Lucia, María Soledad",
+    "p2": "Bellavita, Debora / Crignola, Analía",
+    "res": "6/3 6/2",
+    "gan": 1
+   }
+  ],
+  "dibujada": true
  }
 ]
