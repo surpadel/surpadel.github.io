@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 13:38",
+"actualizado": "2026-12-13 14:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -124,25 +124,25 @@
 "002004-C6-58": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "13:00",
 "inst": "Cuartos de Final",
 "p1": "Ortega, Ariel / Puliti, Leonel",
 "p2": "Díaz, Juan / Etchevestez, Maximiliano",
-"res": "",
+"res": "6/2 6/3",
 "sede": "Estación Norte"
 },
 "002004-C6-59": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "13:00",
 "inst": "Cuartos de Final",
 "p1": "Alconada, Santiago / Estevez, Felipe",
 "p2": "Mansilla, Jonatan / Mendivil, Maximiliano",
-"res": "",
+"res": "6/3 6/1",
 "sede": "Estación Norte"
 },
 "002004-C6-60": {
@@ -165,7 +165,7 @@
 "hora": "18:00",
 "inst": "Semifinal",
 "p1": "",
-"p2": "",
+"p2": "Díaz, Juan / Etchevestez, Maximiliano",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -176,7 +176,7 @@
 "gan": null,
 "hora": "18:00",
 "inst": "Semifinal",
-"p1": "",
+"p1": "Alconada, Santiago / Estevez, Felipe",
 "p2": "",
 "res": "",
 "sede": "Estación Norte"
