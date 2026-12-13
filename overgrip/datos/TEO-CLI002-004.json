@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-12 22:08",
+"actualizado": "2026-12-12 23:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -9,7 +9,7 @@
 "hora": "09:00",
 "inst": "Cuartos de Final",
 "p1": "Altamirano, Carlos Eugenio / Raggio, Alejandro César",
-"p2": "",
+"p2": "Chiodini, Luciano / Soria, Gustavo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -45,7 +45,7 @@
 "hora": "12:00",
 "inst": "Cuartos de Final",
 "p1": "Cairo, Juan Cruz / De Rose, Mariano Federico",
-"p2": "",
+"p2": "Carra, Jerónimo / Zubiría, Pablo",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -128,7 +128,7 @@
 "gan": null,
 "hora": "13:00",
 "inst": "Cuartos de Final",
-"p1": "",
+"p1": "Ortega, Ariel / Puliti, Leonel",
 "p2": "Díaz, Juan / Etchevestez, Maximiliano",
 "res": "",
 "sede": "Estación Norte"
@@ -141,7 +141,7 @@
 "hora": "13:00",
 "inst": "Cuartos de Final",
 "p1": "Alconada, Santiago / Estevez, Felipe",
-"p2": "",
+"p2": "Mansilla, Jonatan / Mendivil, Maximiliano",
 "res": "",
 "sede": "Estación Norte"
 },
@@ -575,13 +575,13 @@
 "002004-C4+40-B2": {
 "cat": "Caballeros 4ta +40",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Chiodini, Luciano / Soria, Gustavo",
 "p2": "Oliverio, Víctor Hugo / Quatrocchi, Luciano",
-"res": "",
+"res": "6/0 7/6",
 "sede": "Estación Norte",
 "zona": "B"
 },
@@ -848,13 +848,13 @@
 "002004-C6-E2": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-12",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "20:00",
 "inst": "Zona",
 "p1": "Bulazio, Mario / García, Gustavo Gabriel",
 "p2": "Mansilla, Jonatan / Mendivil, Maximiliano",
-"res": "",
+"res": "6/3 7/6",
 "sede": "Estación Norte",
 "zona": "E"
 },
