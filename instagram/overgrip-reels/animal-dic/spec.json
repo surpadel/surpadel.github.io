@@ -1,0 +1,199 @@
+{
+ "rama": "cab",
+ "torneo": "Animal Padel",
+ "sub": "Estación Norte · Ringuelet",
+ "organiza": "animalpadelok",
+ "titulo": [
+  "Los",
+  "campeones"
+ ],
+ "cabecera": [
+  "Así se",
+  "coronaron"
+ ],
+ "cierre": [
+  "Pádel de acá,",
+  "al día"
+ ],
+ "paginas": [
+  [
+   {
+    "cat": "Caballeros 4ta +40",
+    "rama": "cab",
+    "ganan": "Barnasthpol / Marioni",
+    "pierden": "Carra / Zubiría",
+    "sets": [
+     [
+      6,
+      4
+     ],
+     [
+      6,
+      4
+     ]
+    ]
+   },
+   {
+    "cat": "Caballeros 6ta",
+    "rama": "cab",
+    "ganan": "García / Hernández",
+    "pierden": "Alconada / Estevez",
+    "sets": [
+     [
+      7,
+      5
+     ],
+     [
+      7,
+      6
+     ]
+    ]
+   }
+  ],
+  [
+   {
+    "cat": "Damas 5ta",
+    "rama": "dam",
+    "ganan": "Gómez Sabbatini / Movia",
+    "pierden": "Roccuzzo / Spina",
+    "sets": [
+     [
+      6,
+      3
+     ],
+     [
+      6,
+      1
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 6ta",
+    "rama": "dam",
+    "ganan": "Arranz / Novoa",
+    "pierden": "Calvi / Jairo",
+    "sets": [
+     [
+      6,
+      0
+     ],
+     [
+      6,
+      2
+     ]
+    ]
+   },
+   {
+    "cat": "Damas 7ma",
+    "rama": "dam",
+    "ganan": "Bianchi / Lucia",
+    "pierden": "Cataldi / Ferreyra",
+    "sets": [
+     [
+      3,
+      6
+     ],
+     [
+      6,
+      4
+     ],
+     [
+      11,
+      7
+     ]
+    ]
+   }
+  ]
+ ],
+ "partidos": [
+  {
+   "cat": "Caballeros 4ta +40",
+   "rama": "cab",
+   "ganan": "Barnasthpol / Marioni",
+   "pierden": "Carra / Zubiría",
+   "sets": [
+    [
+     6,
+     4
+    ],
+    [
+     6,
+     4
+    ]
+   ]
+  },
+  {
+   "cat": "Caballeros 6ta",
+   "rama": "cab",
+   "ganan": "García / Hernández",
+   "pierden": "Alconada / Estevez",
+   "sets": [
+    [
+     7,
+     5
+    ],
+    [
+     7,
+     6
+    ]
+   ]
+  },
+  {
+   "cat": "Damas 5ta",
+   "rama": "dam",
+   "ganan": "Gómez Sabbatini / Movia",
+   "pierden": "Roccuzzo / Spina",
+   "sets": [
+    [
+     6,
+     3
+    ],
+    [
+     6,
+     1
+    ]
+   ]
+  },
+  {
+   "cat": "Damas 6ta",
+   "rama": "dam",
+   "ganan": "Arranz / Novoa",
+   "pierden": "Calvi / Jairo",
+   "sets": [
+    [
+     6,
+     0
+    ],
+    [
+     6,
+     2
+    ]
+   ]
+  },
+  {
+   "cat": "Damas 7ma",
+   "rama": "dam",
+   "ganan": "Bianchi / Lucia",
+   "pierden": "Cataldi / Ferreyra",
+   "sets": [
+    [
+     3,
+     6
+    ],
+    [
+     6,
+     4
+    ],
+    [
+     11,
+     7
+    ]
+   ]
+  }
+ ],
+ "fondos": [
+  "instagram/banco-tomas/toma10-club-barrio.mp4",
+  "marca/fondos/fondo-25-club-industrial.png",
+  "marca/fondos/fondo-31-banco-club.png"
+ ]
+}
