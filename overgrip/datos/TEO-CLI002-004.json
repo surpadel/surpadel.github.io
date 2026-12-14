@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 20:08",
+"actualizado": "2026-12-13 21:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -160,13 +160,13 @@
 "002004-C6-61": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:00",
 "inst": "Semifinal",
 "p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Díaz, Juan / Etchevestez, Maximiliano",
-"res": "",
+"res": "6/4 4/6 15/13",
 "sede": "Estación Norte"
 },
 "002004-C6-62": {
@@ -188,7 +188,7 @@
 "gan": null,
 "hora": "20:00",
 "inst": "Final",
-"p1": "",
+"p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Alconada, Santiago / Estevez, Felipe",
 "res": "",
 "sede": "Estación Norte"
@@ -268,13 +268,13 @@
 "002004-C7-62": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:00",
 "inst": "Semifinal",
 "p1": "Gomez, Jonathan / Penayo, Matias",
 "p2": "Carruego, Helena Agustina / Ruiz Díaz, Franco",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Estación Norte"
 },
 "002004-C7-64": {
@@ -285,7 +285,7 @@
 "hora": "20:00",
 "inst": "Final",
 "p1": "",
-"p2": "",
+"p2": "Gomez, Jonathan / Penayo, Matias",
 "res": "",
 "sede": "Estación Norte"
 },
