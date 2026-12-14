@@ -1966,10 +1966,7 @@
     "gan": 1
    }
   ],
-  "hechos": [
-   "002004-D5-61",
-   "002004-D5-62"
-  ]
+  "dibujada": true
  },
  {
   "torneo": "TEO-CLI002-004",
@@ -2001,6 +1998,42 @@
     "res": "6/2 6/2",
     "gan": 1
    }
+  ],
+  "dibujada": true
+ },
+ {
+  "torneo": "TEO-CLI002-004",
+  "hora": "2026-12-13 21:38",
+  "partidos": [
+   {
+    "codigo": "002004-C7-61",
+    "cat": "Caballeros 7ma",
+    "inst": "Semifinal",
+    "dia": "2026-12-13",
+    "hora": "18:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Kobla, Hernán / Sarrailh, Alejandro",
+    "p2": "Etcheveste, Roberto / Vicente, Diego",
+    "res": "2/6 6/3 11/8",
+    "gan": 1
+   },
+   {
+    "codigo": "002004-D6-64",
+    "cat": "Damas 6ta",
+    "inst": "Final",
+    "dia": "2026-12-13",
+    "hora": "19:00",
+    "sede": "Estación Norte",
+    "estado": "Finalizado",
+    "p1": "Calvi, Erika / Jairo, Siri",
+    "p2": "Arranz, Paula / Novoa, Miriam",
+    "res": "6/2 6/2",
+    "gan": 2
+   }
+  ],
+  "hechos": [
+   "002004-C7-61"
   ]
  }
 ]

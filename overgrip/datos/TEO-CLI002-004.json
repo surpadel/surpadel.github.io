@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 21:08",
+"actualizado": "2026-12-13 21:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -256,13 +256,13 @@
 "002004-C7-61": {
 "cat": "Caballeros 7ma",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "18:00",
 "inst": "Semifinal",
 "p1": "Kobla, Hernán / Sarrailh, Alejandro",
 "p2": "Etcheveste, Roberto / Vicente, Diego",
-"res": "",
+"res": "2/6 6/3 11/8",
 "sede": "Estación Norte"
 },
 "002004-C7-62": {
@@ -284,7 +284,7 @@
 "gan": null,
 "hora": "20:00",
 "inst": "Final",
-"p1": "",
+"p1": "Kobla, Hernán / Sarrailh, Alejandro",
 "p2": "Gomez, Jonathan / Penayo, Matias",
 "res": "",
 "sede": "Estación Norte"
@@ -436,13 +436,13 @@
 "002004-D6-64": {
 "cat": "Damas 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Final",
 "p1": "Calvi, Erika / Jairo, Siri",
 "p2": "Arranz, Paula / Novoa, Miriam",
-"res": "",
+"res": "6/2 6/2",
 "sede": "Estación Norte"
 },
 "002004-D7-58": {
