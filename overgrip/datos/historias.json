@@ -4807,5 +4807,20 @@
   "en_buffer": "6b1fdc5b412c7935f398520d",
   "modo": "auto",
   "publicada_en": "2026-12-14 09:08"
+ },
+ {
+  "creada": "2026-12-14 09:39",
+  "torneo": "TEO-CLI002-004",
+  "inst": "Final",
+  "organiza": "animalpadelok",
+  "codigos": {
+   "002004-D5-64": "6/3 6/1",
+   "002004-D6-64": "6/0 6/2"
+  },
+  "archivo": "TEO-CLI002-004/final-rosa-1214-0939-1.png",
+  "grupo": "TEO-CLI002-004|Final|rosa|2026-12-13",
+  "url": "https://raw.githubusercontent.com/surpadel/surpadel.github.io/main/instagram/overgrip/TEO-CLI002-004/final-rosa-1214-0939-1.png",
+  "alt": "Finales: Damas 5ta, ganaron Gómez Sabbatini C. / Movia M. 6/3 6/1; Damas 6ta, ganaron Arranz P. / Novoa M. 6/0 6/2",
+  "publicada": false
  }
 ]
