@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 22:38",
+"actualizado": "2026-12-13 23:08",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -184,13 +184,13 @@
 "002004-C6-64": {
 "cat": "Caballeros 6ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 1,
 "hora": "20:00",
 "inst": "Final",
 "p1": "García, Sebastián / Hernández, Facundo",
 "p2": "Alconada, Santiago / Estevez, Felipe",
-"res": "",
+"res": "7/5 7/6",
 "sede": "Estación Norte"
 },
 "002004-C7-50": {
