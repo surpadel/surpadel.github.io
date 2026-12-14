@@ -1,5 +1,5 @@
 {
-"actualizado": "2026-12-13 22:08",
+"actualizado": "2026-12-13 22:38",
 "cruces": {
 "002004-C4+40-57": {
 "cat": "Caballeros 4ta +40",
@@ -340,13 +340,13 @@
 "002004-D5-64": {
 "cat": "Damas 5ta",
 "dia": "2026-12-13",
-"estado": "Programado",
-"gan": null,
+"estado": "Finalizado",
+"gan": 2,
 "hora": "19:00",
 "inst": "Final",
 "p1": "Roccuzzo, María Belén / Spina, Julieta",
 "p2": "Gómez Sabbatini, Camila / Movia, María Belen",
-"res": "",
+"res": "6/3 6/1",
 "sede": "Estación Norte"
 },
 "002004-D6-50": {
