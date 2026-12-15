@@ -90,6 +90,9 @@
   .lugar{font-size:26px;font-weight:700;color:var(--rosa)}
   .chico{font-size:15px;opacity:.75;margin-top:10px}
   footer{text-align:center;font-size:14px;opacity:.6;padding-bottom:30px;position:relative;z-index:1}
+  .sonido{position:fixed;right:14px;top:14px;z-index:40;width:50px;height:50px;border-radius:50%;border:0;font-size:24px;
+    background:rgba(255,255,255,.9);box-shadow:0 4px 12px rgba(200,60,140,.3);display:none}
+  body:not(.cerrado) .sonido{display:block}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -107,6 +110,7 @@
   <div class="toca">Tocá para abrir ✨</div>
 </div>
 
+<button class="sonido" id="sonido" aria-label="Música">🔊</button>
 <div class="globos" id="globos"></div>
 
 <section class="portada">
@@ -167,9 +171,54 @@
   intro.addEventListener('click', () => {
     if (intro.classList.contains('abierto')) return;
     intro.classList.add('abierto');
+    iniciarAudio();
     setTimeout(lluvia, 700);
     setTimeout(() => document.body.classList.remove('cerrado'), 1500);
   }, {once:false});
+
+
+  // ---------- Música (cajita musical, sin archivos) ----------
+  let ctx=null, master=null, musica=true, timer=null;
+  const F=n=>440*Math.pow(2,(n-69)/12);
+  function nota(midi,t,dur,vol=.22){
+    const o=ctx.createOscillator(), o2=ctx.createOscillator(), g=ctx.createGain(), g2=ctx.createGain();
+    o.type='sine'; o.frequency.value=F(midi); o2.type='sine'; o2.frequency.value=F(midi)*4;
+    g.gain.setValueAtTime(0,t); g.gain.linearRampToValueAtTime(vol,t+.008); g.gain.exponentialRampToValueAtTime(.0008,t+Math.max(dur*1.6,.6));
+    g2.gain.setValueAtTime(vol*.25,t); g2.gain.exponentialRampToValueAtTime(.0005,t+.18);
+    o.connect(g).connect(master); o2.connect(g2).connect(master);
+    o.start(t); o2.start(t); o.stop(t+dur*1.7+.7); o2.stop(t+.3);
+  }
+  // Feliz cumpleaños (melodía tradicional, dominio público)
+  const mel=[[67,.75],[67,.25],[69,1],[67,1],[72,1],[71,2],
+             [67,.75],[67,.25],[69,1],[67,1],[74,1],[72,2],
+             [67,.75],[67,.25],[79,1],[76,1],[72,1],[71,1],[69,2],
+             [77,.75],[77,.25],[76,1],[72,1],[74,1],[72,3]];
+  const bajo={0:48,6:43,12:48,16:41,19:45,22:48,24:43,25:48};
+  const B=.40;
+  function tocar(){
+    if(!musica) return;
+    let t=ctx.currentTime+.1;
+    mel.forEach(([n,d],i)=>{ nota(n,t,d*B); if(bajo[i]!==undefined) nota(bajo[i],t,d*B*2,.13); t+=d*B; });
+    timer=setTimeout(tocar,(t-ctx.currentTime+2.5)*1000);
+  }
+  function sorpresa(){
+    const t=ctx.currentTime;
+    [72,76,79,84,88].forEach((n,i)=>nota(n,t+i*.07,.25,.16));
+  }
+  function iniciarAudio(){
+    try{
+      ctx=new (window.AudioContext||window.webkitAudioContext)();
+      master=ctx.createGain(); master.gain.value=.9; master.connect(ctx.destination);
+      sorpresa(); setTimeout(tocar,1600);
+    }catch(e){}
+  }
+  const bSon=document.getElementById('sonido');
+  bSon.addEventListener('click',()=>{
+    if(!ctx) return;
+    musica=!musica; bSon.textContent=musica?'🔊':'🔇';
+    if(musica){ ctx.resume(); master.gain.value=.9; tocar(); } else { clearTimeout(timer); master.gain.value=0; }
+  });
+  document.addEventListener('visibilitychange',()=>{ if(!ctx) return; document.hidden?ctx.suspend():ctx.resume(); });
 
   // Globos de fondo
   const cols=['#ff8cc6','#ffd23f','#4fd1b8','#b28cff','#7fd6ff','#ff9f7a'];
@@ -205,7 +254,7 @@
   document.querySelectorAll('.tarjeta').forEach(t=>io.observe(t));
 
   // Confeti extra al confirmar
-  document.getElementById('confirmar').addEventListener('click', lluvia);
+  document.getElementById('confirmar').addEventListener('click', ()=>{ lluvia(); if(ctx&&musica) sorpresa(); });
 </script>
 </body>
 </html>
