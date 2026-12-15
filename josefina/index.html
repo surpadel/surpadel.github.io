@@ -48,7 +48,7 @@
   #intro.abierto .solapa{transform:rotateX(180deg);z-index:0}
   #intro.abierto .carta{transform:translateY(-62%)}
   #intro.abierto .sobre{animation:none}
-  .toca{color:#fff;font-size:20px;font-weight:600;background:rgba(255,255,255,.22);padding:10px 22px;border-radius:999px;animation:pulso 1.4s ease-in-out infinite}
+  .toca{margin-top:34px;color:#fff;font-size:20px;font-weight:600;background:rgba(255,255,255,.22);padding:10px 22px;border-radius:999px;animation:pulso 1.4s ease-in-out infinite}
   @keyframes latido{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
   @keyframes pulso{0%,100%{opacity:1}50%{opacity:.55}}
 
@@ -60,6 +60,32 @@
   .bajar{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#fff;font-weight:600;font-size:16px;text-align:center;background:rgba(255,79,163,.85);padding:6px 18px 4px;border-radius:999px;line-height:1.1;animation:rebote 1.6s ease-in-out infinite}
   @keyframes flotar{0%,100%{transform:translate(-50%,-50%) rotate(-1.5deg)}50%{transform:translate(-50%,-56%) rotate(1.5deg)}}
   @keyframes rebote{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+  /* ---------- Tinta y Pinzas ---------- */
+  .tinta-sobre{position:absolute;right:-16%;bottom:-48%;width:42%;z-index:6;animation:saludo 2.2s ease-in-out infinite;transform-origin:bottom center}
+  .tinta-sobre img{width:100%;display:block;filter:drop-shadow(0 6px 8px rgba(150,40,110,.3))}
+  .tinta-sobre span{position:absolute;left:36.4%;top:59.6%;width:40%;height:20.9%;display:grid;place-items:center;text-align:center;
+    font-weight:700;color:var(--rosa);font-size:clamp(11px,3.4vw,15px);line-height:1.05}
+  #intro.abierto .tinta-sobre{animation:salto .6s ease-out}
+  @keyframes saludo{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg) translateY(-4px)}}
+  @keyframes salto{0%{transform:translateY(0)}40%{transform:translateY(-40px) rotate(-8deg)}100%{transform:translateY(0)}}
+  .pinzas-playa{position:absolute;left:5%;bottom:15%;width:96px;height:90px;cursor:pointer;z-index:3}
+  .pinzas-playa img{position:absolute;inset:auto 0 0 0;width:100%;transition:opacity .2s, transform .25s;filter:drop-shadow(0 4px 4px rgba(120,60,60,.3))}
+  .pinzas-playa .hola{opacity:0;transform:translateY(8px) scale(.8)}
+  .pinzas-playa.fuera .hola{opacity:1;transform:translateY(-6px) scale(1)}
+  .pinzas-playa.fuera .esc{opacity:0}
+  .tarjeta{position:relative}
+  main{padding-top:150px}
+  .tinta-esquina{position:absolute;left:50%;margin-left:-42px;top:-122px;width:84px;animation:rebotin 2s ease-in-out infinite;filter:drop-shadow(0 6px 6px rgba(150,40,110,.25))}
+  @keyframes rebotin{0%,100%{transform:translateY(0) rotate(6deg)}50%{transform:translateY(-8px) rotate(-3deg)}}
+  .camino{position:relative;height:56px;margin-top:10px;overflow:hidden}
+  .camino img{position:absolute;bottom:0;width:58px;animation:caminar 7s ease-in-out infinite alternate}
+  .camino small{position:absolute;left:0;right:0;top:0;font-size:14px;opacity:.7}
+  @keyframes caminar{0%{left:0;transform:scaleX(-1)}48%{transform:scaleX(-1)}52%{transform:scaleX(1)}100%{left:calc(100% - 58px);transform:scaleX(1)}}
+  .tinta-avisa{display:flex;align-items:center;justify-content:center;gap:8px;margin:4px 0 0}
+  .tinta-avisa img{width:92px;flex:none}
+  .globito{position:relative;background:#fff0f8;border:3px solid #ffc2e0;border-radius:18px;padding:10px 12px;font-weight:600;font-size:17px;color:var(--lila);max-width:190px}
+  .globito::before{content:"";position:absolute;left:-12px;top:22px;border:8px solid transparent;border-right-color:#ffc2e0}
 
   /* ---------- Globos de fondo ---------- */
   .globos{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
@@ -106,6 +132,7 @@
     <div class="frente"></div>
     <div class="solapa"></div>
     <div class="sello">J</div>
+    <div class="tinta-sobre"><img src="img/p/tinta-cartel.webp" alt="Tinta"><span>¡Es para<br>vos!</span></div>
   </div>
   <div class="toca">Tocá para abrir ✨</div>
 </div>
@@ -116,11 +143,13 @@
 <section class="portada">
   <img class="nombre" src="img/nombre.png" alt="Josefina">
   <div class="cumple">¡cumple 5 años! 🎉</div>
+  <div class="pinzas-playa" id="pinzas"><img class="esc" src="img/p/pinzas-escondido.webp" alt=""><img class="hola" src="img/p/pinzas-hola.webp" alt="Pinzas"></div>
   <div class="bajar">Deslizá<br>⌄</div>
 </section>
 
 <main>
   <div class="tarjeta">
+    <img class="tinta-esquina" src="img/p/tinta-alegria.webp" alt="">
     <h2>¡Te invito a festejar mis 5! 🎈</h2>
     <p class="fecha">Sábado 30 de enero</p>
     <p class="hora">de 18 a 21 h · en <b style="color:var(--rosa);font-size:26px">Loops</b></p>
@@ -144,18 +173,19 @@
     </div>
     <a class="boton mapa" target="_blank" rel="noopener"
        href="https://www.google.com/maps/search/?api=1&query=Loops%2C%20Av.%20Vicente%20L%C3%B3pez%201255%2C%20Quilmes%20Oeste">🚗 Cómo llegar</a>
+    <div class="camino"><small>Pinzas ya está yendo para allá…</small><img src="img/p/pinzas-hola.webp" alt=""></div>
   </div>
 
   <div class="tarjeta">
     <h2>¡No faltes, te espero! 💕</h2>
-    <p>Confirmame si venís así preparamos todo</p>
+    <div class="tinta-avisa"><img src="img/p/tinta-senala.webp" alt="Tinta"><div class="globito">¡Contanos si venís así preparamos todo!</div></div>
     <a class="boton wa" target="_blank" rel="noopener" id="confirmar"
        href="https://wa.me/5491131429090?text=%C2%A1Hola!%20Confirmo%20que%20vamos%20al%20cumple%20de%20Josefina%20%F0%9F%8E%88%20Somos%3A%20">💬 Confirmar asistencia</a>
     <p class="chico">Se abre WhatsApp con el mensaje listo</p>
   </div>
 </main>
 
-<footer>Con mucho amor, Josefina 🌈</footer>
+<footer>Con mucho amor, Josefina, Tinta 🐙 y Pinzas 🦀</footer>
 
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
 <script>
@@ -219,6 +249,13 @@
     if(musica){ ctx.resume(); master.gain.value=.9; tocar(); } else { clearTimeout(timer); master.gain.value=0; }
   });
   document.addEventListener('visibilitychange',()=>{ if(!ctx) return; document.hidden?ctx.suspend():ctx.resume(); });
+
+
+  // Pinzas sale de su caracol
+  const pz=document.getElementById('pinzas');
+  function asomar(){ pz.classList.add('fuera'); setTimeout(()=>pz.classList.remove('fuera'),1800); }
+  setInterval(asomar,4500); setTimeout(asomar,2500);
+  pz.addEventListener('click',()=>{ asomar(); if(ctx&&musica){ const t=ctx.currentTime; nota(84,t,.12,.15); nota(88,t+.08,.12,.15); } });
 
   // Globos de fondo
   const cols=['#ff8cc6','#ffd23f','#4fd1b8','#b28cff','#7fd6ff','#ff9f7a'];
