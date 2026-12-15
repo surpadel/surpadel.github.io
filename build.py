@@ -196,7 +196,6 @@ def main() -> None:
     os.makedirs("_site", exist_ok=True)
     open("_site/index.html", "w", encoding="utf-8").write(page)
     armar_guia(reemplazos["__LOGO__"])
-    copiar_paginas_sueltas()
     con_foto = sum(1 for d in datos if d[5])
     corregidas = sum(1 for d in datos if d[5].startswith("img/"))
     print(f"Listo: {len(datos)} paletas, {con_foto} con foto, {corregidas} con fondo corregido.")
@@ -211,14 +210,6 @@ def armar_guia(logo):
     os.makedirs("_site/guia", exist_ok=True)
     open("_site/guia/index.html", "w", encoding="utf-8").write(page)
     shutil.copytree("guia/img", "_site/guia/img", dirs_exist_ok=True)
-
-
-def copiar_paginas_sueltas():
-    """Publica tal cual las páginas estáticas que no son del catálogo (ej.: josefina/ → /josefina/)."""
-    import shutil
-    for carpeta in ("josefina",):
-        if os.path.isdir(carpeta):
-            shutil.copytree(carpeta, f"_site/{carpeta}", dirs_exist_ok=True)
 
 
 if __name__ == "__main__":
