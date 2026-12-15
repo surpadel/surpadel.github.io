@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¡Josefina cumple 5! 🎈</title>
+<meta name="description" content="Te invito a festejar mis 5 · Sábado 30 de enero, 18 a 21 h · Loops, Quilmes Oeste">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¡Josefina cumple 5! 🎈">
+<meta property="og:description" content="Sábado 30 de enero · 18 a 21 h · Loops, Quilmes Oeste. ¡Tocá para abrir tu invitación!">
+<meta property="og:url" content="https://surpadel.github.io/josefina/">
+<meta property="og:image" content="https://surpadel.github.io/josefina/img/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="631">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ff7ac0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--rosa:#ff4fa3;--rosa2:#ff8cc6;--lila:#8a4fd8;--menta:#4fd1b8;--cielo:#5cc8f5;--tinta:#4a3d6b}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{font-family:"Fredoka",system-ui,sans-serif;color:var(--tinta);background:linear-gradient(180deg,#bfeaff 0%,#ffd6ec 55%,#ffe9f3 100%);overflow-x:hidden;-webkit-tap-highlight-color:transparent}
+  body.cerrado{overflow:hidden}
+
+  /* ---------- Sobre ---------- */
+  #intro{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;
+    background:radial-gradient(circle at 50% 35%,#ffe3f1 0%,#ffb3d9 55%,#ff8cc6 100%);cursor:pointer;transition:opacity .8s ease .9s, visibility 0s linear 1.7s}
+  #intro.abierto{opacity:0;visibility:hidden}
+  #intro h1{font-size:clamp(26px,7vw,36px);color:#fff;text-shadow:0 3px 0 var(--rosa),0 6px 14px rgba(180,40,120,.35);text-align:center;line-height:1.15}
+  .sobre{position:relative;width:min(78vw,340px);aspect-ratio:1.45;perspective:900px;animation:latido 1.8s ease-in-out infinite}
+  .sobre .cuerpo{position:absolute;inset:0;border-radius:14px;background:#fff6fb;box-shadow:0 18px 40px rgba(170,40,110,.35);overflow:hidden}
+  .sobre .cuerpo::before,.sobre .cuerpo::after{content:"";position:absolute;bottom:0;width:0;height:0;border-bottom:calc(min(78vw,340px)/1.45*.62) solid #ffd1e8}
+  .sobre .cuerpo::before{left:0;border-right:calc(min(78vw,340px)*.55) solid transparent}
+  .sobre .cuerpo::after{right:0;border-left:calc(min(78vw,340px)*.55) solid transparent;border-bottom-color:#ffc2e0}
+  .sobre .carta{position:absolute;left:8%;right:8%;top:10%;height:80%;border-radius:10px;background:url(img/fondo.jpg) center 42%/cover;z-index:1;transition:transform .9s cubic-bezier(.2,.9,.3,1.2) .35s}
+  .sobre .frente{position:absolute;inset:0;z-index:2;border-radius:14px;overflow:hidden;pointer-events:none}
+  .sobre .frente::before,.sobre .frente::after{content:"";position:absolute;bottom:0;width:0;height:0;border-bottom:calc(min(78vw,340px)/1.45*.62) solid #ffd1e8}
+  .sobre .frente::before{left:0;border-right:calc(min(78vw,340px)*.55) solid transparent}
+  .sobre .frente::after{right:0;border-left:calc(min(78vw,340px)*.55) solid transparent;border-bottom-color:#ffc2e0}
+  .sobre .solapa{position:absolute;left:0;right:0;top:0;height:62%;z-index:3;transform-origin:top;transition:transform .6s ease;
+    background:linear-gradient(160deg,#ffb3d9,#ff8cc6);clip-path:polygon(0 0,100% 0,50% 100%);border-radius:14px 14px 0 0}
+  .sobre .sello{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;z-index:4;border-radius:50%;
+    background:radial-gradient(circle at 35% 30%,#ff8cc6,#e0287f);box-shadow:0 4px 10px rgba(150,20,80,.45), inset 0 -3px 6px rgba(0,0,0,.15);
+    display:grid;place-items:center;color:#fff;font-weight:700;font-size:28px;transition:transform .4s ease, opacity .3s ease}
+  #intro.abierto .sello{transform:scale(0);opacity:0}
+  #intro.abierto .solapa{transform:rotateX(180deg);z-index:0}
+  #intro.abierto .carta{transform:translateY(-62%)}
+  #intro.abierto .sobre{animation:none}
+  .toca{color:#fff;font-size:20px;font-weight:600;background:rgba(255,255,255,.22);padding:10px 22px;border-radius:999px;animation:pulso 1.4s ease-in-out infinite}
+  @keyframes latido{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
+  @keyframes pulso{0%,100%{opacity:1}50%{opacity:.55}}
+
+  /* ---------- Portada ---------- */
+  .portada{position:relative;height:100svh;min-height:560px;background:url(img/fondo.jpg) center bottom/cover;overflow:hidden}
+  .portada .nombre{position:absolute;left:50%;top:30%;width:min(92vw,520px);transform:translate(-50%,-50%);filter:drop-shadow(0 10px 14px rgba(110,40,120,.35));animation:flotar 4s ease-in-out infinite}
+  .portada .cumple{position:absolute;left:50%;top:calc(30% + min(92vw,520px)*.16);transform:translateX(-50%);white-space:nowrap;
+    font-size:clamp(20px,5.6vw,28px);font-weight:700;color:#fff;background:rgba(255,79,163,.88);padding:8px 20px;border-radius:999px;box-shadow:0 6px 16px rgba(200,40,120,.35)}
+  .bajar{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#fff;font-weight:600;font-size:16px;text-align:center;background:rgba(255,79,163,.85);padding:6px 18px 4px;border-radius:999px;line-height:1.1;animation:rebote 1.6s ease-in-out infinite}
+  @keyframes flotar{0%,100%{transform:translate(-50%,-50%) rotate(-1.5deg)}50%{transform:translate(-50%,-56%) rotate(1.5deg)}}
+  @keyframes rebote{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+  /* ---------- Globos de fondo ---------- */
+  .globos{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+  .globo{position:absolute;bottom:-120px;width:46px;height:58px;border-radius:50% 50% 48% 48%;opacity:.55;animation:subir linear infinite}
+  .globo::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:40px;background:rgba(120,90,140,.35)}
+  @keyframes subir{to{transform:translateY(-125vh) translateX(var(--x,20px))}}
+
+  /* ---------- Secciones ---------- */
+  main{position:relative;z-index:1;padding:28px 18px 60px;display:flex;flex-direction:column;gap:22px;max-width:520px;margin:0 auto}
+  .tarjeta{background:rgba(255,255,255,.9);border:4px solid #ffc2e0;border-radius:28px;padding:26px 20px;text-align:center;box-shadow:0 12px 30px rgba(200,60,140,.18);
+    opacity:0;transform:translateY(30px) scale(.97);transition:all .7s cubic-bezier(.2,.9,.3,1.1)}
+  .tarjeta.ver{opacity:1;transform:none}
+  .tarjeta h2{font-size:30px;color:var(--rosa);margin-bottom:10px;line-height:1.1}
+  .tarjeta p{font-size:19px;line-height:1.45}
+  .fecha{font-size:24px;font-weight:700;color:var(--lila);margin:6px 0 2px}
+  .hora{font-size:21px;font-weight:600}
+  .cuenta{display:flex;justify-content:center;gap:10px;margin:18px 0 6px}
+  .cuenta div{min-width:64px;background:linear-gradient(180deg,#ff8cc6,#ff4fa3);color:#fff;border-radius:16px;padding:8px 6px 6px;box-shadow:0 5px 0 #d8307e}
+  .cuenta b{display:block;font-size:28px;line-height:1}
+  .cuenta span{font-size:12px;letter-spacing:.5px;text-transform:uppercase}
+  .boton{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:16px;padding:14px 26px;border-radius:999px;font:600 19px "Fredoka",sans-serif;
+    color:#fff;text-decoration:none;background:var(--lila);box-shadow:0 5px 0 #6233a8;transition:transform .1s}
+  .boton:active{transform:translateY(3px);box-shadow:0 2px 0 #6233a8}
+  .boton.wa{background:#25d366;box-shadow:0 5px 0 #179b4a;font-size:21px;padding:16px 30px}
+  .boton.mapa{background:var(--cielo);box-shadow:0 5px 0 #2b97c7}
+  .mapa-box{margin-top:14px;border-radius:18px;overflow:hidden;border:3px solid #d8f1ff;height:210px}
+  .mapa-box iframe{width:100%;height:100%;border:0}
+  .lugar{font-size:26px;font-weight:700;color:var(--rosa)}
+  .chico{font-size:15px;opacity:.75;margin-top:10px}
+  footer{text-align:center;font-size:14px;opacity:.6;padding-bottom:30px;position:relative;z-index:1}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="cerrado">
+
+<div id="intro" role="button" aria-label="Abrir invitación">
+  <h1>¡Tenés una invitación<br>muy especial! 💌</h1>
+  <div class="sobre">
+    <div class="cuerpo"></div>
+    <div class="carta"></div>
+    <div class="frente"></div>
+    <div class="solapa"></div>
+    <div class="sello">J</div>
+  </div>
+  <div class="toca">Tocá para abrir ✨</div>
+</div>
+
+<div class="globos" id="globos"></div>
+
+<section class="portada">
+  <img class="nombre" src="img/nombre.png" alt="Josefina">
+  <div class="cumple">¡cumple 5 años! 🎉</div>
+  <div class="bajar">Deslizá<br>⌄</div>
+</section>
+
+<main>
+  <div class="tarjeta">
+    <h2>¡Te invito a festejar mis 5! 🎈</h2>
+    <p class="fecha">Sábado 30 de enero</p>
+    <p class="hora">de 18 a 21 h</p>
+    <div class="cuenta" id="cuenta">
+      <div><b id="d">--</b><span>días</span></div>
+      <div><b id="h">--</b><span>horas</span></div>
+      <div><b id="m">--</b><span>min</span></div>
+      <div><b id="s">--</b><span>seg</span></div>
+    </div>
+    <a class="boton" target="_blank" rel="noopener"
+       href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Cumple%205%20de%20Josefina%20%F0%9F%8E%88&dates=20270130T210000Z/20270131T000000Z&location=Loops%2C%20Av.%20Vicente%20L%C3%B3pez%201255%2C%20Quilmes%20Oeste&details=%C2%A1Josefina%20cumple%205!%20Te%20esperamos%20en%20Loops.">📅 Agendar</a>
+  </div>
+
+  <div class="tarjeta">
+    <h2>¿Dónde? 📍</h2>
+    <p class="lugar">Loops</p>
+    <p>Av. Vicente López 1255<br>Quilmes Oeste</p>
+    <div class="mapa-box">
+      <iframe loading="lazy" title="Mapa de Loops" referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps?q=Av.+Vicente+L%C3%B3pez+1255,+Quilmes+Oeste,+Buenos+Aires&output=embed"></iframe>
+    </div>
+    <a class="boton mapa" target="_blank" rel="noopener"
+       href="https://www.google.com/maps/search/?api=1&query=Loops%2C%20Av.%20Vicente%20L%C3%B3pez%201255%2C%20Quilmes%20Oeste">🚗 Cómo llegar</a>
+  </div>
+
+  <div class="tarjeta">
+    <h2>¡No faltes, te espero! 💕</h2>
+    <p>Confirmame si venís así preparamos todo</p>
+    <a class="boton wa" target="_blank" rel="noopener" id="confirmar"
+       href="https://wa.me/5491131429090?text=%C2%A1Hola!%20Confirmo%20que%20vamos%20al%20cumple%20de%20Josefina%20%F0%9F%8E%88%20Somos%3A%20">💬 Confirmar asistencia</a>
+    <p class="chico">Se abre WhatsApp con el mensaje listo</p>
+  </div>
+</main>
+
+<footer>Con mucho amor, Josefina 🌈</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+<script>
+  // Sobre
+  const intro = document.getElementById('intro');
+  function lluvia(){
+    if (!window.confetti) return;
+    const colores=['#ff4fa3','#ffd23f','#4fd1b8','#8a4fd8','#5cc8f5','#ffffff'];
+    confetti({particleCount:140,spread:100,origin:{y:.55},colors:colores});
+    setTimeout(()=>confetti({particleCount:80,angle:60,spread:70,origin:{x:0,y:.7},colors:colores}),250);
+    setTimeout(()=>confetti({particleCount:80,angle:120,spread:70,origin:{x:1,y:.7},colors:colores}),400);
+  }
+  intro.addEventListener('click', () => {
+    if (intro.classList.contains('abierto')) return;
+    intro.classList.add('abierto');
+    setTimeout(lluvia, 700);
+    setTimeout(() => document.body.classList.remove('cerrado'), 1500);
+  }, {once:false});
+
+  // Globos de fondo
+  const cols=['#ff8cc6','#ffd23f','#4fd1b8','#b28cff','#7fd6ff','#ff9f7a'];
+  const g=document.getElementById('globos');
+  for (let i=0;i<9;i++){
+    const b=document.createElement('div'); b.className='globo';
+    b.style.left=(Math.random()*92)+'%';
+    b.style.background=cols[i%cols.length];
+    b.style.animationDuration=(14+Math.random()*10)+'s';
+    b.style.animationDelay=(-Math.random()*20)+'s';
+    b.style.setProperty('--x',(Math.random()*80-40)+'px');
+    const e=.7+Math.random()*.6; b.style.width=46*e+'px'; b.style.height=58*e+'px';
+    g.appendChild(b);
+  }
+
+  // Cuenta regresiva
+  const fiesta=new Date('2027-01-30T18:00:00-03:00').getTime();
+  const pad=n=>String(n).padStart(2,'0');
+  function tic(){
+    let t=Math.max(0,fiesta-Date.now())/1000;
+    const d=Math.floor(t/86400); t-=d*86400;
+    const h=Math.floor(t/3600); t-=h*3600;
+    const m=Math.floor(t/60); const s=Math.floor(t-m*60);
+    document.getElementById('d').textContent=d;
+    document.getElementById('h').textContent=pad(h);
+    document.getElementById('m').textContent=pad(m);
+    document.getElementById('s').textContent=pad(s);
+  }
+  tic(); setInterval(tic,1000);
+
+  // Tarjetas que aparecen al bajar
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){e.target.classList.add('ver'); io.unobserve(e.target);} }),{threshold:.2});
+  document.querySelectorAll('.tarjeta').forEach(t=>io.observe(t));
+
+  // Confeti extra al confirmar
+  document.getElementById('confirmar').addEventListener('click', lluvia);
+</script>
+</body>
+</html>
