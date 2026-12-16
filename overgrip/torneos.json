@@ -244,7 +244,7 @@
   ],
   "estado": "En Programación",
   "auto": true,
-  "activo": true,
+  "activo": false,
   "alta": "2026-11-01",
   "fondos": {
    "azul": "fondo-25-club-industrial.png",
@@ -425,13 +425,53 @@
   ],
   "estado": "En Curso",
   "auto": true,
-  "activo": true,
+  "activo": false,
   "alta": "2026-12-01",
   "fondos": {
    "azul": "fondo-01-arena-tribuna.jpg",
    "rosa": "fondo-33-rosa-tribuna.jpg",
    "final_azul": "fondo-40-final-azul-fuegos.jpg",
    "final_rosa": "fondo-44-final-rosa-spot.jpg"
+  }
+ },
+ {
+  "id": "TEO-CLI006-003",
+  "corto": "Copa de Verano JPQ",
+  "organiza": "",
+  "sedes_ig": [],
+  "nombre": "Copa de Verano JPQ 2027",
+  "cuando": "22 al 24 ene 2027",
+  "fechas": [
+   "2027-01-22",
+   "2027-01-23",
+   "2027-01-24"
+  ],
+  "sede": "",
+  "categorias": [
+   "Caballeros 2da",
+   "Caballeros 3ra",
+   "Caballeros 4ta",
+   "Caballeros 5ta",
+   "Caballeros 6ta",
+   "Caballeros 6ta +35",
+   "Caballeros 7ma",
+   "Caballeros 8va",
+   "Damas 3ra",
+   "Damas 4ta",
+   "Damas 5ta",
+   "Damas 6ta",
+   "Damas 7ma",
+   "Damas 8va"
+  ],
+  "estado": "Inscripción Abierta",
+  "auto": true,
+  "activo": false,
+  "alta": "2026-12-16",
+  "fondos": {
+   "azul": "fondo-01-arena-tribuna.jpg",
+   "rosa": "fondo-15-rosa-arena.jpg",
+   "final_azul": "fondo-39-final-azul-podio.jpg",
+   "final_rosa": "fondo-42-final-rosa-confeti.jpg"
   }
  }
 ]
