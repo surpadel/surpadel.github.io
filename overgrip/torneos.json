@@ -473,5 +473,34 @@
    "final_azul": "fondo-39-final-azul-podio.jpg",
    "final_rosa": "fondo-42-final-rosa-confeti.jpg"
   }
+ },
+ {
+  "id": "TEO-CLI010-002",
+  "corto": "de Verano",
+  "organiza": "",
+  "sedes_ig": [],
+  "nombre": "Torneo de Verano",
+  "cuando": "29 al 31 ene 2027",
+  "fechas": [
+   "2027-01-29",
+   "2027-01-30",
+   "2027-01-31"
+  ],
+  "sede": "Eleven Route · La Plata",
+  "categorias": [
+   "Caballeros 6ta",
+   "Caballeros 7ma",
+   "Damas 7ma"
+  ],
+  "estado": "Inscripción Abierta",
+  "auto": true,
+  "activo": false,
+  "alta": "2027-01-02",
+  "fondos": {
+   "azul": "fondo-01-arena-tribuna.jpg",
+   "rosa": "fondo-15-rosa-arena.jpg",
+   "final_azul": "fondo-39-final-azul-podio.jpg",
+   "final_rosa": "fondo-42-final-rosa-confeti.jpg"
+  }
  }
 ]
